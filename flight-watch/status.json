@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T01:47:31",
-  "source": "mac",
+  "generated_at": "2026-12-04T06:34:06",
+  "source": "cloud",
   "entries": {},
-  "last_cycle": "2026-12-04T01:47:27",
+  "last_cycle": "2026-12-04T06:34:06",
   "last_error": null,
   "trip_ok": true,
   "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {}}"
