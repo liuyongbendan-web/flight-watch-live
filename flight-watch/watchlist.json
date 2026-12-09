@@ -1,6 +1,34 @@
 {
-  "updated": "2026-11-19T22:25:34",
-  "entries": [],
+  "updated": "2026-12-10T00:25:12",
+  "entries": [
+    {
+      "origin": "SYD",
+      "destination": "HND",
+      "from": "2027-04-22",
+      "to": "2027-04-23",
+      "max_price": 540,
+      "max_stops": 1,
+      "depart_slots": [],
+      "allow_self_transfer": true,
+      "need_bag": false,
+      "auto_prepare": false,
+      "promo_code": "",
+      "snipe_at": "",
+      "arrive_by": "",
+      "adults": 1,
+      "note": "",
+      "transfer_pref": "cheap",
+      "low_margin": 10,
+      "max_duration_h": null,
+      "max_layover_h": null,
+      "stopover_city": "",
+      "stopover_min_h": 12,
+      "stopover_max_h": 48,
+      "id": "e8e654",
+      "enabled": true,
+      "exclude": []
+    }
+  ],
   "settings": {
     "interval_minutes": 60,
     "report_hour": 21
