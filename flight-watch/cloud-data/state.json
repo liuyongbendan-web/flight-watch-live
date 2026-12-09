@@ -1,11 +1,11 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-10T03:01",
+      "checked_at": "2026-12-10T04:02",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
-        "price": 503,
+        "price": 515,
         "currency": "AUD",
         "airlines": "Cebu Pacific",
         "flights": "5J040 5J5056",
@@ -24,7 +24,7 @@
       "per_day": {
         "2027-04-23": {
           "date": "2027-04-23",
-          "price": 503,
+          "price": 515,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J040 5J5056",
@@ -45,7 +45,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 503,
+          "price": 515,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J040 5J5056",
@@ -63,7 +63,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 503,
+          "price": 515,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J040 5J5056",
@@ -81,25 +81,25 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 632,
+          "price": 626,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ326 CZ385",
+          "flights": "CZ326 CZ3085",
           "depart": "2027-04-23 10:05",
-          "arrive": "2027-04-24 14:20",
-          "duration": "29h15m",
+          "arrive": "2027-04-24 19:55",
+          "duration": "34h50m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 9,
+          "seats_left": 1,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD"
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1395,
+          "price": 1386,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -118,6 +118,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-10T03:01:35",
+  "last_cycle": "2026-12-10T04:02:12",
   "report_sent": "2026-12-09"
 }
