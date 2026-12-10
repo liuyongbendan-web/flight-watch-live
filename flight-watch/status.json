@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-10T17:02:07",
+  "generated_at": "2026-12-10T18:01:58",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-10T17:02",
+      "checked_at": "2026-12-10T18:01",
       "status": "ok",
       "error": null,
       "best": {
         "date": "2027-04-23",
-        "price": 539,
+        "price": 540,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR041 TR804",
@@ -27,7 +27,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 539,
+          "price": 540,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -45,7 +45,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 539,
+          "price": 540,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -119,15 +119,15 @@
       "calendar": [],
       "per_day": {
         "2027-04-23": {
-          "price": 539,
+          "price": 540,
           "airlines": "Scoot",
           "depart": "2027-04-23 13:00"
         }
       }
     }
   },
-  "last_cycle": "2026-12-10T17:02:07",
+  "last_cycle": "2026-12-10T18:01:58",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [539, \"2027-04-23\", {\"connecting\": 539, \"direct\": 1298, \"full_service\": 572, \"lcc\": 539, \"self_transfer\": 809}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1298, \"full_service\": 572, \"lcc\": 540, \"self_transfer\": 809}, null]}}"
 }
