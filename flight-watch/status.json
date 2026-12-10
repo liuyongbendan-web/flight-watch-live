@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T02:01:44",
+  "generated_at": "2026-12-11T03:02:01",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-11T02:01",
+      "checked_at": "2026-12-11T03:01",
       "status": "ok",
       "error": null,
       "best": {
         "date": "2027-04-23",
-        "price": 540,
+        "price": 539,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR041 TR804",
@@ -27,7 +27,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 540,
+          "price": 539,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -45,7 +45,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 540,
+          "price": 539,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -81,7 +81,7 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 810,
+          "price": 811,
           "currency": "AUD",
           "airlines": "HK Express/Hong Kong Airlines",
           "flights": "HX018 UO624",
@@ -99,7 +99,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1305,
+          "price": 1310,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -119,15 +119,15 @@
       "calendar": [],
       "per_day": {
         "2027-04-23": {
-          "price": 540,
+          "price": 539,
           "airlines": "Scoot",
           "depart": "2027-04-23 13:00"
         }
       }
     }
   },
-  "last_cycle": "2026-12-11T02:01:44",
+  "last_cycle": "2026-12-11T03:02:01",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1305, \"full_service\": 542, \"lcc\": 540, \"self_transfer\": 810}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [539, \"2027-04-23\", {\"connecting\": 539, \"direct\": 1310, \"full_service\": 542, \"lcc\": 539, \"self_transfer\": 811}, null]}}"
 }
