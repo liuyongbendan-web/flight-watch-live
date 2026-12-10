@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11T04:01:34",
+  "generated_at": "2026-12-11T05:02:05",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-11T04:01",
+      "checked_at": "2026-12-11T05:02",
       "status": "ok",
       "error": null,
       "best": {
         "date": "2027-04-23",
-        "price": 580,
+        "price": 593,
         "currency": "AUD",
         "airlines": "Cebu Pacific",
         "flights": "5J040 5J5054",
@@ -27,7 +27,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 580,
+          "price": 593,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J040 5J5054",
@@ -45,7 +45,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 580,
+          "price": 593,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J040 5J5054",
@@ -63,13 +63,13 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 601,
+          "price": 609,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ302 CZ385",
+          "flights": "CZ302 CZ3085",
           "depart": "2027-04-23 21:45",
-          "arrive": "2027-04-24 14:20",
-          "duration": "17h35m",
+          "arrive": "2027-04-24 19:55",
+          "duration": "23h10m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
@@ -81,7 +81,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1360,
+          "price": 1377,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -101,15 +101,15 @@
       "calendar": [],
       "per_day": {
         "2027-04-23": {
-          "price": 580,
+          "price": 593,
           "airlines": "Cebu Pacific",
           "depart": "2027-04-23 11:15"
         }
       }
     }
   },
-  "last_cycle": "2026-12-11T04:01:34",
+  "last_cycle": "2026-12-11T05:02:05",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [580, \"2027-04-23\", {\"connecting\": 580, \"direct\": 1360, \"full_service\": 601, \"lcc\": 580}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [593, \"2027-04-23\", {\"connecting\": 593, \"direct\": 1377, \"full_service\": 609, \"lcc\": 593}, null]}}"
 }
