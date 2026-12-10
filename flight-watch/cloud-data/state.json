@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-10T19:01",
+      "checked_at": "2026-12-10T20:02",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
@@ -117,7 +117,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1300,
+          "price": 1302,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -136,6 +136,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-10T19:01:56",
+  "last_cycle": "2026-12-10T20:02:09",
   "report_sent": "2026-12-09"
 }

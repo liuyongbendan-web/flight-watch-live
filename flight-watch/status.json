@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T19:01:56",
+  "generated_at": "2026-12-10T20:02:09",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-10T19:01",
+      "checked_at": "2026-12-10T20:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -99,7 +99,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1300,
+          "price": 1302,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -126,8 +126,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-10T19:01:56",
+  "last_cycle": "2026-12-10T20:02:09",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1300, \"full_service\": 572, \"lcc\": 540, \"self_transfer\": 769}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1302, \"full_service\": 572, \"lcc\": 540, \"self_transfer\": 769}, null]}}"
 }
