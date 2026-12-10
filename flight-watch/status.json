@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T21:01:42",
+  "generated_at": "2026-12-10T22:02:01",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-10T21:01",
+      "checked_at": "2026-12-10T22:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -63,13 +63,13 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 599,
+          "price": 572,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ326 CZ3085",
-          "depart": "2027-04-23 10:05",
-          "arrive": "2027-04-24 19:55",
-          "duration": "34h50m",
+          "flights": "CZ302 CZ385",
+          "depart": "2027-04-23 21:45",
+          "arrive": "2027-04-24 14:20",
+          "duration": "17h35m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
@@ -81,25 +81,25 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 769,
+          "price": 810,
           "currency": "AUD",
-          "airlines": "China Southern Airlines/Jetstar Airways",
-          "flights": "JQ822 CZ636 CZ3085",
-          "depart": "2027-04-23 18:20",
-          "arrive": "2027-04-24 19:55",
-          "duration": "26h35m",
-          "stops": 2,
-          "via": "BNE/CAN",
+          "airlines": "HK Express/Hong Kong Airlines",
+          "flights": "HX018 UO624",
+          "depart": "2027-04-23 11:05",
+          "arrive": "2027-04-24 04:55",
+          "duration": "18h50m",
+          "stops": 1,
+          "via": "HKG",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 1,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD"
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1301,
+          "price": 1299,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -126,8 +126,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-10T21:01:40",
+  "last_cycle": "2026-12-10T22:02:01",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1301, \"full_service\": 599, \"lcc\": 540, \"self_transfer\": 769}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1299, \"full_service\": 572, \"lcc\": 540, \"self_transfer\": 810}, null]}}"
 }
