@@ -1,11 +1,11 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-10T15:01",
+      "checked_at": "2026-12-10T16:02",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
-        "price": 527,
+        "price": 528,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR041 TR804",
@@ -24,7 +24,7 @@
       "per_day": {
         "2027-04-23": {
           "date": "2027-04-23",
-          "price": 527,
+          "price": 528,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -45,7 +45,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 527,
+          "price": 528,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -63,7 +63,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 527,
+          "price": 528,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -84,10 +84,10 @@
           "price": 572,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ302 CZ385",
+          "flights": "CZ302 CZ3085",
           "depart": "2027-04-23 21:45",
-          "arrive": "2027-04-24 14:20",
-          "duration": "17h35m",
+          "arrive": "2027-04-24 19:55",
+          "duration": "23h10m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
@@ -99,7 +99,7 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 808,
+          "price": 809,
           "currency": "AUD",
           "airlines": "HK Express/Hong Kong Airlines",
           "flights": "HX018 UO624",
@@ -117,7 +117,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1300,
+          "price": 1299,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -136,6 +136,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-10T15:02:03",
+  "last_cycle": "2026-12-10T16:02:15",
   "report_sent": "2026-12-09"
 }
