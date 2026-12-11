@@ -4625,3 +4625,4 @@ checked_at,route,depart_date,price,airlines,flights,stops,self_transfer,checked_
 2026-12-11T22:01,SYD-HND,2027-04-23,539,Scoot,TR041 TR804,1,False,False,actual,e8e654
 2026-12-11T23:02,SYD-HND,2027-04-23,539,Scoot,TR041 TR804,1,False,False,actual,e8e654
 2026-12-12T00:02,SYD-HND,2027-04-23,568,Cebu Pacific,5J040 5J5054,1,False,False,actual,e8e654
+2026-12-12T01:01,SYD-HND,2027-04-23,531,Scoot,TR041 TR804,1,False,False,actual,e8e654

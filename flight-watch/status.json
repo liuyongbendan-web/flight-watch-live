@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-12T00:02:15",
+  "generated_at": "2026-12-12T01:01:40",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-12T00:02",
+      "checked_at": "2026-12-12T01:01",
       "status": "ok",
       "error": null,
       "best": {
         "date": "2027-04-23",
-        "price": 568,
+        "price": 531,
         "currency": "AUD",
-        "airlines": "Cebu Pacific",
-        "flights": "5J040 5J5054",
-        "depart": "2027-04-23 11:15",
-        "arrive": "2027-04-24 12:25",
-        "duration": "26h10m",
+        "airlines": "Scoot",
+        "flights": "TR041 TR804",
+        "depart": "2027-04-23 13:00",
+        "arrive": "2027-04-25 01:00",
+        "duration": "37h00m",
         "stops": 1,
-        "via": "MNL",
+        "via": "SIN",
         "self_transfer": false,
         "checked_baggage": false,
-        "seats_left": 1,
+        "seats_left": 9,
         "budget": true,
         "complete": true,
         "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD"
@@ -27,43 +27,43 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 568,
+          "price": 531,
           "currency": "AUD",
-          "airlines": "Cebu Pacific",
-          "flights": "5J040 5J5054",
-          "depart": "2027-04-23 11:15",
-          "arrive": "2027-04-24 12:25",
-          "duration": "26h10m",
+          "airlines": "Scoot",
+          "flights": "TR041 TR804",
+          "depart": "2027-04-23 13:00",
+          "arrive": "2027-04-25 01:00",
+          "duration": "37h00m",
           "stops": 1,
-          "via": "MNL",
+          "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 1,
+          "seats_left": 9,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD"
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 568,
+          "price": 531,
           "currency": "AUD",
-          "airlines": "Cebu Pacific",
-          "flights": "5J040 5J5054",
-          "depart": "2027-04-23 11:15",
-          "arrive": "2027-04-24 12:25",
-          "duration": "26h10m",
+          "airlines": "Scoot",
+          "flights": "TR041 TR804",
+          "depart": "2027-04-23 13:00",
+          "arrive": "2027-04-25 01:00",
+          "duration": "37h00m",
           "stops": 1,
-          "via": "MNL",
+          "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 1,
+          "seats_left": 9,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD"
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 595,
+          "price": 542,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
           "flights": "CZ302 CZ385",
@@ -79,9 +79,27 @@
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD"
         },
+        "self_transfer": {
+          "date": "2027-04-23",
+          "price": 811,
+          "currency": "AUD",
+          "airlines": "HK Express/Hong Kong Airlines",
+          "flights": "HX018 UO624",
+          "depart": "2027-04-23 11:05",
+          "arrive": "2027-04-24 04:55",
+          "duration": "18h50m",
+          "stops": 1,
+          "via": "HKG",
+          "self_transfer": true,
+          "checked_baggage": false,
+          "seats_left": 6,
+          "budget": true,
+          "complete": true,
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD"
+        },
         "direct": {
           "date": "2027-04-23",
-          "price": 1408,
+          "price": 1314,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -101,15 +119,15 @@
       "calendar": [],
       "per_day": {
         "2027-04-23": {
-          "price": 568,
-          "airlines": "Cebu Pacific",
-          "depart": "2027-04-23 11:15"
+          "price": 531,
+          "airlines": "Scoot",
+          "depart": "2027-04-23 13:00"
         }
       }
     }
   },
-  "last_cycle": "2026-12-12T00:02:15",
+  "last_cycle": "2026-12-12T01:01:40",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [568, \"2027-04-23\", {\"connecting\": 568, \"direct\": 1408, \"full_service\": 595, \"lcc\": 568}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [531, \"2027-04-23\", {\"connecting\": 531, \"direct\": 1314, \"full_service\": 542, \"lcc\": 531, \"self_transfer\": 811}, null]}}"
 }
