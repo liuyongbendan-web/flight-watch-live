@@ -1,11 +1,11 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-12T04:01",
+      "checked_at": "2026-12-12T05:01",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
-        "price": 510,
+        "price": 513,
         "currency": "AUD",
         "airlines": "Cebu Pacific",
         "flights": "5J040 5J5056",
@@ -24,7 +24,7 @@
       "per_day": {
         "2027-04-23": {
           "date": "2027-04-23",
-          "price": 510,
+          "price": 513,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J040 5J5056",
@@ -45,7 +45,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 510,
+          "price": 513,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J040 5J5056",
@@ -63,7 +63,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 510,
+          "price": 513,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J040 5J5056",
@@ -99,7 +99,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1375,
+          "price": 1377,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -118,6 +118,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-12T04:01:37",
+  "last_cycle": "2026-12-12T05:01:54",
   "report_sent": "2026-12-11"
 }
