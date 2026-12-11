@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T19:01:34",
+  "generated_at": "2026-12-11T20:02:05",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-11T19:01",
+      "checked_at": "2026-12-11T20:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -81,7 +81,7 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 812,
+          "price": 811,
           "currency": "AUD",
           "airlines": "HK Express/Hong Kong Airlines",
           "flights": "HX018 UO624",
@@ -99,7 +99,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1314,
+          "price": 1311,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -126,8 +126,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-11T19:01:34",
+  "last_cycle": "2026-12-11T20:02:05",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [533, \"2027-04-23\", {\"connecting\": 533, \"direct\": 1314, \"full_service\": 542, \"lcc\": 533, \"self_transfer\": 812}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [533, \"2027-04-23\", {\"connecting\": 533, \"direct\": 1311, \"full_service\": 542, \"lcc\": 533, \"self_transfer\": 811}, null]}}"
 }
