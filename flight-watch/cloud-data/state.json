@@ -1,11 +1,11 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-12T02:01",
+      "checked_at": "2026-12-12T03:02",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
-        "price": 539,
+        "price": 540,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR041 TR804",
@@ -24,7 +24,7 @@
       "per_day": {
         "2027-04-23": {
           "date": "2027-04-23",
-          "price": 539,
+          "price": 540,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -45,7 +45,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 539,
+          "price": 540,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -63,7 +63,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 539,
+          "price": 540,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -99,7 +99,7 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 812,
+          "price": 820,
           "currency": "AUD",
           "airlines": "HK Express/Hong Kong Airlines",
           "flights": "HX018 UO624",
@@ -136,6 +136,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-12T02:01:37",
+  "last_cycle": "2026-12-12T03:02:15",
   "report_sent": "2026-12-11"
 }
