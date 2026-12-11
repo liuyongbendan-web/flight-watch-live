@@ -1,11 +1,11 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-11T11:02",
+      "checked_at": "2026-12-11T12:01",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
-        "price": 539,
+        "price": 534,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR041 TR804",
@@ -24,7 +24,7 @@
       "per_day": {
         "2027-04-23": {
           "date": "2027-04-23",
-          "price": 539,
+          "price": 534,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -45,7 +45,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 539,
+          "price": 534,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -63,7 +63,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 539,
+          "price": 534,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -99,7 +99,7 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 812,
+          "price": 813,
           "currency": "AUD",
           "airlines": "HK Express/Hong Kong Airlines",
           "flights": "HX018 UO624",
@@ -117,7 +117,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1317,
+          "price": 1319,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -136,6 +136,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-11T11:02:29",
+  "last_cycle": "2026-12-11T12:01:34",
   "report_sent": "2026-12-10"
 }
