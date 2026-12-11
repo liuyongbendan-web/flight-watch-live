@@ -4617,3 +4617,4 @@ checked_at,route,depart_date,price,airlines,flights,stops,self_transfer,checked_
 2026-12-11T14:02,SYD-HND,2027-04-23,535,Scoot,TR041 TR804,1,False,False,actual,e8e654
 2026-12-11T15:01,SYD-HND,2027-04-23,585,China Southern Airlines,CZ302 CZ3085,1,False,True,actual,e8e654
 2026-12-11T16:02,SYD-HND,2027-04-23,580,Cebu Pacific,5J040 5J5054,1,False,False,actual,e8e654
+2026-12-11T17:01,SYD-HND,2027-04-23,534,Scoot,TR041 TR804,1,False,False,actual,e8e654
