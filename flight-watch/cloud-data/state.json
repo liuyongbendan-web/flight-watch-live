@@ -1,11 +1,11 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-11T21:01",
+      "checked_at": "2026-12-11T22:01",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
-        "price": 532,
+        "price": 539,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR041 TR804",
@@ -24,7 +24,7 @@
       "per_day": {
         "2027-04-23": {
           "date": "2027-04-23",
-          "price": 532,
+          "price": 539,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -45,7 +45,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 532,
+          "price": 539,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -63,7 +63,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 532,
+          "price": 539,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -99,7 +99,7 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 811,
+          "price": 810,
           "currency": "AUD",
           "airlines": "HK Express/Hong Kong Airlines",
           "flights": "HX018 UO624",
@@ -110,14 +110,14 @@
           "via": "HKG",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 6,
+          "seats_left": 1,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD"
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1315,
+          "price": 1313,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -136,6 +136,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-11T21:01:47",
+  "last_cycle": "2026-12-11T22:01:51",
   "report_sent": "2026-12-11"
 }
