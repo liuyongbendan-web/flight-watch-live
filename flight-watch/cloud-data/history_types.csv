@@ -351,3 +351,5 @@ checked_at,entry_id,route,kind,price,depart_date,airlines,flights
 2026-12-12T05:01,e8e654,SYD-HND,full_service,592,2027-04-23,China Southern Airlines,CZ302 CZ3085
 2026-12-12T06:02,e8e654,SYD-HND,lcc,540,2027-04-23,Scoot,TR041 TR804
 2026-12-12T06:02,e8e654,SYD-HND,full_service,542,2027-04-23,China Southern Airlines,CZ302 CZ385
+2026-12-12T07:01,e8e654,SYD-HND,lcc,532,2027-04-23,Scoot,TR041 TR804
+2026-12-12T07:01,e8e654,SYD-HND,full_service,542,2027-04-23,China Southern Airlines,CZ302 CZ385
