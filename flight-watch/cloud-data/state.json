@@ -1,11 +1,11 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-11T10:01",
+      "checked_at": "2026-12-11T11:02",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
-        "price": 533,
+        "price": 539,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR041 TR804",
@@ -24,7 +24,7 @@
       "per_day": {
         "2027-04-23": {
           "date": "2027-04-23",
-          "price": 533,
+          "price": 539,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -45,7 +45,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 533,
+          "price": 539,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -63,7 +63,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 533,
+          "price": 539,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -117,7 +117,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1316,
+          "price": 1317,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -136,6 +136,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-11T10:01:52",
+  "last_cycle": "2026-12-11T11:02:29",
   "report_sent": "2026-12-10"
 }
