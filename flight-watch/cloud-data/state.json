@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-12T07:01",
+      "checked_at": "2026-12-12T08:02",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
@@ -99,7 +99,7 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 820,
+          "price": 819,
           "currency": "AUD",
           "airlines": "HK Express/Hong Kong Airlines",
           "flights": "HX018 UO624",
@@ -110,7 +110,7 @@
           "via": "HKG",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 6,
+          "seats_left": 1,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD"
@@ -136,6 +136,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-12T07:01:35",
+  "last_cycle": "2026-12-12T08:02:10",
   "report_sent": "2026-12-11"
 }
