@@ -39,7 +39,10 @@ DEFAULTS = {
     # 理想价、降价幅度、历史、推送记录都和同路线的单程分开算（见 trip_key）。
     "trip_type": "oneway",
     "return_date": "",          # return：最早回程日 YYYY-MM-DD
-    "return_to": "",            # return：最晚回程日（空 = 和最早回程同一天）
+    "return_to": "",            # return：最晚回程日。gap 模式下自动 = 最晚出发 + 间隔，不由人填
+    # 回程怎么排：gap = 间隔固定（默认，出发和回程差的天数 = 最早回程 − 最早出发，组合数 = 出发天数）；
+    # all = 出发日 × 回程日所有组合（备用，组合多、轮得慢）
+    "return_mode": "gap",
     "note": "",
 }
 SETTINGS_DEFAULTS = {
@@ -134,13 +137,18 @@ def normalize(entry):
             rd = _iso(rd).isoformat()
         except ValueError:
             raise ValueError(f"回程日期格式不对：{rd!r}")
-        rt = str(e.get("return_to") or "").strip() or rd
+        if rd < e["from"]:
+            raise ValueError("回程日期早于最早出发日期")
+        if e.get("return_mode") not in RETURN_MODES:
+            e["return_mode"] = "gap"
+        if e["return_mode"] == "gap":
+            rt = (_iso(e["to"]) + (_iso(rd) - _iso(e["from"]))).isoformat()
+        else:
+            rt = str(e.get("return_to") or "").strip() or rd
         try:
             rt = _iso(rt).isoformat()
         except ValueError:
             raise ValueError(f"最晚回程日期格式不对：{rt!r}")
-        if rd < e["from"]:
-            raise ValueError("回程日期早于最早出发日期")
         if rt < rd:
             raise ValueError("最晚回程早于最早回程，日期填反了")
         if rt < e["to"]:
@@ -161,6 +169,7 @@ def normalize(entry):
 
 TRANSFER_PREFS = ("cheap", "fast", "stopover")
 TRIP_TYPES = ("oneway", "return")
+RETURN_MODES = ("gap", "all")
 
 
 def trip_key(e):
@@ -168,7 +177,9 @@ def trip_key(e):
     把一条航线从单程改成往返（或改回程日）后，新旧价格不会混在一起。旧数据没有这个字段 = oneway。"""
     if e.get("trip_type") == "return" and e.get("return_date"):
         rt = e.get("return_to") or e["return_date"]
-        return f"return:{e['return_date']}" if rt == e["return_date"] else f"return:{e['return_date']}~{rt}"
+        if rt == e["return_date"]:
+            return f"return:{e['return_date']}"
+        return f"return:{e['return_date']}~{rt}" + (":all" if e.get("return_mode") == "all" else "")
     return "oneway"
 
 
@@ -179,6 +190,9 @@ def return_pairs(e, today=True):
     """往返要实搜的 (出发日, 回程日) 组合，回程不早于出发。today=True 时去掉已过去的出发日。"""
     departs = entry_dates(e) if today else [d.isoformat() for d in _days(e["from"], e["to"])
                                              if d.isoformat() not in (e.get("exclude") or [])]
+    if e.get("return_mode", "gap") != "all":
+        gap = _iso(e["return_date"]) - _iso(e["from"])
+        return [(d, (_iso(d) + gap).isoformat()) for d in departs]
     rets = [d.isoformat() for d in _days(e["return_date"], e.get("return_to") or e["return_date"])]
     return [(d, r) for d in departs for r in rets if r >= d]
 
