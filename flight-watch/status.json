@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T14:01:56",
+  "generated_at": "2026-12-12T15:01:37",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-12T14:01",
+      "checked_at": "2026-12-12T15:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -126,7 +126,7 @@
       }
     }
   },
-  "last_cycle": "2026-12-12T14:01:56",
+  "last_cycle": "2026-12-12T15:01:37",
   "last_error": null,
   "trip_ok": true,
   "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1315, \"full_service\": 542, \"lcc\": 540, \"self_transfer\": 819}, null]}}"

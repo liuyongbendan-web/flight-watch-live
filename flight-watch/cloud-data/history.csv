@@ -4639,3 +4639,4 @@ checked_at,route,depart_date,price,airlines,flights,stops,self_transfer,checked_
 2026-12-12T12:02,SYD-HND,2027-04-23,540,Scoot,TR041 TR804,1,False,False,actual,e8e654
 2026-12-12T13:01,SYD-HND,2027-04-23,540,Scoot,TR041 TR804,1,False,False,actual,e8e654
 2026-12-12T14:01,SYD-HND,2027-04-23,540,Scoot,TR041 TR804,1,False,False,actual,e8e654
+2026-12-12T15:01,SYD-HND,2027-04-23,540,Scoot,TR041 TR804,1,False,False,actual,e8e654
