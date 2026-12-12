@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-13T08:01",
+      "checked_at": "2026-12-13T09:01",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
@@ -89,7 +89,7 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 609,
+          "price": 635,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
           "flights": "CZ326 CZ3085",
@@ -109,7 +109,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1383,
+          "price": 1386,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -130,7 +130,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-13T08:02",
+      "checked_at": "2026-12-13T09:02",
       "status": "ok",
       "best": {
         "date": "2027-03-25",
@@ -238,7 +238,7 @@
         },
         "self_transfer": {
           "date": "2027-03-26",
-          "price": 770,
+          "price": 774,
           "currency": "AUD",
           "airlines": "Air China",
           "flights": "CA174 CA1575",
@@ -249,7 +249,7 @@
           "via": "PEK",
           "self_transfer": true,
           "checked_baggage": true,
-          "seats_left": 1,
+          "seats_left": 2,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -264,10 +264,9 @@
       "rt_checked": {
         "2027-03-25|2027-03-29": 777,
         "2027-03-26|2027-03-30": 870
-      },
-      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。"
+      }
     }
   },
-  "last_cycle": "2026-12-13T08:02:49",
+  "last_cycle": "2026-12-13T09:02:19",
   "report_sent": "2026-12-12"
 }
