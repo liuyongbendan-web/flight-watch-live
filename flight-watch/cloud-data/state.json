@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-13T03:01",
+      "checked_at": "2026-12-13T04:01",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
@@ -150,7 +150,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-13T03:02",
+      "checked_at": "2026-12-13T04:02",
       "status": "ok",
       "best": {
         "date": "2027-03-25",
@@ -198,10 +198,10 @@
           "price": 870,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ302 CZ3519",
-          "depart": "2027-03-26 22:05",
-          "arrive": "2027-03-27 11:15",
-          "duration": "16h10m",
+          "flights": "CZ326 CZ3715",
+          "depart": "2027-03-26 11:25",
+          "arrive": "2027-03-27 00:10",
+          "duration": "15h45m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
@@ -260,8 +260,8 @@
           "date": "2027-03-26",
           "price": 770,
           "currency": "AUD",
-          "airlines": "Air China",
-          "flights": "CA174 CA1575",
+          "airlines": "Air China/Shandong Airlines",
+          "flights": "CA174 SC5075",
           "depart": "2027-03-26 10:30",
           "arrive": "2027-03-27 10:25",
           "duration": "26h55m",
@@ -287,6 +287,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-13T03:02:28",
+  "last_cycle": "2026-12-13T04:02:35",
   "report_sent": "2026-12-12"
 }
