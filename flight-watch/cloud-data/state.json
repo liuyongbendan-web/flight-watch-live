@@ -1,11 +1,11 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-13T05:02",
+      "checked_at": "2026-12-13T06:01",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
-        "price": 595,
+        "price": 540,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR041 TR804",
@@ -26,7 +26,7 @@
       "per_day": {
         "2027-04-23": {
           "date": "2027-04-23",
-          "price": 595,
+          "price": 540,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -49,7 +49,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 595,
+          "price": 540,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -69,7 +69,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 595,
+          "price": 540,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -89,13 +89,13 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 604,
+          "price": 542,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ302 CZ3085",
+          "flights": "CZ302 CZ385",
           "depart": "2027-04-23 21:45",
-          "arrive": "2027-04-24 19:55",
-          "duration": "23h10m",
+          "arrive": "2027-04-24 14:20",
+          "duration": "17h35m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
@@ -107,9 +107,29 @@
           "trip_type": "oneway",
           "return_date": ""
         },
+        "self_transfer": {
+          "date": "2027-04-23",
+          "price": 818,
+          "currency": "AUD",
+          "airlines": "HK Express/Hong Kong Airlines",
+          "flights": "HX018 UO624",
+          "depart": "2027-04-23 11:05",
+          "arrive": "2027-04-24 04:55",
+          "duration": "18h50m",
+          "stops": 1,
+          "via": "HKG",
+          "self_transfer": true,
+          "checked_baggage": false,
+          "seats_left": 1,
+          "budget": true,
+          "complete": true,
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "trip_type": "oneway",
+          "return_date": ""
+        },
         "direct": {
           "date": "2027-04-23",
-          "price": 1358,
+          "price": 1308,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -130,7 +150,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-13T05:02",
+      "checked_at": "2026-12-13T06:02",
       "status": "ok",
       "best": {
         "date": "2027-03-25",
@@ -267,6 +287,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-13T05:02:59",
+  "last_cycle": "2026-12-13T06:02:14",
   "report_sent": "2026-12-12"
 }
