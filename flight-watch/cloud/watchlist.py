@@ -35,6 +35,10 @@ DEFAULTS = {
     "stopover_city": "",        # stopover：停留城市代码，如 BKK
     "stopover_min_h": 12,       # stopover：至少停几小时
     "stopover_max_h": 48,       # stopover：最多停几小时
+    # 票种：oneway = 单程；return = 两地往返的一张票（盯往返总价，回程日固定）。往返是独立的一条航线，
+    # 理想价、降价幅度、历史、推送记录都和同路线的单程分开算（见 trip_key）。
+    "trip_type": "oneway",
+    "return_date": "",          # return：回程日 YYYY-MM-DD
     "note": "",
 }
 SETTINGS_DEFAULTS = {
@@ -118,10 +122,38 @@ def normalize(entry):
         if e["snipe_at"]:
             raise ValueError("中转停留每轮要查好几次，做不到每 45 秒一次的定时盯价，请清空定时盯价")
         e["auto_prepare"] = False      # 两张票的组合没法自动备下单页
+
+    if e["trip_type"] not in TRIP_TYPES:
+        e["trip_type"] = "oneway"
+    if e["trip_type"] == "return":
+        rd = str(e.get("return_date") or "").strip()
+        if not rd:
+            raise ValueError("往返要填回程日期")
+        try:
+            rd = _iso(rd).isoformat()
+        except ValueError:
+            raise ValueError(f"回程日期格式不对：{rd!r}")
+        if rd < e["to"]:
+            raise ValueError("回程日期早于最晚出发日期")
+        if e["transfer_pref"] == "stopover":
+            raise ValueError("往返不支持「中转玩一玩」，请改成便宜优先或越快越好")
+        e["return_date"] = rd
+        e["auto_prepare"] = False      # 下单页第二步选回程没验证过，往返不自动备下单页
+    else:
+        e["return_date"] = ""
     return e
 
 
 TRANSFER_PREFS = ("cheap", "fast", "stopover")
+TRIP_TYPES = ("oneway", "return")
+
+
+def trip_key(e):
+    """统计口径：单程 oneway，往返 return:回程日。历史、7 天新低、推送去重都按 entry_id + 它分开算，
+    把一条航线从单程改成往返（或改回程日）后，新旧价格不会混在一起。旧数据没有这个字段 = oneway。"""
+    if e.get("trip_type") == "return" and e.get("return_date"):
+        return f"return:{e['return_date']}"
+    return "oneway"
 
 # 同一城市的多个机场：停留城市填城市码，中转记录里是机场码
 CITY_AIRPORTS = {

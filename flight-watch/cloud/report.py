@@ -49,6 +49,7 @@ def load_series(entry, since, all_entries=()):
     """
     route = f"{entry['origin']}-{entry['destination']}"
     days = set(watchlist.entry_dates(entry)) or {entry["from"]}
+    trip = watchlist.trip_key(entry)
 
     def unambiguous(day):
         return sum(1 for e in all_entries if f"{e['origin']}-{e['destination']}" == route
@@ -63,7 +64,9 @@ def load_series(entry, since, all_entries=()):
                 eid = r.get("entry_id") or ""
                 if eid and eid != entry["id"]:
                     continue
-                if not eid and not unambiguous(r["depart_date"]):
+                if watch.row_trip(r) != trip:      # 单程和往返分开统计
+                    continue
+                if not eid and (trip != "oneway" or not unambiguous(r["depart_date"])):
                     continue
                 t = datetime.fromisoformat(r["checked_at"])
                 if t < since:
@@ -85,7 +88,7 @@ def load_kind_series(entry, since):
     try:
         with open(watch.TYPES_HISTORY) as f:
             for r in csv.DictReader(f):
-                if r["entry_id"] != entry["id"]:
+                if r["entry_id"] != entry["id"] or watch.row_trip(r) != watchlist.trip_key(entry):
                     continue
                 t = datetime.fromisoformat(r["checked_at"])
                 if t >= since:
@@ -107,10 +110,15 @@ def _segments(series):
     return segs
 
 
-def summarize(entry, series, prev, kinds=None):
-    route = f"{entry['origin']}→{entry['destination']}"
+def _head(entry, arrow="→"):
     dates = entry["from"][5:] if entry["from"] == entry["to"] else f"{entry['from'][5:]}~{entry['to'][5:]}"
-    head = f"{route} {dates}"
+    if watchlist.trip_key(entry) != "oneway":
+        return f"{entry['origin']}⇄{entry['destination']} {dates} 往返（返 {entry['return_date'][5:]}，往返总价）"
+    return f"{entry['origin']}{arrow}{entry['destination']} {dates}"
+
+
+def summarize(entry, series, prev, kinds=None):
+    head = _head(entry)
     if not series:
         return f"{head}：过去 24 小时没有查到数据"
     prices = [p for _, p, _ in series]
@@ -136,9 +144,7 @@ def draw(entries, now):
     n = len(entries)
     fig, axes = plt.subplots(n, 1, figsize=(8, 2.6 * n), squeeze=False)
     for ax, (entry, series) in zip(axes[:, 0], entries):
-        route = f"{entry['origin']} → {entry['destination']}"
-        dates = entry["from"][5:] if entry["from"] == entry["to"] else f"{entry['from'][5:]}~{entry['to'][5:]}"
-        ax.set_title(f"{route}  {dates}", loc="left", fontsize=12, fontweight="bold")
+        ax.set_title(_head(entry, " → "), loc="left", fontsize=12, fontweight="bold")
         ax.set_xlim(since, now)
         ax.xaxis.set_major_locator(mdates.HourLocator(byhour=range(0, 24, 3)))
         ax.xaxis.set_major_formatter(mdates.DateFormatter("%H:%M"))

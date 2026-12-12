@@ -125,6 +125,11 @@ def trip_healthy():
 _worker = None
 
 
+def _return_arg(entry):
+    """往返：带上回程日，Trip.com 返回往返总价（列表只列去程航班，回程在它页面第二步选）。"""
+    return {"return_date": entry["return_date"]} if watchlist.trip_key(entry) != "oneway" else {}
+
+
 def search(entry, day):
     if CLOUD:
         global _worker
@@ -133,10 +138,10 @@ def search(entry, day):
         if _worker is None:
             _worker = BrowserWorker()
         return flights.search_flights(_worker, origin=entry["origin"], destination=entry["destination"],
-                                      depart_date=day, adults=entry["adults"], limit=500)
+                                      depart_date=day, adults=entry["adults"], limit=500, **_return_arg(entry))
     text = mcp_call("search_flights", {
         "origin": entry["origin"], "destination": entry["destination"],
-        "depart_date": day, "adults": entry["adults"], "limit": 500, "detail": True,
+        "depart_date": day, "adults": entry["adults"], "limit": 500, "detail": True, **_return_arg(entry),
     })
     marker = "--- 完整数据 ---"
     if marker not in text:
@@ -218,13 +223,15 @@ def _summary(f, data, day):
         "budget": bool(f.get("budget_airline")),
         "complete": data.get("complete", True),
         "url": data["query"]["url"],
+        "trip_type": "return" if data["query"].get("return_date") else "oneway",
+        "return_date": data["query"].get("return_date") or "",
     }
 
 
 # ── 一条清单的一轮检查 ──────────────────────────────────────
 
 def check_entry(entry):
-    if entry.get("transfer_pref") == "stopover":
+    if entry.get("transfer_pref") == "stopover" and watchlist.trip_key(entry) == "oneway":
         return check_stopover(entry)
     return check_direct(entry)
 
@@ -420,21 +427,32 @@ def check_stopover(entry):
 
 
 HISTORY_COLS = ["checked_at", "route", "depart_date", "price", "airlines", "flights", "stops",
-                "self_transfer", "checked_baggage", "data_type", "entry_id"]
+                "self_transfer", "checked_baggage", "data_type", "entry_id", "trip"]
+
+
+def _migrate_csv(path, cols):
+    """表头少了新列就补上，旧行新列留空（trip 空 = 单程）。"""
+    if not os.path.exists(path):
+        return
+    with open(path) as f:
+        header = f.readline().strip().split(",")
+    if header == cols:
+        return
+    with open(path) as f:
+        rows = list(csv.reader(f))[1:]
+    with open(path, "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(cols)
+        w.writerows(r + [""] * (len(cols) - len(r)) for r in rows)
+
+
+def row_trip(r):
+    return r.get("trip") or "oneway"
 
 
 def record_history(entry, per_day):
     """每轮每条清单写一行/日期。entry_id 用来区分同航线同日期、筛选条件不同的两条清单。"""
-    if os.path.exists(HISTORY):
-        with open(HISTORY) as f:
-            header = f.readline().strip().split(",")
-        if header != HISTORY_COLS:            # 旧格式：补上表头列，旧行 entry_id 留空
-            with open(HISTORY) as f:
-                rows = list(csv.reader(f))[1:]
-            with open(HISTORY, "w", newline="") as f:
-                w = csv.writer(f)
-                w.writerow(HISTORY_COLS)
-                w.writerows(r + [""] * (len(HISTORY_COLS) - len(r)) for r in rows)
+    _migrate_csv(HISTORY, HISTORY_COLS)       # 旧格式：补上表头列，旧行 entry_id / trip 留空
     new = not os.path.exists(HISTORY)
     with open(HISTORY, "a", newline="") as f:
         w = csv.writer(f)
@@ -445,10 +463,11 @@ def record_history(entry, per_day):
             if b:
                 w.writerow([now, f"{entry['origin']}-{entry['destination']}", day, b["price"],
                             b["airlines"], b["flights"], b["stops"], b["self_transfer"],
-                            b["checked_baggage"], "actual" if b["complete"] else "upper-bound", entry["id"]])
+                            b["checked_baggage"], "actual" if b["complete"] else "upper-bound", entry["id"],
+                            watchlist.trip_key(entry)])
 
 
-TYPES_COLS = ["checked_at", "entry_id", "route", "kind", "price", "depart_date", "airlines", "flights"]
+TYPES_COLS = ["checked_at", "entry_id", "route", "kind", "price", "depart_date", "airlines", "flights", "trip"]
 
 
 def record_types(entry, by_type):
@@ -456,6 +475,7 @@ def record_types(entry, by_type):
     rows = [(k, by_type[k]) for k in ("lcc", "full_service") if by_type.get(k)]
     if not rows:
         return
+    _migrate_csv(TYPES_HISTORY, TYPES_COLS)
     new = not os.path.exists(TYPES_HISTORY)
     with open(TYPES_HISTORY, "a", newline="") as f:
         w = csv.writer(f)
@@ -464,7 +484,7 @@ def record_types(entry, by_type):
         now = datetime.now().isoformat(timespec="minutes")
         for k, b in rows:
             w.writerow([now, entry["id"], f"{entry['origin']}-{entry['destination']}", k, b["price"],
-                        b["date"], b["airlines"], b["flights"]])
+                        b["date"], b["airlines"], b["flights"], watchlist.trip_key(entry)])
 
 
 def cloud_alive():
@@ -506,7 +526,7 @@ def recent_low(entry, now=None):
     try:
         with open(HISTORY) as f:
             for r in csv.DictReader(f):
-                if r.get("entry_id") != entry["id"]:
+                if r.get("entry_id") != entry["id"] or row_trip(r) != watchlist.trip_key(entry):
                     continue
                 if datetime.fromisoformat(r["checked_at"]) >= now - LOW_WINDOW:
                     prices.append(float(r["price"]))
@@ -527,6 +547,9 @@ def maybe_notify(entry, best, sent, passenger="乘机人", urgent=False, send=Tr
     key = f"{entry['origin']}-{entry['destination']}|{best['date']}"
     if best.get("stopover"):
         key = f"{entry['origin']}-{best['stopover']['city']}-{entry['destination']}|{best['date']}"
+    trip = watchlist.trip_key(entry)
+    if trip != "oneway":
+        key += f"|{trip}"          # 往返单独记「上次推送价」，和同路线同日的单程互不挡（旧键 = 单程）
     last = sent.get(key)
     # 两种情况会推：比上次推送再便宜 ≥A$5；或者创了过去 7 天的新低（比这 7 天任何一次都低）
     margin = entry.get("low_margin")
@@ -540,6 +563,16 @@ def maybe_notify(entry, best, sent, passenger="乘机人", urgent=False, send=Tr
             title += f" 🔻7天新低（前低 {week_low:.0f}）"
         if send:
             push(title, body, click=click, priority="urgent" if urgent else "high")
+        sent[key] = {"price": best["price"], "at": datetime.now().isoformat(timespec="minutes")}
+        log(f"已推送 {title}")
+        return True
+
+    if trip != "oneway":
+        title, body = _return_message(entry, best, passenger)
+        if new_low:
+            title += f" 🔻7天新低（前低 {week_low:.0f}）"
+        if send:
+            push(title, body, click=best["url"], priority="urgent" if urgent else "high")
         sent[key] = {"price": best["price"], "at": datetime.now().isoformat(timespec="minutes")}
         log(f"已推送 {title}")
         return True
@@ -574,6 +607,33 @@ def maybe_notify(entry, best, sent, passenger="乘机人", urgent=False, send=Tr
     sent[key] = {"price": best["price"], "at": datetime.now().isoformat(timespec="minutes")}
     log(f"已推送 {title}")
     return True
+
+
+def _return_message(entry, best, passenger):
+    rd = entry["return_date"]
+    title = (f"✈️ {entry['origin']}⇄{entry['destination']} 往返 {best['date'][5:]}–{rd[5:]} "
+             f"A${best['price']:.0f}（理想价 {entry['max_price']:.0f}）")
+    tags = ["直飞" if best["stops"] == 0 else f"{best['stops']}转 经{best['via']}",
+            "含托运" if best["checked_baggage"] else "仅手提"]
+    if best["self_transfer"]:
+        tags.append("⚠️自行转机")
+    if best["seats_left"] and best["seats_left"] <= 5:
+        tags.append(f"仅剩{best['seats_left']}座")
+    promo = entry.get("promo_code")
+    body = (f"往返总价 A${best['price']:.0f}，回程 {rd}\n"
+            f"去程：{best['airlines']} [{best['flights']}]\n"
+            f"{best['depart'][11:]} 起飞 → {best['arrive'][5:]} 到达，{best['duration']}\n"
+            f"{' · '.join(tags)}\n"
+            "回程具体哪班 Trip.com 列表页不显示，要在它页面第二步选。\n"
+            + ("" if best["complete"] else "（本次只解析到部分结果，实际可能更便宜）\n")
+            + "\n手动下单：\n"
+            f"1. 点开本通知 → 点「Cheapest」\n"
+            f"2. 找 {best['depart'][11:]} 起飞、{best['flights']} 那班 → Select\n"
+            "3. 第二步选回程：按价格排，最便宜那班就是推送价\n"
+            f"4. 勾 {passenger} → 保险/TripFlex 选不要 → Next\n"
+            + (f"5. 优惠码栏填 {promo}\n" if promo else "5. 自动套的银联优惠码不用就点掉「Applied」\n")
+            + "6. 到付款页，有倒计时，付款前核对总价")
+    return title, body
 
 
 def _stopover_message(entry, best, passenger):
@@ -679,7 +739,7 @@ def run_snipe(entry):
             sent = load_json(SENT, {})
             if maybe_notify(entry, best, sent, passenger=passenger, urgent=True):
                 save_json(SENT, sent)
-                if entry.get("auto_prepare"):
+                if entry.get("auto_prepare") and watchlist.trip_key(entry) == "oneway":
                     st = load_json(STATE, {})
                     st.setdefault("entries", {}).setdefault(entry["id"], {})["best"] = best
                     save_json(STATE, st)
@@ -750,7 +810,8 @@ def check_once(verbose=False):
             if maybe_notify(entry, best, sent, passenger=data["settings"].get("passenger_name", "乘机人"),
                             send=CLOUD or not cloud_alive(), week_low=week_low):
                 save_json(SENT, sent)
-                if entry.get("auto_prepare") and not CLOUD and not best.get("stopover"):
+                if (entry.get("auto_prepare") and not CLOUD and not best.get("stopover")
+                        and watchlist.trip_key(entry) == "oneway"):
                     save_json(STATE, state)   # prepare.py 从 state 读这一班，必须先落盘
                     launch_prepare(entry)
         except Exception as e:
