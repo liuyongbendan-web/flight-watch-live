@@ -43,6 +43,7 @@ DEFAULTS = {
     # 回程怎么排：gap = 间隔固定（默认，出发和回程差的天数 = 最早回程 − 最早出发，组合数 = 出发天数）；
     # all = 出发日 × 回程日所有组合（备用，组合多、轮得慢）
     "return_mode": "gap",
+    "pairs_per_round": None,    # 往返每轮实搜几对；None = 一轮查完（上限 MAX_PAIRS_PER_ROUND，超过就轮流查）
     "note": "",
 }
 SETTINGS_DEFAULTS = {
@@ -158,6 +159,17 @@ def normalize(entry):
         if len(return_pairs({**e, "return_date": rd, "return_to": rt}, today=False)) > MAX_RETURN_PAIRS:
             raise ValueError(f"出发日 × 回程日的组合超过 {MAX_RETURN_PAIRS} 个，查一轮太久，请缩小日期区间")
         e["return_to"] = rt
+        ppr = e.get("pairs_per_round")
+        if ppr in ("", None):
+            e["pairs_per_round"] = None
+        else:
+            try:
+                ppr = int(ppr)
+            except (TypeError, ValueError):
+                raise ValueError("每轮查几对要填整数")
+            if not 1 <= ppr <= MAX_PAIRS_PER_ROUND:
+                raise ValueError(f"每轮查几对要在 1–{MAX_PAIRS_PER_ROUND} 之间")
+            e["pairs_per_round"] = ppr
         if e["transfer_pref"] == "stopover":
             raise ValueError("往返不支持「中转玩一玩」，请改成便宜优先或越快越好")
         e["return_date"] = rd
@@ -184,6 +196,8 @@ def trip_key(e):
 
 
 MAX_RETURN_PAIRS = 60
+# 一条往返每轮最多实搜几对：一次约 45 秒，20 对约 15 分钟，云端单次运行上限 25 分钟还要留给其他航线
+MAX_PAIRS_PER_ROUND = 20
 
 
 def return_pairs(e, today=True):

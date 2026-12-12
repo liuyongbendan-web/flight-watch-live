@@ -242,12 +242,15 @@ def check_entry(entry, prev=None):
     return check_direct(entry)
 
 
-RETURN_SEARCHES = 3      # 往返每轮最多实搜几个 (出发日, 回程日) 组合
+def pairs_per_round(entry, total):
+    """往返这一轮实搜几对：默认一轮查完；Robin 在页面上设了每轮几对就按他的；都不超过 MAX_PAIRS_PER_ROUND。"""
+    n = entry.get("pairs_per_round") or total
+    return max(1, min(int(n), total, watchlist.MAX_PAIRS_PER_ROUND))
 
 
 def check_return(entry, prev):
     """往返：出发日 × 回程日的每个组合都要单独实搜（Trip.com 往返价格日历只随出发日变、偏差大，挑不了回程日）。
-    每轮先复查上一轮最便宜的那一对，再按游标轮流查后面的组合，几轮下来把全部组合查一遍。
+    默认一轮查完；组合多、Robin 设了每轮几对时，先复查上一轮最便宜的那一对，再按游标轮流查后面的组合。
     推送只认本轮实搜到的价格。"""
     pairs = watchlist.return_pairs(entry)
     if not pairs:
@@ -259,7 +262,7 @@ def check_return(entry, prev):
         todo.append(last)
     cursor = prev.get("rt_cursor", 0) if prev.get("trip") == watchlist.trip_key(entry) else 0
     i = cursor % len(pairs)
-    while len(todo) < min(RETURN_SEARCHES, len(pairs)):
+    while len(todo) < pairs_per_round(entry, len(pairs)):
         if pairs[i] not in todo:
             todo.append(pairs[i])
         i = (i + 1) % len(pairs)
@@ -281,7 +284,8 @@ def check_return(entry, prev):
     found = [b for b in per_day.values() if b]
     best = min(found, key=lambda b: b["price"]) if found else None
     return {"status": "ok", "per_day": per_day, "calendar": calendar, "best": best, "by_type": types,
-            "trip": watchlist.trip_key(entry), "rt_cursor": i, "rt_total": len(pairs), "rt_checked": pair_prices}
+            "trip": watchlist.trip_key(entry), "rt_cursor": i, "rt_total": len(pairs), "rt_per_round": len(todo),
+            "rt_checked": pair_prices}
 
 
 def check_direct(entry):
@@ -855,7 +859,7 @@ def check_once(verbose=False):
             "checked_at": datetime.now().isoformat(timespec="minutes"),
             "status": r["status"], "best": best,
             "per_day": r["per_day"], "calendar": r["calendar"], "by_type": r["by_type"],
-            **{k: r[k] for k in ("trip", "rt_cursor", "rt_total", "rt_checked") if k in r},
+            **{k: r[k] for k in ("trip", "rt_cursor", "rt_total", "rt_per_round", "rt_checked") if k in r},
         }
         try:
             # 云端在跑时，推送由云端发；Mac 只负责「自动备好下单页」，自己不再推，免得重复
