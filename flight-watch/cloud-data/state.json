@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-12T23:01",
+      "checked_at": "2026-12-13T00:01",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
@@ -89,18 +89,18 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 570,
+          "price": 542,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ326 CZ3085",
-          "depart": "2027-04-23 10:05",
-          "arrive": "2027-04-24 19:55",
-          "duration": "34h50m",
+          "flights": "CZ302 CZ385",
+          "depart": "2027-04-23 21:45",
+          "arrive": "2027-04-24 14:20",
+          "duration": "17h35m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 5,
+          "seats_left": 9,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -109,7 +109,7 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 813,
+          "price": 819,
           "currency": "AUD",
           "airlines": "HK Express/Hong Kong Airlines",
           "flights": "HX018 UO624",
@@ -120,7 +120,7 @@
           "via": "HKG",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 1,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -150,7 +150,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-12T23:02",
+      "checked_at": "2026-12-13T00:02",
       "status": "ok",
       "best": {
         "date": "2027-03-25",
@@ -287,6 +287,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-12T23:02:29",
+  "last_cycle": "2026-12-13T00:02:36",
   "report_sent": "2026-12-12"
 }
