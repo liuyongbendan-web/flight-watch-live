@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T17:02:02",
+  "generated_at": "2026-12-12T18:01:44",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-12T17:01",
+      "checked_at": "2026-12-12T18:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -63,18 +63,18 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 542,
+          "price": 587,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ302 CZ385",
-          "depart": "2027-04-23 21:45",
-          "arrive": "2027-04-24 14:20",
-          "duration": "17h35m",
+          "flights": "CZ326 CZ3085",
+          "depart": "2027-04-23 10:05",
+          "arrive": "2027-04-24 19:55",
+          "duration": "34h50m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 9,
+          "seats_left": 4,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD"
@@ -126,8 +126,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-12T17:02:01",
+  "last_cycle": "2026-12-12T18:01:44",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1308, \"full_service\": 542, \"lcc\": 540, \"self_transfer\": 819}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1308, \"full_service\": 587, \"lcc\": 540, \"self_transfer\": 819}, null]}}"
 }
