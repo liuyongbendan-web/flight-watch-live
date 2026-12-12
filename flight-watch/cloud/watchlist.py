@@ -38,7 +38,8 @@ DEFAULTS = {
     # 票种：oneway = 单程；return = 两地往返的一张票（盯往返总价，回程日固定）。往返是独立的一条航线，
     # 理想价、降价幅度、历史、推送记录都和同路线的单程分开算（见 trip_key）。
     "trip_type": "oneway",
-    "return_date": "",          # return：回程日 YYYY-MM-DD
+    "return_date": "",          # return：最早回程日 YYYY-MM-DD
+    "return_to": "",            # return：最晚回程日（空 = 和最早回程同一天）
     "note": "",
 }
 SETTINGS_DEFAULTS = {
@@ -133,14 +134,28 @@ def normalize(entry):
             rd = _iso(rd).isoformat()
         except ValueError:
             raise ValueError(f"回程日期格式不对：{rd!r}")
-        if rd < e["to"]:
-            raise ValueError("回程日期早于最晚出发日期")
+        rt = str(e.get("return_to") or "").strip() or rd
+        try:
+            rt = _iso(rt).isoformat()
+        except ValueError:
+            raise ValueError(f"最晚回程日期格式不对：{rt!r}")
+        if rd < e["from"]:
+            raise ValueError("回程日期早于最早出发日期")
+        if rt < rd:
+            raise ValueError("最晚回程早于最早回程，日期填反了")
+        if rt < e["to"]:
+            raise ValueError("最晚回程早于最晚出发日期")
+        if (_iso(rt) - _iso(rd)).days > 40:
+            raise ValueError("回程区间最多 41 天")
+        if len(return_pairs({**e, "return_date": rd, "return_to": rt}, today=False)) > MAX_RETURN_PAIRS:
+            raise ValueError(f"出发日 × 回程日的组合超过 {MAX_RETURN_PAIRS} 个，查一轮太久，请缩小日期区间")
+        e["return_to"] = rt
         if e["transfer_pref"] == "stopover":
             raise ValueError("往返不支持「中转玩一玩」，请改成便宜优先或越快越好")
         e["return_date"] = rd
         e["auto_prepare"] = False      # 下单页第二步选回程没验证过，往返不自动备下单页
     else:
-        e["return_date"] = ""
+        e["return_date"] = e["return_to"] = ""
     return e
 
 
@@ -152,8 +167,27 @@ def trip_key(e):
     """统计口径：单程 oneway，往返 return:回程日。历史、7 天新低、推送去重都按 entry_id + 它分开算，
     把一条航线从单程改成往返（或改回程日）后，新旧价格不会混在一起。旧数据没有这个字段 = oneway。"""
     if e.get("trip_type") == "return" and e.get("return_date"):
-        return f"return:{e['return_date']}"
+        rt = e.get("return_to") or e["return_date"]
+        return f"return:{e['return_date']}" if rt == e["return_date"] else f"return:{e['return_date']}~{rt}"
     return "oneway"
+
+
+MAX_RETURN_PAIRS = 60
+
+
+def return_pairs(e, today=True):
+    """往返要实搜的 (出发日, 回程日) 组合，回程不早于出发。today=True 时去掉已过去的出发日。"""
+    departs = entry_dates(e) if today else [d.isoformat() for d in _days(e["from"], e["to"])
+                                             if d.isoformat() not in (e.get("exclude") or [])]
+    rets = [d.isoformat() for d in _days(e["return_date"], e.get("return_to") or e["return_date"])]
+    return [(d, r) for d in departs for r in rets if r >= d]
+
+
+def _days(a, b):
+    d, end = _iso(a), _iso(b)
+    while d <= end:
+        yield d
+        d += timedelta(days=1)
 
 # 同一城市的多个机场：停留城市填城市码，中转记录里是机场码
 CITY_AIRPORTS = {

@@ -126,8 +126,11 @@ _worker = None
 
 
 def _return_arg(entry):
-    """往返：带上回程日，Trip.com 返回往返总价（列表只列去程航班，回程在它页面第二步选）。"""
-    return {"return_date": entry["return_date"]} if watchlist.trip_key(entry) != "oneway" else {}
+    """往返：带上回程日，Trip.com 返回往返总价（列表只列去程航班，回程在它页面第二步选）。
+    回程是区间时由 check_return 逐个组合传入具体回程日（entry["_ret"]）。"""
+    if watchlist.trip_key(entry) == "oneway":
+        return {}
+    return {"return_date": entry.get("_ret") or entry["return_date"]}
 
 
 def search(entry, day):
@@ -230,10 +233,55 @@ def _summary(f, data, day):
 
 # ── 一条清单的一轮检查 ──────────────────────────────────────
 
-def check_entry(entry):
-    if entry.get("transfer_pref") == "stopover" and watchlist.trip_key(entry) == "oneway":
+def check_entry(entry, prev=None):
+    """prev：这条航线上一轮的结果（往返区间靠它接着轮查下一批组合）。"""
+    if watchlist.trip_key(entry) != "oneway":
+        return check_return(entry, prev or {})
+    if entry.get("transfer_pref") == "stopover":
         return check_stopover(entry)
     return check_direct(entry)
+
+
+RETURN_SEARCHES = 3      # 往返每轮最多实搜几个 (出发日, 回程日) 组合
+
+
+def check_return(entry, prev):
+    """往返：出发日 × 回程日的每个组合都要单独实搜（Trip.com 往返价格日历只随出发日变、偏差大，挑不了回程日）。
+    每轮先复查上一轮最便宜的那一对，再按游标轮流查后面的组合，几轮下来把全部组合查一遍。
+    推送只认本轮实搜到的价格。"""
+    pairs = watchlist.return_pairs(entry)
+    if not pairs:
+        return {"status": "expired", "per_day": {}, "calendar": []}
+    pb = (prev.get("best") or {}) if prev.get("trip") == watchlist.trip_key(entry) else {}
+    todo = []
+    last = (pb.get("date"), pb.get("return_date"))
+    if last in pairs:
+        todo.append(last)
+    cursor = prev.get("rt_cursor", 0) if prev.get("trip") == watchlist.trip_key(entry) else 0
+    i = cursor % len(pairs)
+    while len(todo) < min(RETURN_SEARCHES, len(pairs)):
+        if pairs[i] not in todo:
+            todo.append(pairs[i])
+        i = (i + 1) % len(pairs)
+
+    per_day, types, pair_prices, calendar = {}, {}, {}, []
+    for n, (d, r) in enumerate(todo):
+        if n:
+            time.sleep(5)
+        e2 = {**entry, "_ret": r}
+        data = search(e2, d)
+        b = best_of(data, e2, d)
+        pair_prices[f"{d}|{r}"] = b["price"] if b else None
+        if b and (d not in per_day or not per_day[d] or b["price"] < per_day[d]["price"]):
+            per_day[d] = b
+        per_day.setdefault(d, None)
+        for c, v in by_category(data, e2, d).items():
+            if c not in types or v["price"] < types[c]["price"]:
+                types[c] = v
+    found = [b for b in per_day.values() if b]
+    best = min(found, key=lambda b: b["price"]) if found else None
+    return {"status": "ok", "per_day": per_day, "calendar": calendar, "best": best, "by_type": types,
+            "trip": watchlist.trip_key(entry), "rt_cursor": i, "rt_total": len(pairs), "rt_checked": pair_prices}
 
 
 def check_direct(entry):
@@ -549,7 +597,8 @@ def maybe_notify(entry, best, sent, passenger="乘机人", urgent=False, send=Tr
         key = f"{entry['origin']}-{best['stopover']['city']}-{entry['destination']}|{best['date']}"
     trip = watchlist.trip_key(entry)
     if trip != "oneway":
-        key += f"|{trip}"          # 往返单独记「上次推送价」，和同路线同日的单程互不挡（旧键 = 单程）
+        # 往返单独记「上次推送价」，和同路线同日的单程互不挡（旧键 = 单程）；回程是区间时再按具体回程日分开
+        key += f"|{trip}|{best.get('return_date', '')}"
     last = sent.get(key)
     # 两种情况会推：比上次推送再便宜 ≥A$5；或者创了过去 7 天的新低（比这 7 天任何一次都低）
     margin = entry.get("low_margin")
@@ -610,7 +659,7 @@ def maybe_notify(entry, best, sent, passenger="乘机人", urgent=False, send=Tr
 
 
 def _return_message(entry, best, passenger):
-    rd = entry["return_date"]
+    rd = best.get("return_date") or entry["return_date"]
     title = (f"✈️ {entry['origin']}⇄{entry['destination']} 往返 {best['date'][5:]}–{rd[5:]} "
              f"A${best['price']:.0f}（理想价 {entry['max_price']:.0f}）")
     tags = ["直飞" if best["stops"] == 0 else f"{best['stops']}转 经{best['via']}",
@@ -732,9 +781,11 @@ def run_snipe(entry):
 
     outcome = "窗口内没出现达标价格"
     passenger = watchlist.load()["settings"].get("passenger_name", "乘机人")
+    snap = None                    # 往返区间：每次接着上一轮的游标查下一批组合
     while datetime.now() <= end:
         try:
-            best = check_entry(entry).get("best")
+            snap = check_entry(entry, snap)
+            best = snap.get("best")
             log(f"⏰ {route} 当前最低 " + (f"A${best['price']} {best['date']}" if best else "无"))
             sent = load_json(SENT, {})
             if maybe_notify(entry, best, sent, passenger=passenger, urgent=True):
@@ -787,7 +838,7 @@ def check_once(verbose=False):
             continue
         route = f"{entry['origin']}→{entry['destination']} {entry['from']}~{entry['to']}"
         try:
-            r = check_entry(entry)
+            r = check_entry(entry, results.get(entry["id"]))
         except Exception as e:
             log(f"{route} 查价失败: {type(e).__name__}: {e}")
             results[entry["id"]] = {**results.get(entry["id"], {}), "error": str(e),
@@ -804,6 +855,7 @@ def check_once(verbose=False):
             "checked_at": datetime.now().isoformat(timespec="minutes"),
             "status": r["status"], "best": best,
             "per_day": r["per_day"], "calendar": r["calendar"], "by_type": r["by_type"],
+            **{k: r[k] for k in ("trip", "rt_cursor", "rt_total", "rt_checked") if k in r},
         }
         try:
             # 云端在跑时，推送由云端发；Mac 只负责「自动备好下单页」，自己不再推，免得重复
