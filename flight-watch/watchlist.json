@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:25:12",
+  "updated": "2026-12-12T22:34:38",
   "entries": [
     {
       "origin": "SYD",
@@ -25,6 +25,41 @@
       "stopover_min_h": 12,
       "stopover_max_h": 48,
       "id": "e8e654",
+      "enabled": true,
+      "exclude": []
+    },
+    {
+      "origin": "SYD",
+      "destination": "TAO",
+      "from": "2027-03-25",
+      "to": "2027-03-26",
+      "max_price": 600,
+      "max_stops": 1,
+      "depart_slots": [
+        "morning",
+        "evening"
+      ],
+      "allow_self_transfer": false,
+      "need_bag": false,
+      "auto_prepare": false,
+      "promo_code": "",
+      "snipe_at": "",
+      "arrive_by": "",
+      "trip_type": "return",
+      "return_date": "2027-03-29",
+      "return_to": "2027-03-30",
+      "return_mode": "gap",
+      "pairs_per_round": null,
+      "adults": 1,
+      "note": "",
+      "transfer_pref": "cheap",
+      "low_margin": 10,
+      "max_duration_h": null,
+      "max_layover_h": null,
+      "stopover_city": "",
+      "stopover_min_h": 12,
+      "stopover_max_h": 48,
+      "id": "dbdcc6",
       "enabled": true,
       "exclude": []
     }
