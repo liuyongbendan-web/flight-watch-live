@@ -138,8 +138,8 @@ def normalize(entry):
             rd = _iso(rd).isoformat()
         except ValueError:
             raise ValueError(f"回程日期格式不对：{rd!r}")
-        if rd < e["from"]:
-            raise ValueError("回程日期早于最早出发日期")
+        if rd <= e["from"]:
+            raise ValueError("回程要晚于去程：最早回程至少是最早出发的第二天")
         if e.get("return_mode") not in RETURN_MODES:
             e["return_mode"] = "gap"
         if e["return_mode"] == "gap":
@@ -208,7 +208,7 @@ def return_pairs(e, today=True):
         gap = _iso(e["return_date"]) - _iso(e["from"])
         return [(d, (_iso(d) + gap).isoformat()) for d in departs]
     rets = [d.isoformat() for d in _days(e["return_date"], e.get("return_to") or e["return_date"])]
-    return [(d, r) for d in departs for r in rets if r >= d]
+    return [(d, r) for d in departs for r in rets if r > d]
 
 
 def _days(a, b):
