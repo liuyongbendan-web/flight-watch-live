@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T21:01:50",
+  "generated_at": "2026-12-12T22:01:47",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-12T21:01",
+      "checked_at": "2026-12-12T22:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -63,37 +63,37 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 542,
+          "price": 570,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ302 CZ385",
-          "depart": "2027-04-23 21:45",
-          "arrive": "2027-04-24 14:20",
-          "duration": "17h35m",
+          "flights": "CZ326 CZ3085",
+          "depart": "2027-04-23 10:05",
+          "arrive": "2027-04-24 19:55",
+          "duration": "34h50m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 9,
+          "seats_left": 5,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD"
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 819,
+          "price": 741,
           "currency": "AUD",
-          "airlines": "HK Express/Hong Kong Airlines",
-          "flights": "HX018 UO624",
-          "depart": "2027-04-23 11:05",
-          "arrive": "2027-04-24 04:55",
-          "duration": "18h50m",
-          "stops": 1,
-          "via": "HKG",
+          "airlines": "China Southern Airlines/Korean Air",
+          "flights": "CZ302 CZ337 KE755",
+          "depart": "2027-04-23 21:45",
+          "arrive": "2027-04-24 23:30",
+          "duration": "26h45m",
+          "stops": 2,
+          "via": "CAN/ICN",
           "self_transfer": true,
-          "checked_baggage": false,
-          "seats_left": 1,
-          "budget": true,
+          "checked_baggage": true,
+          "seats_left": 9,
+          "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD"
         },
@@ -126,8 +126,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-12T21:01:48",
+  "last_cycle": "2026-12-12T22:01:47",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1308, \"full_service\": 542, \"lcc\": 540, \"self_transfer\": 819}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1308, \"full_service\": 570, \"lcc\": 540, \"self_transfer\": 741}, null]}}"
 }
