@@ -1,11 +1,11 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-13T04:01",
+      "checked_at": "2026-12-13T05:02",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
-        "price": 540,
+        "price": 595,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR041 TR804",
@@ -26,7 +26,7 @@
       "per_day": {
         "2027-04-23": {
           "date": "2027-04-23",
-          "price": 540,
+          "price": 595,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -49,7 +49,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 540,
+          "price": 595,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -69,7 +69,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 540,
+          "price": 595,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -89,37 +89,17 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 570,
+          "price": 604,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ326 CZ3085",
-          "depart": "2027-04-23 10:05",
+          "flights": "CZ302 CZ3085",
+          "depart": "2027-04-23 21:45",
           "arrive": "2027-04-24 19:55",
-          "duration": "34h50m",
+          "duration": "23h10m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 5,
-          "budget": false,
-          "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
-          "trip_type": "oneway",
-          "return_date": ""
-        },
-        "self_transfer": {
-          "date": "2027-04-23",
-          "price": 730,
-          "currency": "AUD",
-          "airlines": "China Southern Airlines/Virgin Australia",
-          "flights": "VA862 CZ344 CZ385",
-          "depart": "2027-04-23 16:30",
-          "arrive": "2027-04-24 14:20",
-          "duration": "22h50m",
-          "stops": 2,
-          "via": "MEL/CAN",
-          "self_transfer": true,
-          "checked_baggage": false,
           "seats_left": 9,
           "budget": false,
           "complete": true,
@@ -129,7 +109,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1308,
+          "price": 1358,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -150,7 +130,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-13T04:02",
+      "checked_at": "2026-12-13T05:02",
       "status": "ok",
       "best": {
         "date": "2027-03-25",
@@ -287,6 +267,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-13T04:02:35",
+  "last_cycle": "2026-12-13T05:02:59",
   "report_sent": "2026-12-12"
 }
