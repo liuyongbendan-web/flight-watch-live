@@ -1,11 +1,11 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-13T01:01",
+      "checked_at": "2026-12-13T02:01",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
-        "price": 621,
+        "price": 605,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR041 TR804",
@@ -16,7 +16,7 @@
         "via": "SIN",
         "self_transfer": false,
         "checked_baggage": false,
-        "seats_left": 9,
+        "seats_left": 2,
         "budget": true,
         "complete": true,
         "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -26,7 +26,7 @@
       "per_day": {
         "2027-04-23": {
           "date": "2027-04-23",
-          "price": 621,
+          "price": 605,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -37,7 +37,7 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 2,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -49,7 +49,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 621,
+          "price": 605,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -60,7 +60,7 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 2,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -69,7 +69,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 621,
+          "price": 605,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -80,7 +80,7 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 2,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -89,7 +89,7 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 652,
+          "price": 635,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
           "flights": "CZ326 CZ3085",
@@ -109,7 +109,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1362,
+          "price": 1380,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -130,7 +130,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-13T01:02",
+      "checked_at": "2026-12-13T02:02",
       "status": "ok",
       "best": {
         "date": "2027-03-25",
@@ -178,10 +178,10 @@
           "price": 870,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ326 CZ3715",
-          "depart": "2027-03-26 11:25",
-          "arrive": "2027-03-27 00:10",
-          "duration": "15h45m",
+          "flights": "CZ302 CZ3519",
+          "depart": "2027-03-26 22:05",
+          "arrive": "2027-03-27 11:15",
+          "duration": "16h10m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
@@ -267,6 +267,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-13T01:02:27",
+  "last_cycle": "2026-12-13T02:02:27",
   "report_sent": "2026-12-12"
 }
