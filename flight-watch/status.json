@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T17:02:20",
+  "generated_at": "2026-12-13T18:02:29",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-13T17:01",
+      "checked_at": "2026-12-13T18:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -138,7 +138,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-13T17:02",
+      "checked_at": "2026-12-13T18:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -238,7 +238,7 @@
       }
     }
   },
-  "last_cycle": "2026-12-13T17:02:20",
+  "last_cycle": "2026-12-13T18:02:29",
   "last_error": null,
   "trip_ok": true,
   "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [777, \"2027-03-25\", {\"connecting\": 777, \"full_service\": 777, \"self_transfer\": 771}, null], \"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1308, \"full_service\": 587, \"lcc\": 540, \"self_transfer\": 730}, null]}}"
