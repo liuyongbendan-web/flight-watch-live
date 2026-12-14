@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-15T03:01",
+      "checked_at": "2026-12-15T04:01",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
@@ -89,18 +89,18 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 610,
+          "price": 620,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ8092 CZ3085",
-          "depart": "2027-04-23 14:10",
+          "flights": "CZ326 CZ3085",
+          "depart": "2027-04-23 10:05",
           "arrive": "2027-04-24 19:55",
-          "duration": "30h45m",
+          "duration": "34h50m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 9,
+          "seats_left": 2,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -109,7 +109,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1414,
+          "price": 1390,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -130,7 +130,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-15T03:02",
+      "checked_at": "2026-12-15T04:02",
       "status": "ok",
       "best": {
         "date": "2027-03-25",
@@ -178,10 +178,10 @@
           "price": 827,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ326 CZ3715",
-          "depart": "2027-03-26 11:25",
-          "arrive": "2027-03-27 00:10",
-          "duration": "15h45m",
+          "flights": "CZ302 CZ3519",
+          "depart": "2027-03-26 22:05",
+          "arrive": "2027-03-27 11:15",
+          "duration": "16h10m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
@@ -240,8 +240,8 @@
           "date": "2027-03-26",
           "price": 789,
           "currency": "AUD",
-          "airlines": "Air China/Shandong Airlines",
-          "flights": "CA174 SC5075",
+          "airlines": "Air China",
+          "flights": "CA174 CA1575",
           "depart": "2027-03-26 10:30",
           "arrive": "2027-03-27 10:25",
           "duration": "26h55m",
@@ -267,6 +267,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-15T03:02:30",
+  "last_cycle": "2026-12-15T04:02:32",
   "report_sent": "2026-12-14"
 }
