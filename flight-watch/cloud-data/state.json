@@ -1,11 +1,11 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-14T19:01",
+      "checked_at": "2026-12-14T20:01",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
-        "price": 540,
+        "price": 530,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR041 TR804",
@@ -26,7 +26,7 @@
       "per_day": {
         "2027-04-23": {
           "date": "2027-04-23",
-          "price": 540,
+          "price": 530,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -49,7 +49,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 540,
+          "price": 530,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -69,7 +69,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 540,
+          "price": 530,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -109,7 +109,7 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 839,
+          "price": 836,
           "currency": "AUD",
           "airlines": "HK Express/Hong Kong Airlines",
           "flights": "HX018 UO624",
@@ -129,7 +129,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1312,
+          "price": 1313,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -150,11 +150,11 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-14T19:02",
+      "checked_at": "2026-12-14T20:02",
       "status": "ok",
       "best": {
         "date": "2027-03-25",
-        "price": 777,
+        "price": 776,
         "currency": "AUD",
         "airlines": "Hainan Airlines",
         "flights": "HU776 HU7687",
@@ -175,7 +175,7 @@
       "per_day": {
         "2027-03-25": {
           "date": "2027-03-25",
-          "price": 777,
+          "price": 776,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -195,13 +195,13 @@
         },
         "2027-03-26": {
           "date": "2027-03-26",
-          "price": 865,
+          "price": 864,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ326 CZ3715",
-          "depart": "2027-03-26 11:25",
-          "arrive": "2027-03-27 00:10",
-          "duration": "15h45m",
+          "flights": "CZ302 CZ3519",
+          "depart": "2027-03-26 22:05",
+          "arrive": "2027-03-27 11:15",
+          "duration": "16h10m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
@@ -218,7 +218,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-03-25",
-          "price": 777,
+          "price": 776,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -238,7 +238,7 @@
         },
         "full_service": {
           "date": "2027-03-25",
-          "price": 777,
+          "price": 776,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -258,7 +258,7 @@
         },
         "self_transfer": {
           "date": "2027-03-26",
-          "price": 791,
+          "price": 792,
           "currency": "AUD",
           "airlines": "Air China/Shandong Airlines",
           "flights": "CA174 SC5075",
@@ -282,11 +282,11 @@
       "rt_total": 2,
       "rt_per_round": 2,
       "rt_checked": {
-        "2027-03-25|2027-03-29": 777,
-        "2027-03-26|2027-03-30": 865
+        "2027-03-25|2027-03-29": 776,
+        "2027-03-26|2027-03-30": 864
       }
     }
   },
-  "last_cycle": "2026-12-14T19:02:32",
+  "last_cycle": "2026-12-14T20:02:34",
   "report_sent": "2026-12-13"
 }
