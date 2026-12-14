@@ -4802,3 +4802,6 @@ checked_at,route,depart_date,price,airlines,flights,stops,self_transfer,checked_
 2026-12-15T07:01,SYD-HND,2027-04-23,479,Scoot,TR041 TR804,1,False,False,actual,e8e654,oneway
 2026-12-15T07:02,SYD-TAO,2027-03-25,782,Hainan Airlines,HU776 HU7687,1,False,True,actual,dbdcc6,return:2027-03-29~2027-03-30
 2026-12-15T07:02,SYD-TAO,2027-03-26,827,China Southern Airlines,CZ302 CZ3519,1,False,True,actual,dbdcc6,return:2027-03-29~2027-03-30
+2026-12-15T08:02,SYD-HND,2027-04-23,522,Cebu Pacific,5J040 5J5056,1,False,False,actual,e8e654,oneway
+2026-12-15T08:02,SYD-TAO,2027-03-25,794,Hainan Airlines,HU776 HU7687,1,False,True,actual,dbdcc6,return:2027-03-29~2027-03-30
+2026-12-15T08:02,SYD-TAO,2027-03-26,874,China Eastern Airlines/Shanghai Airlines,MU744 FM9229,1,False,False,actual,dbdcc6,return:2027-03-29~2027-03-30
