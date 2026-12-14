@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-14T14:02:25",
+  "generated_at": "2026-12-14T15:02:36",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-14T14:01",
+      "checked_at": "2026-12-14T15:01",
       "status": "ok",
       "error": null,
       "best": {
         "date": "2027-04-23",
-        "price": 531,
+        "price": 509,
         "currency": "AUD",
         "airlines": "Cebu Pacific",
         "flights": "5J040 5J5056",
@@ -29,7 +29,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 531,
+          "price": 509,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J040 5J5056",
@@ -49,7 +49,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 531,
+          "price": 509,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J040 5J5056",
@@ -89,7 +89,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1375,
+          "price": 1404,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -111,14 +111,14 @@
       "calendar": [],
       "per_day": {
         "2027-04-23": {
-          "price": 531,
+          "price": 509,
           "airlines": "Cebu Pacific",
           "depart": "2027-04-23 11:15"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-14T14:02",
+      "checked_at": "2026-12-14T15:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -186,8 +186,8 @@
           "date": "2027-03-26",
           "price": 791,
           "currency": "AUD",
-          "airlines": "Air China/Shandong Airlines",
-          "flights": "CA174 SC5075",
+          "airlines": "Air China",
+          "flights": "CA174 CA1575",
           "depart": "2027-03-26 10:30",
           "arrive": "2027-03-27 10:25",
           "duration": "26h55m",
@@ -195,7 +195,7 @@
           "via": "PEK",
           "self_transfer": true,
           "checked_baggage": true,
-          "seats_left": 1,
+          "seats_left": 9,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -213,13 +213,13 @@
         "2027-03-26": {
           "price": 865,
           "airlines": "China Southern Airlines",
-          "depart": "2027-03-26 11:25"
+          "depart": "2027-03-26 22:05"
         }
       }
     }
   },
-  "last_cycle": "2026-12-14T14:02:25",
+  "last_cycle": "2026-12-14T15:02:36",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [777, \"2027-03-25\", {\"connecting\": 777, \"full_service\": 777, \"self_transfer\": 791}, null], \"e8e654\": [531, \"2027-04-23\", {\"connecting\": 531, \"direct\": 1375, \"full_service\": 633, \"lcc\": 531}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [777, \"2027-03-25\", {\"connecting\": 777, \"full_service\": 777, \"self_transfer\": 791}, null], \"e8e654\": [509, \"2027-04-23\", {\"connecting\": 509, \"direct\": 1404, \"full_service\": 633, \"lcc\": 509}, null]}}"
 }
