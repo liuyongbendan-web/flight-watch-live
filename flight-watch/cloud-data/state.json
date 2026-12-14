@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-15T09:01",
+      "checked_at": "2026-12-15T10:01",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
@@ -150,7 +150,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-15T09:02",
+      "checked_at": "2026-12-15T10:02",
       "status": "ok",
       "best": {
         "date": "2027-03-25",
@@ -258,7 +258,7 @@
         },
         "self_transfer": {
           "date": "2027-03-26",
-          "price": 806,
+          "price": 794,
           "currency": "AUD",
           "airlines": "Air China",
           "flights": "CA174 CA1575",
@@ -269,7 +269,7 @@
           "via": "PEK",
           "self_transfer": true,
           "checked_baggage": true,
-          "seats_left": 9,
+          "seats_left": 1,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -287,6 +287,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-15T09:02:20",
+  "last_cycle": "2026-12-15T10:02:24",
   "report_sent": "2026-12-14"
 }
