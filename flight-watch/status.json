@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T07:03:20",
+  "generated_at": "2026-12-16T08:03:03",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-16T07:02",
+      "checked_at": "2026-12-16T08:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -69,7 +69,7 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 588,
+          "price": 589,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
           "flights": "CZ8092 CZ385",
@@ -89,18 +89,18 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 807,
+          "price": 767,
           "currency": "AUD",
-          "airlines": "HK Express/Hong Kong Airlines",
-          "flights": "HX018 UO624",
-          "depart": "2027-04-23 11:05",
-          "arrive": "2027-04-24 04:55",
-          "duration": "18h50m",
-          "stops": 1,
-          "via": "HKG",
+          "airlines": "China Southern Airlines/Jetstar Airways",
+          "flights": "JQ830 CZ636 CZ385",
+          "depart": "2027-04-23 18:00",
+          "arrive": "2027-04-24 14:20",
+          "duration": "21h20m",
+          "stops": 2,
+          "via": "BNE/CAN",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 7,
+          "seats_left": 3,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=hnd&ddate=2027-04-23&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -138,7 +138,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-16T07:03",
+      "checked_at": "2026-12-16T08:03",
       "status": "ok",
       "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。",
       "best": {
@@ -238,8 +238,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-16T07:03:20",
+  "last_cycle": "2026-12-16T08:03:02",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [829, \"2027-03-25\", {\"connecting\": 829, \"full_service\": 829, \"self_transfer\": 795}, \"45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。\"], \"e8e654\": [539, \"2027-04-23\", {\"connecting\": 539, \"direct\": 1319, \"full_service\": 588, \"lcc\": 539, \"self_transfer\": 807}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [829, \"2027-03-25\", {\"connecting\": 829, \"full_service\": 829, \"self_transfer\": 795}, \"45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。\"], \"e8e654\": [539, \"2027-04-23\", {\"connecting\": 539, \"direct\": 1319, \"full_service\": 589, \"lcc\": 539, \"self_transfer\": 767}, null]}}"
 }
