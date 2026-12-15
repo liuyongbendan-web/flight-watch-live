@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-15T22:01",
+      "checked_at": "2026-12-15T23:01",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
@@ -89,7 +89,7 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 589,
+          "price": 590,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
           "flights": "CZ8092 CZ385",
@@ -109,7 +109,7 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 828,
+          "price": 835,
           "currency": "AUD",
           "airlines": "HK Express/Hong Kong Airlines",
           "flights": "HX018 UO624",
@@ -150,11 +150,11 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-15T22:02",
+      "checked_at": "2026-12-15T23:02",
       "status": "ok",
       "best": {
         "date": "2027-03-25",
-        "price": 836,
+        "price": 833,
         "currency": "AUD",
         "airlines": "Sichuan Airlines",
         "flights": "3U3892 3U6925",
@@ -175,7 +175,7 @@
       "per_day": {
         "2027-03-25": {
           "date": "2027-03-25",
-          "price": 836,
+          "price": 833,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -198,10 +198,10 @@
           "price": 880,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ326 CZ3715",
-          "depart": "2027-03-26 11:25",
-          "arrive": "2027-03-27 00:10",
-          "duration": "15h45m",
+          "flights": "CZ302 CZ3519",
+          "depart": "2027-03-26 22:05",
+          "arrive": "2027-03-27 11:15",
+          "duration": "16h10m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
@@ -218,7 +218,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-03-25",
-          "price": 836,
+          "price": 833,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -238,7 +238,7 @@
         },
         "full_service": {
           "date": "2027-03-25",
-          "price": 836,
+          "price": 833,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -258,7 +258,7 @@
         },
         "self_transfer": {
           "date": "2027-03-26",
-          "price": 800,
+          "price": 795,
           "currency": "AUD",
           "airlines": "Air China/Shandong Airlines",
           "flights": "CA174 SC5075",
@@ -282,11 +282,11 @@
       "rt_total": 2,
       "rt_per_round": 2,
       "rt_checked": {
-        "2027-03-25|2027-03-29": 836,
+        "2027-03-25|2027-03-29": 833,
         "2027-03-26|2027-03-30": 880
       }
     }
   },
-  "last_cycle": "2026-12-15T22:02:20",
+  "last_cycle": "2026-12-15T23:02:39",
   "report_sent": "2026-12-15"
 }

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T22:02:20",
+  "generated_at": "2026-12-15T23:02:39",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-15T22:01",
+      "checked_at": "2026-12-15T23:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -69,7 +69,7 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 589,
+          "price": 590,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
           "flights": "CZ8092 CZ385",
@@ -89,7 +89,7 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 828,
+          "price": 835,
           "currency": "AUD",
           "airlines": "HK Express/Hong Kong Airlines",
           "flights": "HX018 UO624",
@@ -138,12 +138,12 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-15T22:02",
+      "checked_at": "2026-12-15T23:02",
       "status": "ok",
       "error": null,
       "best": {
         "date": "2027-03-25",
-        "price": 836,
+        "price": 833,
         "currency": "AUD",
         "airlines": "Sichuan Airlines",
         "flights": "3U3892 3U6925",
@@ -164,7 +164,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-03-25",
-          "price": 836,
+          "price": 833,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -184,7 +184,7 @@
         },
         "full_service": {
           "date": "2027-03-25",
-          "price": 836,
+          "price": 833,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -204,7 +204,7 @@
         },
         "self_transfer": {
           "date": "2027-03-26",
-          "price": 800,
+          "price": 795,
           "currency": "AUD",
           "airlines": "Air China/Shandong Airlines",
           "flights": "CA174 SC5075",
@@ -226,20 +226,20 @@
       "calendar": [],
       "per_day": {
         "2027-03-25": {
-          "price": 836,
+          "price": 833,
           "airlines": "Sichuan Airlines",
           "depart": "2027-03-25 21:25"
         },
         "2027-03-26": {
           "price": 880,
           "airlines": "China Southern Airlines",
-          "depart": "2027-03-26 11:25"
+          "depart": "2027-03-26 22:05"
         }
       }
     }
   },
-  "last_cycle": "2026-12-15T22:02:20",
+  "last_cycle": "2026-12-15T23:02:39",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [836, \"2027-03-25\", {\"connecting\": 836, \"full_service\": 836, \"self_transfer\": 800}, null], \"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1318, \"full_service\": 589, \"lcc\": 540, \"self_transfer\": 828}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [833, \"2027-03-25\", {\"connecting\": 833, \"full_service\": 833, \"self_transfer\": 795}, null], \"e8e654\": [540, \"2027-04-23\", {\"connecting\": 540, \"direct\": 1318, \"full_service\": 590, \"lcc\": 540, \"self_transfer\": 835}, null]}}"
 }
