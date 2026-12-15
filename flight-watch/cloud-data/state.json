@@ -1,11 +1,11 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-15T19:01",
+      "checked_at": "2026-12-15T20:01",
       "status": "ok",
       "best": {
         "date": "2027-04-23",
-        "price": 533,
+        "price": 534,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR041 TR804",
@@ -26,7 +26,7 @@
       "per_day": {
         "2027-04-23": {
           "date": "2027-04-23",
-          "price": 533,
+          "price": 534,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -49,7 +49,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-04-23",
-          "price": 533,
+          "price": 534,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -69,7 +69,7 @@
         },
         "lcc": {
           "date": "2027-04-23",
-          "price": 533,
+          "price": 534,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR041 TR804",
@@ -89,7 +89,7 @@
         },
         "full_service": {
           "date": "2027-04-23",
-          "price": 588,
+          "price": 589,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
           "flights": "CZ8092 CZ385",
@@ -109,7 +109,7 @@
         },
         "self_transfer": {
           "date": "2027-04-23",
-          "price": 826,
+          "price": 827,
           "currency": "AUD",
           "airlines": "HK Express/Hong Kong Airlines",
           "flights": "HX018 UO624",
@@ -129,7 +129,7 @@
         },
         "direct": {
           "date": "2027-04-23",
-          "price": 1315,
+          "price": 1316,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL052",
@@ -150,7 +150,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-15T19:02",
+      "checked_at": "2026-12-15T20:02",
       "status": "ok",
       "best": {
         "date": "2027-03-25",
@@ -195,13 +195,13 @@
         },
         "2027-03-26": {
           "date": "2027-03-26",
-          "price": 827,
+          "price": 880,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ326 CZ3715",
-          "depart": "2027-03-26 11:25",
-          "arrive": "2027-03-27 00:10",
-          "duration": "15h45m",
+          "flights": "CZ302 CZ3519",
+          "depart": "2027-03-26 22:05",
+          "arrive": "2027-03-27 11:15",
+          "duration": "16h10m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
@@ -283,10 +283,10 @@
       "rt_per_round": 2,
       "rt_checked": {
         "2027-03-25|2027-03-29": 782,
-        "2027-03-26|2027-03-30": 827
+        "2027-03-26|2027-03-30": 880
       }
     }
   },
-  "last_cycle": "2026-12-15T19:02:29",
+  "last_cycle": "2026-12-15T20:02:34",
   "report_sent": "2026-12-14"
 }
