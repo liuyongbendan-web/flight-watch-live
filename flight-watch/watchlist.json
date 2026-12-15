@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-12T22:34:38",
+  "updated": "2026-12-16T08:36:07",
   "entries": [
     {
-      "origin": "SYD",
-      "destination": "HND",
-      "from": "2027-04-22",
-      "to": "2027-04-23",
-      "max_price": 540,
-      "max_stops": 1,
+      "origin": "HND",
+      "destination": "SYD",
+      "from": "2027-04-26",
+      "to": "2027-04-27",
+      "max_price": 700,
+      "max_stops": 0,
       "depart_slots": [],
       "allow_self_transfer": true,
       "need_bag": false,
@@ -26,7 +26,12 @@
       "stopover_max_h": 48,
       "id": "e8e654",
       "enabled": true,
-      "exclude": []
+      "exclude": [],
+      "trip_type": "oneway",
+      "return_date": "",
+      "return_to": "",
+      "return_mode": "gap",
+      "pairs_per_round": null
     },
     {
       "origin": "SYD",
