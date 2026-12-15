@@ -561,3 +561,5 @@ checked_at,entry_id,route,kind,price,depart_date,airlines,flights,trip
 2026-12-15T12:01,e8e654,SYD-HND,lcc,547,2027-04-23,Cebu Pacific,5J040 5J5056,oneway
 2026-12-15T12:01,e8e654,SYD-HND,full_service,615,2027-04-23,China Southern Airlines,CZ326 CZ3085,oneway
 2026-12-15T12:02,dbdcc6,SYD-TAO,full_service,782,2027-03-25,Hainan Airlines,HU776 HU7687,return:2027-03-29~2027-03-30
+2026-12-15T13:02,e8e654,SYD-HND,lcc,535,2027-04-23,Scoot,TR041 TR804,oneway
+2026-12-15T13:02,e8e654,SYD-HND,full_service,590,2027-04-23,China Southern Airlines,CZ8092 CZ385,oneway
