@@ -616,14 +616,19 @@ LOW_MIN_DROP = 2          # 默认值；每条清单可在 low_margin 里自己�
 def recent_low(entry, now=None):
     """这条清单过去 7 天、每轮查价里出现过的最低价。没有历史（刚添加）返回 None。
 
+    只认现在这个方向、现在这个日期范围：同一条清单改过路线后（如 SYD→HND 改成 TYO→SYD），
+    旧路线的价格还挂在同一个 id 下，不能拿来比。
     必须在本轮 record_history 之前调用，否则本轮自己的价格会被算进去。
     """
     now = now or datetime.now()
+    route = f"{entry['origin']}-{entry['destination']}"
     prices = []
     try:
         with open(HISTORY) as f:
             for r in csv.DictReader(f):
                 if r.get("entry_id") != entry["id"] or row_trip(r) != watchlist.trip_key(entry):
+                    continue
+                if r.get("route") != route or not entry["from"] <= r["depart_date"] <= entry["to"]:
                     continue
                 if datetime.fromisoformat(r["checked_at"]) >= now - LOW_WINDOW:
                     prices.append(float(r["price"]))
@@ -633,7 +638,8 @@ def recent_low(entry, now=None):
 
 
 def maybe_notify(entry, best, sent, passenger="乘机人", urgent=False, send=True, week_low=None):
-    """同一天同一条信息只发一次；只有新日期、或比上次推送更便宜才再报。
+    """有 7 天历史时，只有创 7 天新低、且比前低便宜至少 low_margin 才推（不管是哪个出发日）。
+    没有历史（刚添加、刚改路线、定时盯价）时，同一天只发一次，比上次推送再便宜 ≥A$5 才再发。
 
     Trip.com 会拦截自动化浏览器的下单流程，所以这里不替你下单，
     只把「怎么最快手动订到这一班」写清楚，你点开照做约 1 分钟。
@@ -649,31 +655,41 @@ def maybe_notify(entry, best, sent, passenger="乘机人", urgent=False, send=Tr
         # 往返单独记「上次推送价」，和同路线同日的单程互不挡（旧键 = 单程）；回程是区间时再按具体回程日分开
         key += f"|{trip}|{best.get('return_date', '')}"
     last = sent.get(key)
-    # 两种情况会推：比上次推送再便宜 ≥A$5；或者创了过去 7 天的新低（比这 7 天任何一次都低）
     margin = entry.get("low_margin")
     margin = LOW_MIN_DROP if margin is None else margin
     new_low = week_low is not None and (best["price"] < week_low if margin <= 0 else best["price"] <= week_low - margin)
-    if last and best["price"] >= last["price"] - 5 and not new_low:
-        return False
+    # 上次该推但没发出去（ntfy 出错）的，价格还在就补发；否则这轮价格已进历史，不会再算新低
+    retry_key = f"retry|{entry['id']}|{entry['origin']}-{entry['destination']}|{trip}"
+    owed = sent.get(retry_key)
+    if not (owed and best["price"] <= owed["price"]):
+        if week_low is not None:
+            if not new_low:
+                return False
+        elif last and best["price"] >= last["price"] - 5:
+            return False
+
+    def deliver(title, body, click):
+        if send:
+            try:
+                push(title, body, click=click, priority="urgent" if urgent else "high")
+            except Exception:
+                sent[retry_key] = {"price": best["price"]}
+                raise
+        sent.pop(retry_key, None)
+        sent[key] = {"price": best["price"], "at": datetime.now().isoformat(timespec="minutes")}
+        log(f"已推送 {title}")
+        return True
     if best.get("stopover", {}).get("kind") == "two_tickets":
         title, body, click = _stopover_message(entry, best, passenger)
         if new_low:
             title += f" 🔻7天新低（前低 {week_low:.0f}）"
-        if send:
-            push(title, body, click=click, priority="urgent" if urgent else "high")
-        sent[key] = {"price": best["price"], "at": datetime.now().isoformat(timespec="minutes")}
-        log(f"已推送 {title}")
-        return True
+        return deliver(title, body, click)
 
     if trip != "oneway":
         title, body = _return_message(entry, best, passenger)
         if new_low:
             title += f" 🔻7天新低（前低 {week_low:.0f}）"
-        if send:
-            push(title, body, click=best["url"], priority="urgent" if urgent else "high")
-        sent[key] = {"price": best["price"], "at": datetime.now().isoformat(timespec="minutes")}
-        log(f"已推送 {title}")
-        return True
+        return deliver(title, body, best["url"])
 
     route = f"{entry['origin']}→{entry['destination']}"
     title = f"✈️ {route} {best['date'][5:]} A${best['price']:.0f}（理想价 {entry['max_price']:.0f}）"
@@ -701,11 +717,7 @@ def maybe_notify(entry, best, sent, passenger="乘机人", urgent=False, send=Tr
             + (f"4. 优惠码栏填 {promo}\n" if promo else
                "4. 页面会自动套一张银联优惠码，不用银联付款就点掉「Applied」\n")
             + "5. 到付款页，有倒计时，付款前核对总价")
-    if send:
-        push(title, body, click=best["url"], priority="urgent" if urgent else "high")
-    sent[key] = {"price": best["price"], "at": datetime.now().isoformat(timespec="minutes")}
-    log(f"已推送 {title}")
-    return True
+    return deliver(title, body, best["url"])
 
 
 def _term(t):

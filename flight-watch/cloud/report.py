@@ -90,6 +90,9 @@ def load_kind_series(entry, since):
             for r in csv.DictReader(f):
                 if r["entry_id"] != entry["id"] or watch.row_trip(r) != watchlist.trip_key(entry):
                     continue
+                if (r["route"] != f"{entry['origin']}-{entry['destination']}"
+                        or not entry["from"] <= r["depart_date"] <= entry["to"]):
+                    continue
                 t = datetime.fromisoformat(r["checked_at"])
                 if t >= since:
                     out[r["kind"]].append((t, float(r["price"]), f"{r['depart_date'][5:]} {r['airlines']}"))
