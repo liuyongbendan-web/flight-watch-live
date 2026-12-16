@@ -197,6 +197,31 @@ def category(f):
     return "self_transfer" if f.get("self_transfer") else "connecting"
 
 
+# 推送时「同类比同类」的种类；一班机可以同时属于两类（比如 转机 + 廉航）
+KINDS = (("direct", "直飞"), ("connecting", "转机"), ("self_transfer", "自行转机"),
+         ("lcc", "廉航"), ("full_service", "全服务航空"),
+         ("stopover_one", "一张票停留"), ("stopover_two", "两张票停留"))
+
+
+def kinds_of(data, entry, day):
+    """只算完全符合这条航线条件的航班，按种类各取最低价。推送和 7 天新低用它；
+    页面上的格子另走 by_category（没选的种类也留着当参考）。"""
+    out = {}
+    for f in data["flights"]:
+        if not qualifies(f, entry):
+            continue
+        for k in (category(f), "lcc" if f.get("budget_airline") else "full_service"):
+            if k not in out or f["price_total"] < out[k]["price"]:
+                out[k] = _summary(f, data, day)
+    return out
+
+
+def _keep_lowest(into, new):
+    for k, v in new.items():
+        if k not in into or v["price"] < into[k]["price"]:
+            into[k] = v
+
+
 def by_category(data, entry, day):
     """像 Trip.com 那样把直飞、转机、自行转机分开给最低价。
     「最多几转」设了 1 转或以上时，转机和自行转机两格也按它筛（Robin 2026-12-16 要求：自行转机同样不能超过）；
@@ -310,7 +335,7 @@ def check_return(entry, prev):
             todo.append(pairs[i])
         i = (i + 1) % len(pairs)
 
-    per_day, types, pair_prices, calendar = {}, {}, {}, []
+    per_day, types, kinds, pair_prices, calendar = {}, {}, {}, {}, []
     for n, (d, r) in enumerate(todo):
         if n:
             time.sleep(5)
@@ -321,13 +346,12 @@ def check_return(entry, prev):
         if b and (d not in per_day or not per_day[d] or b["price"] < per_day[d]["price"]):
             per_day[d] = b
         per_day.setdefault(d, None)
-        for c, v in by_category(data, e2, d).items():
-            if c not in types or v["price"] < types[c]["price"]:
-                types[c] = v
+        _keep_lowest(types, by_category(data, e2, d))
+        _keep_lowest(kinds, kinds_of(data, e2, d))
     found = [b for b in per_day.values() if b]
     best = min(found, key=lambda b: b["price"]) if found else None
     return {"status": "ok", "per_day": per_day, "calendar": calendar, "best": best, "by_type": types,
-            "trip": watchlist.trip_key(entry), "rt_cursor": i, "rt_total": len(pairs), "rt_per_round": len(todo),
+            "kinds": kinds, "trip": watchlist.trip_key(entry), "rt_cursor": i, "rt_total": len(pairs), "rt_per_round": len(todo),
             "rt_checked": pair_prices}
 
 
@@ -340,13 +364,12 @@ def check_direct(entry):
     if not days:
         return {"status": "expired", "per_day": {}, "calendar": []}
 
-    per_day, calendar, types = {}, [], {}
+    per_day, calendar, types, kinds = {}, [], {}, {}
 
     def take(day, data):
         per_day[day] = best_of(data, entry, day)
-        for c, v in by_category(data, entry, day).items():
-            if c not in types or v["price"] < types[c]["price"]:
-                types[c] = v
+        _keep_lowest(types, by_category(data, entry, day))
+        _keep_lowest(kinds, kinds_of(data, entry, day))
 
     first = days[len(days) // 2]
     data = search(entry, first)
@@ -362,7 +385,8 @@ def check_direct(entry):
 
     found = [b for b in per_day.values() if b]
     best = min(found, key=lambda b: b["price"]) if found else None
-    return {"status": "ok", "per_day": per_day, "calendar": calendar, "best": best, "by_type": types}
+    return {"status": "ok", "per_day": per_day, "calendar": calendar, "best": best, "by_type": types,
+            "kinds": kinds}
 
 
 # ── 中转停留：在中转城市待够时间、玩一玩 ─────────────────────
@@ -520,7 +544,8 @@ def check_stopover(entry):
     found = [b for b in per_day.values() if b]
     best = min(found, key=lambda b: b["price"]) if found else None
     types = {k: v for k, v in (("stopover_one", best_one), ("stopover_two", best_two)) if v}
-    return {"status": "ok", "per_day": per_day, "calendar": calendar, "best": best, "by_type": types}
+    return {"status": "ok", "per_day": per_day, "calendar": calendar, "best": best, "by_type": types,
+            "kinds": types}
 
 
 HISTORY_COLS = ["checked_at", "route", "depart_date", "price", "airlines", "flights", "stops",
@@ -567,9 +592,9 @@ def record_history(entry, per_day):
 TYPES_COLS = ["checked_at", "entry_id", "route", "kind", "price", "depart_date", "airlines", "flights", "trip"]
 
 
-def record_types(entry, by_type):
-    """每轮每条清单最多两行：kind = lcc（廉航）/ full_service（全服务），都按这条清单的中转条件筛过。"""
-    rows = [(k, by_type[k]) for k in ("lcc", "full_service") if by_type.get(k)]
+def record_types(entry, kinds):
+    """每轮每条清单每个种类一行（见 KINDS），都按这条清单的全部条件筛过。"""
+    rows = [(k, kinds[k]) for k, _ in KINDS if kinds.get(k)]
     if not rows:
         return
     _migrate_csv(TYPES_HISTORY, TYPES_COLS)
@@ -613,88 +638,127 @@ LOW_WINDOW = timedelta(days=7)
 LOW_MIN_DROP = 2          # 默认值；每条清单可在 low_margin 里自己设
 
 
-def recent_low(entry, now=None):
-    """这条清单过去 7 天、每轮查价里出现过的最低价。没有历史（刚添加）返回 None。
-
-    只认现在这个方向、现在这个日期范围：同一条清单改过路线后（如 SYD→HND 改成 TYO→SYD），
-    旧路线的价格还挂在同一个 id 下，不能拿来比。
-    必须在本轮 record_history 之前调用，否则本轮自己的价格会被算进去。
-    """
+def _recent_rows(path, entry, now=None):
+    """过去 7 天里属于这条清单的历史行。只认现在的票种、方向、日期范围：同一条清单改过路线后
+    （如 SYD→HND 改成 TYO→SYD），旧路线的价格还挂在同一个 id 下，不能拿来比。"""
     now = now or datetime.now()
     route = f"{entry['origin']}-{entry['destination']}"
-    prices = []
     try:
-        with open(HISTORY) as f:
+        with open(path) as f:
             for r in csv.DictReader(f):
                 if r.get("entry_id") != entry["id"] or row_trip(r) != watchlist.trip_key(entry):
                     continue
                 if r.get("route") != route or not entry["from"] <= r["depart_date"] <= entry["to"]:
                     continue
                 if datetime.fromisoformat(r["checked_at"]) >= now - LOW_WINDOW:
-                    prices.append(float(r["price"]))
+                    yield r
     except (OSError, ValueError, KeyError):
-        return None
-    return min(prices) if prices else None
+        return
 
 
-def maybe_notify(entry, best, sent, passenger="乘机人", urgent=False, send=True, week_low=None):
-    """有 7 天历史时，只有创 7 天新低、且比前低便宜至少 low_margin 才推（不管是哪个出发日）。
-    没有历史（刚添加、刚改路线、定时盯价）时，同一天只发一次，比上次推送再便宜 ≥A$5 才再发。
+def recent_low(entry, now=None):
+    """过去 7 天的最低价；None = 这条航线还没有历史（刚添加、刚改路线）。
+    必须在本轮 record_history 之前调用，否则本轮自己的价格会被算进去。"""
+    return min((float(r["price"]) for r in _recent_rows(HISTORY, entry, now)), default=None)
+
+
+def kind_lows(entry, now=None):
+    """每个种类各自过去 7 天的最低价。必须在本轮 record_types 之前调用。"""
+    lows = {}
+    for r in _recent_rows(TYPES_HISTORY, entry, now):
+        p = float(r["price"])
+        if p < lows.get(r["kind"], p + 1):
+            lows[r["kind"]] = p
+    return lows
+
+
+def maybe_notify(entry, best, sent, passenger="乘机人", urgent=False, send=True, week_low=None,
+                 kinds=None, lows=None):
+    """有 7 天历史时同类比同类（直飞比直飞、转机比转机、全服务比全服务……）：某一类低于理想价、
+    且比这一类的 7 天前低便宜至少 low_margin 才推；某一类第一次出现只记下价格。
+    没有历史（刚添加、刚改路线、定时盯价）时按当前最低价推，同一天比上次再便宜 ≥A$5 才再发。
+    推送了返回推的那一班，否则 False。
 
     Trip.com 会拦截自动化浏览器的下单流程，所以这里不替你下单，
     只把「怎么最快手动订到这一班」写清楚，你点开照做约 1 分钟。
     """
     if not best or entry["max_price"] is None or best["price"] > entry["max_price"]:
         return False
-    # 按「航线+日期」去重：多条清单覆盖同一天时只报一次
+    trip = watchlist.trip_key(entry)
+    margin = entry.get("low_margin")
+    margin = LOW_MIN_DROP if margin is None else margin
+    # 上次该推但没发出去（ntfy 出错）的，价格还在就补发；否则这轮价格已进历史，不会再算新低
+    retry = f"retry|{entry['id']}|{entry['origin']}-{entry['destination']}|{trip}|"
+
+    def owed(kind, price):
+        o = sent.get(retry + kind)
+        return bool(o) and price <= o["price"]
+
+    hits = []          # [(种类, 中文名, 那一班, 这一类的前低)]
+    if week_low is not None:
+        for k, label in KINDS:
+            f = (kinds or {}).get(k)
+            if not f or f["price"] > entry["max_price"]:
+                continue
+            low = (lows or {}).get(k)
+            dropped = low is not None and (f["price"] < low if margin <= 0 else f["price"] <= low - margin)
+            if dropped or owed(k, f["price"]):
+                hits.append((k, label, f, low))
+        if not hits:
+            return False
+        hits.sort(key=lambda h: h[2]["price"])
+        best = hits[0][2]          # 标题和下单步骤写降价种类里最便宜的那班
+
+    # 按「航线+日期」记上次推送价
     key = f"{entry['origin']}-{entry['destination']}|{best['date']}"
     if best.get("stopover"):
         key = f"{entry['origin']}-{best['stopover']['city']}-{entry['destination']}|{best['date']}"
-    trip = watchlist.trip_key(entry)
     if trip != "oneway":
-        # 往返单独记「上次推送价」，和同路线同日的单程互不挡（旧键 = 单程）；回程是区间时再按具体回程日分开
+        # 往返单独记，和同路线同日的单程互不挡（旧键 = 单程）；回程是区间时再按具体回程日分开
         key += f"|{trip}|{best.get('return_date', '')}"
-    last = sent.get(key)
-    margin = entry.get("low_margin")
-    margin = LOW_MIN_DROP if margin is None else margin
-    new_low = week_low is not None and (best["price"] < week_low if margin <= 0 else best["price"] <= week_low - margin)
-    # 上次该推但没发出去（ntfy 出错）的，价格还在就补发；否则这轮价格已进历史，不会再算新低
-    retry_key = f"retry|{entry['id']}|{entry['origin']}-{entry['destination']}|{trip}"
-    owed = sent.get(retry_key)
-    if not (owed and best["price"] <= owed["price"]):
-        if week_low is not None:
-            if not new_low:
-                return False
-        elif last and best["price"] >= last["price"] - 5:
+    if week_low is None:
+        last = sent.get(key)
+        if last and best["price"] >= last["price"] - 5 and not owed("best", best["price"]):
             return False
 
+    # 标题标出哪几类创新低；别的班次也创了新低的，在正文后面列出来
+    flight_id = lambda f: (f["date"], f["flights"], f["price"])
+    low_text = lambda low: f"（前低 {low:.0f}）" if low is not None else ""
+    mine = [h for h in hits if flight_id(h[2]) == flight_id(best)]
+    note = " 🔻7天新低：" + "、".join(h[1] + low_text(h[3]) for h in mine) if mine else ""
+    others = [f"{label}也是 7 天新低：A${f['price']:.0f} {f['date'][5:]} {f['airlines']} [{f['flights']}]{low_text(low)}"
+              for _, label, f, low in hits if flight_id(f) != flight_id(best)]
+
     def deliver(title, body, click):
+        owing = [(k, f["price"]) for k, _, f, _ in hits] or [("best", best["price"])]
+        if others:
+            body += "\n\n" + "\n".join(others)
         if send:
             try:
                 push(title, body, click=click, priority="urgent" if urgent else "high")
             except Exception:
-                sent[retry_key] = {"price": best["price"]}
+                for k, price in owing:
+                    sent[retry + k] = {"price": price}
                 raise
-        sent.pop(retry_key, None)
+        for k, _ in owing:
+            sent.pop(retry + k, None)
         sent[key] = {"price": best["price"], "at": datetime.now().isoformat(timespec="minutes")}
         log(f"已推送 {title}")
-        return True
+        return best
+
     if best.get("stopover", {}).get("kind") == "two_tickets":
         title, body, click = _stopover_message(entry, best, passenger)
-        if new_low:
-            title += f" 🔻7天新低（前低 {week_low:.0f}）"
+        title += note
         return deliver(title, body, click)
 
     if trip != "oneway":
         title, body = _return_message(entry, best, passenger)
-        if new_low:
-            title += f" 🔻7天新低（前低 {week_low:.0f}）"
+        title += note
         return deliver(title, body, best["url"])
 
     route = f"{entry['origin']}→{entry['destination']}"
     title = f"✈️ {route} {best['date'][5:]} A${best['price']:.0f}（理想价 {entry['max_price']:.0f}）"
-    if new_low:
-        title += f" 🔻7天新低（前低 {week_low:.0f}）"
+    title += note
     tags = []
     tags.append("直飞" if best["stops"] == 0 else f"{best['stops']}转 经{best['via']}")
     tags.append("含托运" if best["checked_baggage"] else "仅手提")
@@ -935,9 +999,9 @@ def check_once(verbose=False):
             results[entry["id"]] = {**results.get(entry["id"], {}), "error": str(e),
                                     "checked_at": datetime.now().isoformat(timespec="minutes")}
             continue
-        week_low = recent_low(entry)      # 先取，再写入本轮记录
+        week_low, lows = recent_low(entry), kind_lows(entry)      # 先取，再写入本轮记录
         record_history(entry, r["per_day"])
-        record_types(entry, r.get("by_type") or {})
+        record_types(entry, r.get("kinds") or {})
         best = r.get("best")
         if verbose or best:
             log(f"{route} 最低 " + (f"A${best['price']} {best['date']} {best['airlines']}"
@@ -950,10 +1014,14 @@ def check_once(verbose=False):
         }
         try:
             # 云端在跑时，推送由云端发；Mac 只负责「自动备好下单页」，自己不再推，免得重复
-            if maybe_notify(entry, best, sent, passenger=data["settings"].get("passenger_name", "乘机人"),
-                            send=CLOUD or not cloud_alive(), week_low=week_low):
+            pushed = maybe_notify(entry, best, sent, passenger=data["settings"].get("passenger_name", "乘机人"),
+                                  send=CLOUD or not cloud_alive(), week_low=week_low,
+                                  kinds=r.get("kinds"), lows=lows)
+            if pushed:
                 save_json(SENT, sent)
-                if (entry.get("auto_prepare") and not CLOUD and not best.get("stopover")
+                # 备页用的是「当前最低」那班，推的是别的班（如全服务降价）时不自动备
+                same = (pushed["date"], pushed["flights"]) == (best["date"], best["flights"])
+                if (same and entry.get("auto_prepare") and not CLOUD and not best.get("stopover")
                         and watchlist.trip_key(entry) == "oneway"):
                     save_json(STATE, state)   # prepare.py 从 state 读这一班，必须先落盘
                     launch_prepare(entry)

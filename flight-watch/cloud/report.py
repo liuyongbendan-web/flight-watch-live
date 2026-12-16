@@ -94,7 +94,7 @@ def load_kind_series(entry, since):
                         or not entry["from"] <= r["depart_date"] <= entry["to"]):
                     continue
                 t = datetime.fromisoformat(r["checked_at"])
-                if t >= since:
+                if t >= since and r["kind"] in {k for k, _, _ in KINDS}:
                     out[r["kind"]].append((t, float(r["price"]), f"{r['depart_date'][5:]} {r['airlines']}"))
     except FileNotFoundError:
         pass
