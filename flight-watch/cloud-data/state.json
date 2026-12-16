@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-16T15:01",
+      "checked_at": "2026-12-16T16:01",
       "status": "ok",
       "best": {
         "date": "2027-04-27",
@@ -49,7 +49,7 @@
       "by_type": {
         "self_transfer": {
           "date": "2027-04-27",
-          "price": 540,
+          "price": 551,
           "currency": "AUD",
           "airlines": "Jetstar Airways/Scoot",
           "flights": "TR805 TR038 JQ500",
@@ -60,7 +60,7 @@
           "via": "SIN/MEL",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 1,
+          "seats_left": 3,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=hnd&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -129,7 +129,7 @@
         },
         "direct": {
           "date": "2027-04-27",
-          "price": 1509,
+          "price": 1511,
           "currency": "AUD",
           "airlines": "All Nippon Airways",
           "flights": "NH879",
@@ -150,7 +150,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-16T15:02",
+      "checked_at": "2026-12-16T16:02",
       "status": "ok",
       "best": {
         "date": "2027-03-25",
@@ -198,10 +198,10 @@
           "price": 834,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ302 CZ3519",
-          "depart": "2027-03-26 22:05",
-          "arrive": "2027-03-27 11:15",
-          "duration": "16h10m",
+          "flights": "CZ326 CZ3715",
+          "depart": "2027-03-26 11:25",
+          "arrive": "2027-03-27 00:10",
+          "duration": "15h45m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
@@ -287,6 +287,6 @@
       }
     }
   },
-  "last_cycle": "2026-12-16T15:02:28",
+  "last_cycle": "2026-12-16T16:02:29",
   "report_sent": "2026-12-15"
 }
