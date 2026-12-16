@@ -198,7 +198,10 @@ def category(f):
 
 
 def by_category(data, entry, day):
-    """像 Trip.com 那样把直飞、转机分开给最低价——不受中转筛选影响，只受行李条件影响。"""
+    """像 Trip.com 那样把直飞、转机、自行转机分开给最低价。
+    「最多几转」设了 1 转或以上时，转机和自行转机两格也按它筛（Robin 2026-12-16 要求：自行转机同样不能超过）；
+    设成「只要直飞」时这两格不筛，留着当参考（页面标「未选」）。"""
+    ms = entry.get("max_stops")
     out = {}
     for f in data["flights"]:
         if f.get("price_total") is None or (entry["need_bag"] and not f.get("checked_baggage")):
@@ -208,6 +211,8 @@ def by_category(data, entry, day):
         if not watchlist.arrives_in_time(f.get("arrive"), entry.get("arrive_by")):
             continue
         if not _airlines_ok(f, entry):
+            continue
+        if ms and f["stops"] > ms:
             continue
         c = category(f)
         if c not in out or f["price_total"] < out[c]["price"]:
