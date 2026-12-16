@@ -1,11 +1,11 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-16T14:01",
+      "checked_at": "2026-12-16T15:01",
       "status": "ok",
       "best": {
         "date": "2027-04-27",
-        "price": 720,
+        "price": 719,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR805 TR014",
@@ -26,7 +26,7 @@
       "per_day": {
         "2027-04-27": {
           "date": "2027-04-27",
-          "price": 720,
+          "price": 719,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR805 TR014",
@@ -69,7 +69,7 @@
         },
         "connecting": {
           "date": "2027-04-27",
-          "price": 720,
+          "price": 719,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR805 TR014",
@@ -89,7 +89,7 @@
         },
         "lcc": {
           "date": "2027-04-27",
-          "price": 720,
+          "price": 719,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR805 TR014",
@@ -109,18 +109,18 @@
         },
         "full_service": {
           "date": "2027-04-27",
-          "price": 919,
+          "price": 922,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ3086 CZ325",
-          "depart": "2027-04-27 10:45",
+          "flights": "CZ386 CZ325",
+          "depart": "2027-04-27 15:40",
           "arrive": "2027-04-28 08:25",
-          "duration": "20h40m",
+          "duration": "15h45m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 8,
+          "seats_left": 9,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=hnd&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -129,7 +129,7 @@
         },
         "direct": {
           "date": "2027-04-27",
-          "price": 1505,
+          "price": 1509,
           "currency": "AUD",
           "airlines": "All Nippon Airways",
           "flights": "NH879",
@@ -150,11 +150,11 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-16T14:02",
+      "checked_at": "2026-12-16T15:02",
       "status": "ok",
       "best": {
         "date": "2027-03-25",
-        "price": 831,
+        "price": 830,
         "currency": "AUD",
         "airlines": "Sichuan Airlines",
         "flights": "3U3892 3U6925",
@@ -175,7 +175,7 @@
       "per_day": {
         "2027-03-25": {
           "date": "2027-03-25",
-          "price": 831,
+          "price": 830,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -218,7 +218,7 @@
       "by_type": {
         "connecting": {
           "date": "2027-03-25",
-          "price": 831,
+          "price": 830,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -238,7 +238,7 @@
         },
         "full_service": {
           "date": "2027-03-25",
-          "price": 831,
+          "price": 830,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -258,7 +258,7 @@
         },
         "self_transfer": {
           "date": "2027-03-26",
-          "price": 789,
+          "price": 795,
           "currency": "AUD",
           "airlines": "Air China/Shandong Airlines",
           "flights": "CA174 SC5075",
@@ -282,11 +282,11 @@
       "rt_total": 2,
       "rt_per_round": 2,
       "rt_checked": {
-        "2027-03-25|2027-03-29": 831,
+        "2027-03-25|2027-03-29": 830,
         "2027-03-26|2027-03-30": 834
       }
     }
   },
-  "last_cycle": "2026-12-16T14:02:28",
+  "last_cycle": "2026-12-16T15:02:28",
   "report_sent": "2026-12-15"
 }
