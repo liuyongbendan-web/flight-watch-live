@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T12:02:17",
+  "generated_at": "2026-12-16T13:02:37",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-16T12:01",
+      "checked_at": "2026-12-16T13:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -89,7 +89,7 @@
         },
         "full_service": {
           "date": "2027-04-27",
-          "price": 921,
+          "price": 922,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
           "flights": "CZ3086 CZ325",
@@ -109,7 +109,7 @@
         },
         "direct": {
           "date": "2027-04-27",
-          "price": 1508,
+          "price": 1509,
           "currency": "AUD",
           "airlines": "All Nippon Airways",
           "flights": "NH879",
@@ -138,7 +138,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-16T12:02",
+      "checked_at": "2026-12-16T13:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -162,26 +162,6 @@
         "return_date": "2027-03-29"
       },
       "by_type": {
-        "self_transfer": {
-          "date": "2027-03-26",
-          "price": 790,
-          "currency": "AUD",
-          "airlines": "Air China/Shandong Airlines",
-          "flights": "CA174 SC5075",
-          "depart": "2027-03-26 10:30",
-          "arrive": "2027-03-27 10:25",
-          "duration": "26h55m",
-          "stops": 1,
-          "via": "PEK",
-          "self_transfer": true,
-          "checked_baggage": true,
-          "seats_left": 3,
-          "budget": true,
-          "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
-          "trip_type": "return",
-          "return_date": "2027-03-30"
-        },
         "connecting": {
           "date": "2027-03-25",
           "price": 831,
@@ -221,25 +201,45 @@
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
           "trip_type": "return",
           "return_date": "2027-03-29"
+        },
+        "self_transfer": {
+          "date": "2027-03-26",
+          "price": 796,
+          "currency": "AUD",
+          "airlines": "Air China",
+          "flights": "CA174 CA1575",
+          "depart": "2027-03-26 10:30",
+          "arrive": "2027-03-27 10:25",
+          "duration": "26h55m",
+          "stops": 1,
+          "via": "PEK",
+          "self_transfer": true,
+          "checked_baggage": true,
+          "seats_left": 1,
+          "budget": true,
+          "complete": true,
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
+          "trip_type": "return",
+          "return_date": "2027-03-30"
         }
       },
       "calendar": [],
       "per_day": {
-        "2027-03-26": {
-          "price": 834,
-          "airlines": "China Southern Airlines",
-          "depart": "2027-03-26 11:25"
-        },
         "2027-03-25": {
           "price": 831,
           "airlines": "Sichuan Airlines",
           "depart": "2027-03-25 21:25"
+        },
+        "2027-03-26": {
+          "price": 834,
+          "airlines": "China Southern Airlines",
+          "depart": "2027-03-26 11:25"
         }
       }
     }
   },
-  "last_cycle": "2026-12-16T12:02:16",
+  "last_cycle": "2026-12-16T13:02:37",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [831, \"2027-03-25\", {\"connecting\": 831, \"full_service\": 831, \"self_transfer\": 790}, null], \"e8e654\": [720, \"2027-04-27\", {\"connecting\": 720, \"direct\": 1508, \"full_service\": 921, \"lcc\": 720, \"self_transfer\": 540}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [831, \"2027-03-25\", {\"connecting\": 831, \"full_service\": 831, \"self_transfer\": 796}, null], \"e8e654\": [720, \"2027-04-27\", {\"connecting\": 720, \"direct\": 1509, \"full_service\": 922, \"lcc\": 720, \"self_transfer\": 540}, null]}}"
 }
