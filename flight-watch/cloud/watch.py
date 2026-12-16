@@ -134,6 +134,13 @@ def _return_arg(entry):
 
 
 def search(entry, day):
+    data = _search(entry, day)
+    for fl in data.get("flights") or []:
+        _SEEN_AIRLINES.update(s.get("airline") for s in fl["outbound"]["segments"] if s.get("airline"))
+    return data
+
+
+def _search(entry, day):
     if CLOUD:
         global _worker
         from tripcom import flights
@@ -152,6 +159,13 @@ def search(entry, day):
     return json.loads(text.split(marker, 1)[1])
 
 
+_SEEN_AIRLINES = set()       # 本轮这条航线搜到过的航司，给页面做「选航空公司」用
+
+
+def _airlines_ok(f, entry):
+    return watchlist.airlines_ok(f["outbound"]["segments"], entry)
+
+
 def qualifies(f, entry):
     if entry["max_stops"] is not None and f["stops"] > entry["max_stops"]:
         return False
@@ -162,6 +176,8 @@ def qualifies(f, entry):
     if not watchlist.in_slots(f["depart"], entry.get("depart_slots")):
         return False
     if not watchlist.arrives_in_time(f.get("arrive"), entry.get("arrive_by")):
+        return False
+    if not _airlines_ok(f, entry):
         return False
     if entry.get("transfer_pref") == "fast":
         if entry.get("max_duration_h") and (f.get("duration_min") or 1e9) > entry["max_duration_h"] * 60:
@@ -191,6 +207,8 @@ def by_category(data, entry, day):
             continue
         if not watchlist.arrives_in_time(f.get("arrive"), entry.get("arrive_by")):
             continue
+        if not _airlines_ok(f, entry):
+            continue
         c = category(f)
         if c not in out or f["price_total"] < out[c]["price"]:
             out[c] = _summary(f, data, day)
@@ -210,8 +228,24 @@ def best_of(data, entry, day):
     return _summary(min(ok, key=lambda x: x["price_total"]), data, day)
 
 
+def _segments_detail(f):
+    """逐段航班和每次中转：自行转机下单、核对中转时间都靠它。"""
+    segs = f["outbound"]["segments"]
+    out = [{k: s.get(k) for k in ("flight_no", "airline", "from", "from_city", "from_terminal",
+                                   "to", "to_city", "to_terminal", "depart", "arrive")} for s in segs]
+    lays = []
+    for a, b, l in zip(segs, segs[1:], f["outbound"]["layovers"]):
+        lays.append({"airport": l.get("airport"), "city": l.get("city"), "minutes": l.get("minutes"),
+                     "duration": l.get("duration"), "next_airport": b.get("from"),
+                     "change_airport": bool(a.get("to") and b.get("from") and a["to"] != b["from"]),
+                     "terminals": [a.get("to_terminal"), b.get("from_terminal")]})
+    return out, lays
+
+
 def _summary(f, data, day):
+    segs, lays = _segments_detail(f)
     return {
+        "segments": segs, "layovers": lays,
         "date": day,
         "price": f["price_total"],
         "currency": data.get("currency", "AUD"),
@@ -235,11 +269,15 @@ def _summary(f, data, day):
 
 def check_entry(entry, prev=None):
     """prev：这条航线上一轮的结果（往返区间靠它接着轮查下一批组合）。"""
+    _SEEN_AIRLINES.clear()
     if watchlist.trip_key(entry) != "oneway":
-        return check_return(entry, prev or {})
-    if entry.get("transfer_pref") == "stopover":
-        return check_stopover(entry)
-    return check_direct(entry)
+        r = check_return(entry, prev or {})
+    elif entry.get("transfer_pref") == "stopover":
+        r = check_stopover(entry)
+    else:
+        r = check_direct(entry)
+    r["airlines_seen"] = sorted(_SEEN_AIRLINES)
+    return r
 
 
 def pairs_per_round(entry, total):
@@ -351,6 +389,8 @@ def _leg_ok(f, entry, first):
     if first and not watchlist.in_slots(f["depart"], entry.get("depart_slots")):
         return False
     if not first and not watchlist.arrives_in_time(f.get("arrive"), entry.get("arrive_by")):
+        return False
+    if not _airlines_ok(f, entry):
         return False
     return f.get("price_total") is not None
 
@@ -648,6 +688,7 @@ def maybe_notify(entry, best, sent, passenger="乘机人", urgent=False, send=Tr
             f"{best['depart'][11:]} 起飞 → {best['arrive'][5:]} 到达，{best['duration']}\n"
             f"{' · '.join(tags)}\n"
             + ("" if best["complete"] else "（本次只解析到部分结果，实际可能更便宜）\n")
+            + (self_transfer_text(best) if best.get("self_transfer") else "")
             + "\n手动下单（约 1 分钟）：\n"
             f"1. 点开本通知 → 点「Cheapest」\n"
             f"2. 找 {best['depart'][11:]} 起飞、{best['flights']} 那班 → View Details → Select\n"
@@ -660,6 +701,35 @@ def maybe_notify(entry, best, sent, passenger="乘机人", urgent=False, send=Tr
     sent[key] = {"price": best["price"], "at": datetime.now().isoformat(timespec="minutes")}
     log(f"已推送 {title}")
     return True
+
+
+def _term(t):
+    t = str(t or "").strip()
+    return "" if not t else " " + (t if t.upper().startswith("T") else "T" + t)
+
+
+def itinerary_lines(best):
+    """逐段：航班、起降时刻和航站楼；段与段之间写中转机场和等待时间。"""
+    segs, lays = best.get("segments") or [], best.get("layovers") or []
+    out = []
+    for i, sg in enumerate(segs):
+        t1, t2 = _term(sg.get("from_terminal")), _term(sg.get("to_terminal"))
+        out.append(f"{i + 1}) {sg.get('flight_no')} {sg.get('airline')}  {sg.get('from')}{t1} {(sg.get('depart') or '')[5:]}"
+                   f" → {sg.get('to')}{t2} {(sg.get('arrive') or '')[5:]}")
+        if i < len(lays):
+            l = lays[i]
+            move = f"，要换机场到 {l['next_airport']}" if l.get("change_airport") else ""
+            out.append(f"   在 {l.get('city') or l.get('airport')} 转机，等 {l.get('duration')}{move}")
+    return out
+
+
+def self_transfer_text(best):
+    """自行转机：怎么订、中转时要自己做什么。"""
+    lines = ["", "⚠️ 自行转机：Trip.com 一次下单、一个总价，但各段是独立机票，误了后一段航空公司不负责。"]
+    lines += itinerary_lines(best)
+    lines.append("中转时：取回托运行李 → 出到达口（可能要入境，看护照免签/过境签）→ 到下一段柜台重新值机托运 → 再过安检。"
+                 "等待时间短于 3 小时要慎重。")
+    return "\n".join(lines) + "\n"
 
 
 def _return_message(entry, best, passenger):
@@ -859,7 +929,7 @@ def check_once(verbose=False):
             "checked_at": datetime.now().isoformat(timespec="minutes"),
             "status": r["status"], "best": best,
             "per_day": r["per_day"], "calendar": r["calendar"], "by_type": r["by_type"],
-            **{k: r[k] for k in ("trip", "rt_cursor", "rt_total", "rt_per_round", "rt_checked") if k in r},
+            **{k: r[k] for k in ("trip", "rt_cursor", "rt_total", "rt_per_round", "rt_checked", "airlines_seen") if k in r},
         }
         try:
             # 云端在跑时，推送由云端发；Mac 只负责「自动备好下单页」，自己不再推，免得重复

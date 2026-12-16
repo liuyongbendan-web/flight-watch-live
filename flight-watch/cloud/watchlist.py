@@ -44,6 +44,10 @@ DEFAULTS = {
     # all = 出发日 × 回程日所有组合（备用，组合多、轮得慢）
     "return_mode": "gap",
     "pairs_per_round": None,    # 往返每轮实搜几对；None = 一轮查完（上限 MAX_PAIRS_PER_ROUND，超过就轮流查）
+    # 航空公司：airlines_only = 只看这些（行程每一段都得是其中之一）；airlines_exclude = 不坐这些（任何一段是就不算）。
+    # 填航司名（如 Scoot、Thai Airways，不分大小写，写一部分也行）或两位代码（如 TR、TG）。
+    "airlines_only": [],
+    "airlines_exclude": [],
     "note": "",
 }
 SETTINGS_DEFAULTS = {
@@ -128,6 +132,21 @@ def normalize(entry):
             raise ValueError("中转停留每轮要查好几次，做不到每 45 秒一次的定时盯价，请清空定时盯价")
         e["auto_prepare"] = False      # 两张票的组合没法自动备下单页
 
+    for k in ("airlines_only", "airlines_exclude"):
+        v = e.get(k) or []
+        if isinstance(v, str):
+            v = re.split(r"[,，、;；\n]+", v)
+        seen, out = set(), []
+        for x in v:
+            x = str(x).strip()
+            if x and x.lower() not in seen:
+                seen.add(x.lower())
+                out.append(x[:40])
+        e[k] = out[:20]
+    clash = {x.lower() for x in e["airlines_only"]} & {x.lower() for x in e["airlines_exclude"]}
+    if clash:
+        raise ValueError(f"同一家航司不能既「只看」又「不坐」：{'、'.join(sorted(clash))}")
+
     if e["trip_type"] not in TRIP_TYPES:
         e["trip_type"] = "oneway"
     if e["trip_type"] == "return":
@@ -182,6 +201,23 @@ def normalize(entry):
 TRANSFER_PREFS = ("cheap", "fast", "stopover")
 TRIP_TYPES = ("oneway", "return")
 RETURN_MODES = ("gap", "all")
+
+
+def _airline_hit(token, name, code):
+    t = token.strip().lower()
+    return bool(t) and (t == (code or "").lower() or t in (name or "").lower())
+
+
+def airlines_ok(segments, e):
+    """segments：[{airline, airline_code}, …]。只看：每段都命中名单；不坐：任何一段命中就不算。"""
+    only, excl = e.get("airlines_only") or [], e.get("airlines_exclude") or []
+    for s in segments:
+        name, code = s.get("airline"), s.get("airline_code")
+        if excl and any(_airline_hit(t, name, code) for t in excl):
+            return False
+        if only and not any(_airline_hit(t, name, code) for t in only):
+            return False
+    return True
 
 
 def trip_key(e):
