@@ -4910,3 +4910,7 @@ checked_at,route,depart_date,price,airlines,flights,stops,self_transfer,checked_
 2026-12-17T05:06,TYO-SYD,2027-04-27,557,Scoot,TR895 TR014,1,False,False,actual,e8e654,oneway
 2026-12-17T05:07,SYD-TAO,2027-03-25,828,Sichuan Airlines,3U3892 3U6925,1,False,True,actual,dbdcc6,return:2027-03-29~2027-03-30
 2026-12-17T05:07,SYD-TAO,2027-03-26,861,China Southern Airlines,CZ326 CZ3715,1,False,True,actual,dbdcc6,return:2027-03-29~2027-03-30
+2026-12-17T06:01,TYO-SYD,2027-04-26,503,Scoot,TR895 TR014,1,False,False,actual,e8e654,oneway
+2026-12-17T06:01,TYO-SYD,2027-04-27,546,Scoot,TR895 TR014,1,False,False,actual,e8e654,oneway
+2026-12-17T06:02,SYD-TAO,2027-03-25,829,Sichuan Airlines,3U3892 3U6925,1,False,True,actual,dbdcc6,return:2027-03-29~2027-03-30
+2026-12-17T06:02,SYD-TAO,2027-03-26,861,China Southern Airlines,CZ302 CZ3519,1,False,True,actual,dbdcc6,return:2027-03-29~2027-03-30
