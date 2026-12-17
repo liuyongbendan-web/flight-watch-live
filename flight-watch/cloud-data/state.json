@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-17T16:01",
+      "checked_at": "2026-12-17T17:01",
       "status": "ok",
       "best": {
         "segments": [
@@ -106,7 +106,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 536,
+          "price": 555,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-17T16:02",
+      "checked_at": "2026-12-17T17:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -630,7 +630,7 @@
         "2027-03-26": {
           "segments": [
             {
-              "flight_no": "CZ326",
+              "flight_no": "CZ302",
               "airline": "China Southern Airlines",
               "from": "SYD",
               "from_city": "Sydney",
@@ -638,11 +638,11 @@
               "to": "CAN",
               "to_city": "Guangzhou",
               "to_terminal": "T2",
-              "depart": "2027-03-26 11:25",
-              "arrive": "2027-03-26 18:00"
+              "depart": "2027-03-26 22:05",
+              "arrive": "2027-03-27 05:05"
             },
             {
-              "flight_no": "CZ3715",
+              "flight_no": "CZ3519",
               "airline": "China Southern Airlines",
               "from": "CAN",
               "from_city": "Guangzhou",
@@ -650,8 +650,8 @@
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-26 21:10",
-              "arrive": "2027-03-27 00:10"
+              "depart": "2027-03-27 08:15",
+              "arrive": "2027-03-27 11:15"
             }
           ],
           "layovers": [
@@ -672,10 +672,10 @@
           "price": 861,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ326 CZ3715",
-          "depart": "2027-03-26 11:25",
-          "arrive": "2027-03-27 00:10",
-          "duration": "15h45m",
+          "flights": "CZ302 CZ3519",
+          "depart": "2027-03-26 22:05",
+          "arrive": "2027-03-27 11:15",
+          "duration": "16h10m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
@@ -825,8 +825,8 @@
               "arrive": "2027-03-26 19:00"
             },
             {
-              "flight_no": "SC5075",
-              "airline": "Shandong Airlines",
+              "flight_no": "CA1575",
+              "airline": "Air China",
               "from": "PEK",
               "from_city": "Beijing",
               "from_terminal": "T3",
@@ -854,8 +854,8 @@
           "date": "2027-03-26",
           "price": 796,
           "currency": "AUD",
-          "airlines": "Air China/Shandong Airlines",
-          "flights": "CA174 SC5075",
+          "airlines": "Air China",
+          "flights": "CA174 CA1575",
           "depart": "2027-03-26 10:30",
           "arrive": "2027-03-27 10:25",
           "duration": "26h55m",
@@ -889,7 +889,6 @@
         "Korean Air",
         "Scoot",
         "Shandong Airlines",
-        "Shanghai Airlines",
         "Shenzhen Airlines",
         "Sichuan Airlines",
         "Singapore Airlines",
@@ -898,6 +897,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-17T16:02:42",
+  "last_cycle": "2026-12-17T17:02:39",
   "report_sent": "2026-12-16"
 }
