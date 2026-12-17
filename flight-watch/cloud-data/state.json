@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-17T20:02",
+      "checked_at": "2026-12-17T21:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -358,7 +358,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 538,
+          "price": 508,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -369,7 +369,7 @@
           "via": "MNL",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 4,
+          "seats_left": 9,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -453,7 +453,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1497,
+          "price": 1495,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -473,7 +473,6 @@
         }
       },
       "airlines_seen": [
-        "A.P.G. Distribution System",
         "Air China",
         "All Nippon Airways",
         "Batik Air Malaysia",
@@ -505,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-17T20:03",
+      "checked_at": "2026-12-17T21:03",
       "status": "ok",
       "best": {
         "segments": [
@@ -549,7 +548,7 @@
           }
         ],
         "date": "2027-03-25",
-        "price": 826,
+        "price": 823,
         "currency": "AUD",
         "airlines": "Sichuan Airlines",
         "flights": "3U3892 3U6925",
@@ -560,7 +559,7 @@
         "via": "TFU",
         "self_transfer": false,
         "checked_baggage": true,
-        "seats_left": 2,
+        "seats_left": 4,
         "budget": false,
         "complete": true,
         "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -610,7 +609,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 826,
+          "price": 823,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -621,7 +620,7 @@
           "via": "TFU",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 2,
+          "seats_left": 4,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -631,7 +630,7 @@
         "2027-03-26": {
           "segments": [
             {
-              "flight_no": "CZ326",
+              "flight_no": "CZ302",
               "airline": "China Southern Airlines",
               "from": "SYD",
               "from_city": "Sydney",
@@ -639,11 +638,11 @@
               "to": "CAN",
               "to_city": "Guangzhou",
               "to_terminal": "T2",
-              "depart": "2027-03-26 11:25",
-              "arrive": "2027-03-26 18:00"
+              "depart": "2027-03-26 22:05",
+              "arrive": "2027-03-27 05:05"
             },
             {
-              "flight_no": "CZ3715",
+              "flight_no": "CZ3519",
               "airline": "China Southern Airlines",
               "from": "CAN",
               "from_city": "Guangzhou",
@@ -651,8 +650,8 @@
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-26 21:10",
-              "arrive": "2027-03-27 00:10"
+              "depart": "2027-03-27 08:15",
+              "arrive": "2027-03-27 11:15"
             }
           ],
           "layovers": [
@@ -673,10 +672,10 @@
           "price": 861,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
-          "flights": "CZ326 CZ3715",
-          "depart": "2027-03-26 11:25",
-          "arrive": "2027-03-27 00:10",
-          "duration": "15h45m",
+          "flights": "CZ302 CZ3519",
+          "depart": "2027-03-26 22:05",
+          "arrive": "2027-03-27 11:15",
+          "duration": "16h10m",
           "stops": 1,
           "via": "CAN",
           "self_transfer": false,
@@ -733,7 +732,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 826,
+          "price": 823,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -744,7 +743,7 @@
           "via": "TFU",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 2,
+          "seats_left": 4,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -793,7 +792,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 826,
+          "price": 823,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -804,7 +803,7 @@
           "via": "TFU",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 2,
+          "seats_left": 4,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -826,8 +825,8 @@
               "arrive": "2027-03-26 19:00"
             },
             {
-              "flight_no": "CA1575",
-              "airline": "Air China",
+              "flight_no": "SC5075",
+              "airline": "Shandong Airlines",
               "from": "PEK",
               "from_city": "Beijing",
               "from_terminal": "T3",
@@ -853,10 +852,10 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 827,
+          "price": 826,
           "currency": "AUD",
-          "airlines": "Air China",
-          "flights": "CA174 CA1575",
+          "airlines": "Air China/Shandong Airlines",
+          "flights": "CA174 SC5075",
           "depart": "2027-03-26 10:30",
           "arrive": "2027-03-27 10:25",
           "duration": "26h55m",
@@ -877,7 +876,7 @@
       "rt_total": 2,
       "rt_per_round": 2,
       "rt_checked": {
-        "2027-03-25|2027-03-29": 826,
+        "2027-03-25|2027-03-29": 823,
         "2027-03-26|2027-03-30": 861
       },
       "airlines_seen": [
@@ -898,6 +897,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-17T20:03:20",
-  "report_sent": "2026-12-16"
+  "last_cycle": "2026-12-17T21:03:24",
+  "report_sent": "2026-12-17"
 }
