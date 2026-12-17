@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-17T12:01",
+      "checked_at": "2026-12-17T13:01",
       "status": "ok",
       "best": {
         "segments": [
@@ -45,7 +45,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 502,
+        "price": 501,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -106,7 +106,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 502,
+          "price": 501,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -166,7 +166,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 502,
+          "price": 501,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -192,7 +192,7 @@
         },
         {
           "date": "2027-04-27",
-          "price": 487
+          "price": 486
         }
       ],
       "by_type": {
@@ -238,7 +238,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 502,
+          "price": 501,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -298,7 +298,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 502,
+          "price": 501,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -358,7 +358,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 539,
+          "price": 538,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -453,7 +453,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1500,
+          "price": 1498,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-17T12:02",
+      "checked_at": "2026-12-17T13:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -852,7 +852,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 802,
+          "price": 796,
           "currency": "AUD",
           "airlines": "Air China",
           "flights": "CA174 CA1575",
@@ -889,7 +889,6 @@
         "Korean Air",
         "Scoot",
         "Shandong Airlines",
-        "Shanghai Airlines",
         "Shenzhen Airlines",
         "Sichuan Airlines",
         "Singapore Airlines",
@@ -898,6 +897,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-17T12:02:38",
+  "last_cycle": "2026-12-17T13:02:47",
   "report_sent": "2026-12-16"
 }
