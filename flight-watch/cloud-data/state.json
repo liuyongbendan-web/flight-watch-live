@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-17T19:01",
+      "checked_at": "2026-12-17T20:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -192,7 +192,7 @@
         },
         {
           "date": "2027-04-27",
-          "price": 485
+          "price": 486
         }
       ],
       "by_type": {
@@ -418,7 +418,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 715,
+          "price": 718,
           "currency": "AUD",
           "airlines": "Xiamen Airlines",
           "flights": "MF816 MF801",
@@ -453,7 +453,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1498,
+          "price": 1497,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -473,6 +473,7 @@
         }
       },
       "airlines_seen": [
+        "A.P.G. Distribution System",
         "Air China",
         "All Nippon Airways",
         "Batik Air Malaysia",
@@ -504,7 +505,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-17T19:02",
+      "checked_at": "2026-12-17T20:03",
       "status": "ok",
       "best": {
         "segments": [
@@ -897,6 +898,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-17T19:02:50",
+  "last_cycle": "2026-12-17T20:03:20",
   "report_sent": "2026-12-16"
 }
