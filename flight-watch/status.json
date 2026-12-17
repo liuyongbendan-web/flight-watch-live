@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T09:02:40",
+  "generated_at": "2026-12-18T10:02:44",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-18T09:01",
+      "checked_at": "2026-12-18T10:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -229,7 +229,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 505,
+          "price": 506,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -289,7 +289,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 713,
+          "price": 714,
           "currency": "AUD",
           "airlines": "Xiamen Airlines",
           "flights": "MF816 MF801",
@@ -324,7 +324,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1486,
+          "price": 1487,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -346,16 +346,16 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 483
+          "price": 471
         },
         {
           "date": "2027-04-27",
-          "price": 484
+          "price": 477
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 492,
+          "price": 488,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
@@ -367,7 +367,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-18T09:02",
+      "checked_at": "2026-12-18T10:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -566,8 +566,8 @@
               "arrive": "2027-03-26 19:00"
             },
             {
-              "flight_no": "SC5075",
-              "airline": "Shandong Airlines",
+              "flight_no": "CA1575",
+              "airline": "Air China",
               "from": "PEK",
               "from_city": "Beijing",
               "from_terminal": "T3",
@@ -595,8 +595,8 @@
           "date": "2027-03-26",
           "price": 825,
           "currency": "AUD",
-          "airlines": "Air China/Shandong Airlines",
-          "flights": "CA174 SC5075",
+          "airlines": "Air China",
+          "flights": "CA174 CA1575",
           "depart": "2027-03-26 10:30",
           "arrive": "2027-03-27 10:25",
           "duration": "26h55m",
@@ -622,13 +622,13 @@
         "2027-03-26": {
           "price": 857,
           "airlines": "China Southern Airlines",
-          "depart": "2027-03-26 11:25"
+          "depart": "2027-03-26 22:05"
         }
       }
     }
   },
-  "last_cycle": "2026-12-18T09:02:40",
+  "last_cycle": "2026-12-18T10:02:44",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [821, \"2027-03-25\", {\"connecting\": 821, \"full_service\": 821, \"self_transfer\": 825}, null], \"e8e654\": [486, \"2027-04-26\", {\"connecting\": 486, \"direct\": 1486, \"full_service\": 713, \"lcc\": 486, \"self_transfer\": 505}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [821, \"2027-03-25\", {\"connecting\": 821, \"full_service\": 821, \"self_transfer\": 825}, null], \"e8e654\": [486, \"2027-04-26\", {\"connecting\": 486, \"direct\": 1487, \"full_service\": 714, \"lcc\": 486, \"self_transfer\": 506}, null]}}"
 }
