@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T10:02:44",
+  "generated_at": "2026-12-18T11:03:12",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-18T10:01",
+      "checked_at": "2026-12-18T11:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -48,7 +48,7 @@
           }
         ],
         "date": "2027-04-26",
-        "price": 486,
+        "price": 507,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -59,7 +59,7 @@
         "via": "SIN",
         "self_transfer": false,
         "checked_baggage": false,
-        "seats_left": 3,
+        "seats_left": 9,
         "budget": true,
         "complete": true,
         "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -109,7 +109,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 486,
+          "price": 507,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -120,7 +120,7 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 3,
+          "seats_left": 9,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -169,7 +169,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 486,
+          "price": 507,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -180,70 +180,10 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 3,
+          "seats_left": 9,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
-          "trip_type": "oneway",
-          "return_date": ""
-        },
-        "self_transfer": {
-          "segments": [
-            {
-              "flight_no": "5J5055",
-              "airline": "Cebu Pacific",
-              "from": "NRT",
-              "from_city": "Tokyo",
-              "from_terminal": "T2",
-              "to": "MNL",
-              "to_city": "Manila",
-              "to_terminal": "T3",
-              "depart": "2027-04-27 13:45",
-              "arrive": "2027-04-27 18:10"
-            },
-            {
-              "flight_no": "5J039",
-              "airline": "Cebu Pacific",
-              "from": "MNL",
-              "from_city": "Manila",
-              "from_terminal": "T3",
-              "to": "SYD",
-              "to_city": "Sydney",
-              "to_terminal": "T1",
-              "depart": "2027-04-27 23:05",
-              "arrive": "2027-04-28 09:45"
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "MNL",
-              "city": "Manila",
-              "minutes": 295,
-              "duration": "4h55m",
-              "next_airport": "MNL",
-              "change_airport": false,
-              "terminals": [
-                "T3",
-                "T3"
-              ]
-            }
-          ],
-          "date": "2027-04-27",
-          "price": 506,
-          "currency": "AUD",
-          "airlines": "Cebu Pacific",
-          "flights": "5J5055 5J039",
-          "depart": "2027-04-27 13:45",
-          "arrive": "2027-04-28 09:45",
-          "duration": "19h00m",
-          "stops": 1,
-          "via": "MNL",
-          "self_transfer": true,
-          "checked_baggage": false,
-          "seats_left": 4,
-          "budget": true,
-          "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         },
@@ -341,6 +281,66 @@
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
+        },
+        "self_transfer": {
+          "segments": [
+            {
+              "flight_no": "5J5055",
+              "airline": "Cebu Pacific",
+              "from": "NRT",
+              "from_city": "Tokyo",
+              "from_terminal": "T2",
+              "to": "MNL",
+              "to_city": "Manila",
+              "to_terminal": "T3",
+              "depart": "2027-04-26 13:45",
+              "arrive": "2027-04-26 18:10"
+            },
+            {
+              "flight_no": "5J039",
+              "airline": "Cebu Pacific",
+              "from": "MNL",
+              "from_city": "Manila",
+              "from_terminal": "T3",
+              "to": "SYD",
+              "to_city": "Sydney",
+              "to_terminal": "T1",
+              "depart": "2027-04-26 23:05",
+              "arrive": "2027-04-27 09:45"
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "MNL",
+              "city": "Manila",
+              "minutes": 295,
+              "duration": "4h55m",
+              "next_airport": "MNL",
+              "change_airport": false,
+              "terminals": [
+                "T3",
+                "T3"
+              ]
+            }
+          ],
+          "date": "2027-04-26",
+          "price": 535,
+          "currency": "AUD",
+          "airlines": "Cebu Pacific",
+          "flights": "5J5055 5J039",
+          "depart": "2027-04-26 13:45",
+          "arrive": "2027-04-27 09:45",
+          "duration": "19h00m",
+          "stops": 1,
+          "via": "MNL",
+          "self_transfer": true,
+          "checked_baggage": false,
+          "seats_left": 9,
+          "budget": true,
+          "complete": true,
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "trip_type": "oneway",
+          "return_date": ""
         }
       },
       "calendar": [
@@ -350,24 +350,24 @@
         },
         {
           "date": "2027-04-27",
-          "price": 477
+          "price": 473
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 488,
+          "price": 553,
           "airlines": "Scoot",
-          "depart": "2027-04-27 08:20"
+          "depart": "2027-04-27 21:15"
         },
         "2027-04-26": {
-          "price": 486,
+          "price": 507,
           "airlines": "Scoot",
           "depart": "2027-04-26 08:20"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-18T10:02",
+      "checked_at": "2026-12-18T11:03",
       "status": "ok",
       "error": null,
       "best": {
@@ -566,8 +566,8 @@
               "arrive": "2027-03-26 19:00"
             },
             {
-              "flight_no": "CA1575",
-              "airline": "Air China",
+              "flight_no": "SC5075",
+              "airline": "Shandong Airlines",
               "from": "PEK",
               "from_city": "Beijing",
               "from_terminal": "T3",
@@ -595,8 +595,8 @@
           "date": "2027-03-26",
           "price": 825,
           "currency": "AUD",
-          "airlines": "Air China",
-          "flights": "CA174 CA1575",
+          "airlines": "Air China/Shandong Airlines",
+          "flights": "CA174 SC5075",
           "depart": "2027-03-26 10:30",
           "arrive": "2027-03-27 10:25",
           "duration": "26h55m",
@@ -622,13 +622,13 @@
         "2027-03-26": {
           "price": 857,
           "airlines": "China Southern Airlines",
-          "depart": "2027-03-26 22:05"
+          "depart": "2027-03-26 11:25"
         }
       }
     }
   },
-  "last_cycle": "2026-12-18T10:02:44",
+  "last_cycle": "2026-12-18T11:03:12",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [821, \"2027-03-25\", {\"connecting\": 821, \"full_service\": 821, \"self_transfer\": 825}, null], \"e8e654\": [486, \"2027-04-26\", {\"connecting\": 486, \"direct\": 1487, \"full_service\": 714, \"lcc\": 486, \"self_transfer\": 506}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [821, \"2027-03-25\", {\"connecting\": 821, \"full_service\": 821, \"self_transfer\": 825}, null], \"e8e654\": [507, \"2027-04-26\", {\"connecting\": 507, \"direct\": 1487, \"full_service\": 714, \"lcc\": 507, \"self_transfer\": 535}, null]}}"
 }
