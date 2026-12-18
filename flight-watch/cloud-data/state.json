@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-19T04:01",
+      "checked_at": "2026-12-19T05:01",
       "status": "ok",
       "best": {
         "segments": [
@@ -188,7 +188,7 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 482
+          "price": 481
         },
         {
           "date": "2027-04-27",
@@ -358,7 +358,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 506,
+          "price": 504,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5057 5J039",
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-19T04:02",
+      "checked_at": "2026-12-19T05:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -898,6 +898,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-19T04:02:37",
+  "last_cycle": "2026-12-19T05:02:39",
   "report_sent": "2026-12-18"
 }
