@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-18T22:02",
+      "checked_at": "2026-12-18T23:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -188,11 +188,11 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 479
+          "price": 475
         },
         {
           "date": "2027-04-27",
-          "price": 483
+          "price": 481
         }
       ],
       "by_type": {
@@ -418,7 +418,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 713,
+          "price": 712,
           "currency": "AUD",
           "airlines": "Xiamen Airlines",
           "flights": "MF816 MF801",
@@ -453,7 +453,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1481,
+          "price": 1480,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-18T22:03",
+      "checked_at": "2026-12-18T23:03",
       "status": "ok",
       "best": {
         "segments": [
@@ -548,7 +548,7 @@
           }
         ],
         "date": "2027-03-25",
-        "price": 820,
+        "price": 819,
         "currency": "AUD",
         "airlines": "Sichuan Airlines",
         "flights": "3U3892 3U6925",
@@ -609,7 +609,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 820,
+          "price": 819,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -630,54 +630,54 @@
         "2027-03-26": {
           "segments": [
             {
-              "flight_no": "CZ302",
-              "airline": "China Southern Airlines",
+              "flight_no": "CA174",
+              "airline": "Air China",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "CAN",
-              "to_city": "Guangzhou",
-              "to_terminal": "T2",
-              "depart": "2027-03-26 22:05",
-              "arrive": "2027-03-27 05:05"
+              "to": "PEK",
+              "to_city": "Beijing",
+              "to_terminal": "T3",
+              "depart": "2027-03-26 10:30",
+              "arrive": "2027-03-26 19:00"
             },
             {
-              "flight_no": "CZ3519",
-              "airline": "China Southern Airlines",
-              "from": "CAN",
-              "from_city": "Guangzhou",
-              "from_terminal": "T2",
+              "flight_no": "CA4736",
+              "airline": "Air China",
+              "from": "PEK",
+              "from_city": "Beijing",
+              "from_terminal": "T3",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 08:15",
-              "arrive": "2027-03-27 11:15"
+              "depart": "2027-03-27 10:25",
+              "arrive": "2027-03-27 12:00"
             }
           ],
           "layovers": [
             {
-              "airport": "CAN",
-              "city": "Guangzhou",
-              "minutes": 190,
-              "duration": "3h10m",
-              "next_airport": "CAN",
+              "airport": "PEK",
+              "city": "Beijing",
+              "minutes": 925,
+              "duration": "15h25m",
+              "next_airport": "PEK",
               "change_airport": false,
               "terminals": [
-                "T2",
-                "T2"
+                "T3",
+                "T3"
               ]
             }
           ],
           "date": "2027-03-26",
-          "price": 885,
+          "price": 833,
           "currency": "AUD",
-          "airlines": "China Southern Airlines",
-          "flights": "CZ302 CZ3519",
-          "depart": "2027-03-26 22:05",
-          "arrive": "2027-03-27 11:15",
-          "duration": "16h10m",
+          "airlines": "Air China",
+          "flights": "CA174 CA4736",
+          "depart": "2027-03-26 10:30",
+          "arrive": "2027-03-27 12:00",
+          "duration": "28h30m",
           "stops": 1,
-          "via": "CAN",
+          "via": "PEK",
           "self_transfer": false,
           "checked_baggage": true,
           "seats_left": 9,
@@ -732,7 +732,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 820,
+          "price": 819,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -792,7 +792,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 820,
+          "price": 819,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -876,8 +876,8 @@
       "rt_total": 2,
       "rt_per_round": 2,
       "rt_checked": {
-        "2027-03-25|2027-03-29": 820,
-        "2027-03-26|2027-03-30": 885
+        "2027-03-25|2027-03-29": 819,
+        "2027-03-26|2027-03-30": 833
       },
       "airlines_seen": [
         "Air China",
@@ -898,6 +898,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-18T22:03:07",
+  "last_cycle": "2026-12-18T23:03:15",
   "report_sent": "2026-12-18"
 }
