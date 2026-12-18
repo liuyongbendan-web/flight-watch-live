@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T17:03:29",
+  "generated_at": "2026-12-18T18:02:55",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-18T17:02",
+      "checked_at": "2026-12-18T18:02",
       "status": "ok",
-      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。",
+      "error": null,
       "best": {
         "segments": [
           {
@@ -190,7 +190,7 @@
         "self_transfer": {
           "segments": [
             {
-              "flight_no": "5J5055",
+              "flight_no": "5J5057",
               "airline": "Cebu Pacific",
               "from": "NRT",
               "from_city": "Tokyo",
@@ -198,8 +198,8 @@
               "to": "MNL",
               "to_city": "Manila",
               "to_terminal": "T3",
-              "depart": "2027-04-27 13:45",
-              "arrive": "2027-04-27 18:10"
+              "depart": "2027-04-26 19:15",
+              "arrive": "2027-04-26 23:35"
             },
             {
               "flight_no": "5J039",
@@ -218,8 +218,8 @@
             {
               "airport": "MNL",
               "city": "Manila",
-              "minutes": 295,
-              "duration": "4h55m",
+              "minutes": 1410,
+              "duration": "23h30m",
               "next_airport": "MNL",
               "change_airport": false,
               "terminals": [
@@ -228,14 +228,14 @@
               ]
             }
           ],
-          "date": "2027-04-27",
-          "price": 508,
+          "date": "2027-04-26",
+          "price": 505,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
-          "flights": "5J5055 5J039",
-          "depart": "2027-04-27 13:45",
+          "flights": "5J5057 5J039",
+          "depart": "2027-04-26 19:15",
           "arrive": "2027-04-28 09:45",
-          "duration": "19h00m",
+          "duration": "37h30m",
           "stops": 1,
           "via": "MNL",
           "self_transfer": true,
@@ -243,7 +243,7 @@
           "seats_left": 4,
           "budget": true,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         },
@@ -289,7 +289,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 713,
+          "price": 712,
           "currency": "AUD",
           "airlines": "Xiamen Airlines",
           "flights": "MF816 MF801",
@@ -324,7 +324,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1480,
+          "price": 1478,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -350,12 +350,12 @@
         },
         {
           "date": "2027-04-27",
-          "price": 419
+          "price": 485
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 500,
+          "price": 499,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
@@ -367,9 +367,9 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-18T17:03",
+      "checked_at": "2026-12-18T18:02",
       "status": "ok",
-      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。",
+      "error": null,
       "best": {
         "segments": [
           {
@@ -423,7 +423,7 @@
         "via": "TFU",
         "self_transfer": false,
         "checked_baggage": true,
-        "seats_left": 9,
+        "seats_left": 8,
         "budget": false,
         "complete": true,
         "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -484,7 +484,7 @@
           "via": "TFU",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 9,
+          "seats_left": 8,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -544,7 +544,7 @@
           "via": "TFU",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 9,
+          "seats_left": 8,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -627,8 +627,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-18T17:03:29",
+  "last_cycle": "2026-12-18T18:02:55",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [819, \"2027-03-25\", {\"connecting\": 819, \"full_service\": 819, \"self_transfer\": 773}, \"45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。\"], \"e8e654\": [493, \"2027-04-26\", {\"connecting\": 493, \"direct\": 1480, \"full_service\": 713, \"lcc\": 493, \"self_transfer\": 508}, \"45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。\"]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [819, \"2027-03-25\", {\"connecting\": 819, \"full_service\": 819, \"self_transfer\": 773}, null], \"e8e654\": [493, \"2027-04-26\", {\"connecting\": 493, \"direct\": 1478, \"full_service\": 712, \"lcc\": 493, \"self_transfer\": 505}, null]}}"
 }
