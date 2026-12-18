@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-18T18:02",
+      "checked_at": "2026-12-18T19:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -369,7 +369,7 @@
           "via": "MNL",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 4,
+          "seats_left": 5,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -418,7 +418,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 712,
+          "price": 713,
           "currency": "AUD",
           "airlines": "Xiamen Airlines",
           "flights": "MF816 MF801",
@@ -453,7 +453,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1478,
+          "price": 1480,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-18T18:02",
+      "checked_at": "2026-12-18T19:03",
       "status": "ok",
       "best": {
         "segments": [
@@ -559,7 +559,7 @@
         "via": "TFU",
         "self_transfer": false,
         "checked_baggage": true,
-        "seats_left": 8,
+        "seats_left": 9,
         "budget": false,
         "complete": true,
         "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -620,7 +620,7 @@
           "via": "TFU",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 8,
+          "seats_left": 9,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -743,7 +743,7 @@
           "via": "TFU",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 8,
+          "seats_left": 9,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -803,7 +803,7 @@
           "via": "TFU",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 8,
+          "seats_left": 9,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -898,6 +898,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-18T18:02:55",
+  "last_cycle": "2026-12-18T19:03:11",
   "report_sent": "2026-12-17"
 }
