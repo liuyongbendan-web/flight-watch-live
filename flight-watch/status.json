@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-20T03:02:50",
+  "generated_at": "2026-12-20T04:02:44",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-20T03:01",
+      "checked_at": "2026-12-20T04:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -229,7 +229,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 504,
+          "price": 506,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5057 5J039",
@@ -346,7 +346,7 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 478
+          "price": 482
         },
         {
           "date": "2027-04-27",
@@ -367,7 +367,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-20T03:02",
+      "checked_at": "2026-12-20T04:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -604,7 +604,7 @@
           "via": "SZX",
           "self_transfer": true,
           "checked_baggage": true,
-          "seats_left": 2,
+          "seats_left": 1,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -627,8 +627,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-20T03:02:50",
+  "last_cycle": "2026-12-20T04:02:44",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [820, \"2027-03-25\", {\"connecting\": 820, \"full_service\": 820, \"self_transfer\": 772}, null], \"e8e654\": [492, \"2027-04-27\", {\"connecting\": 492, \"direct\": 1483, \"full_service\": 714, \"lcc\": 492, \"self_transfer\": 504}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [820, \"2027-03-25\", {\"connecting\": 820, \"full_service\": 820, \"self_transfer\": 772}, null], \"e8e654\": [492, \"2027-04-27\", {\"connecting\": 492, \"direct\": 1483, \"full_service\": 714, \"lcc\": 492, \"self_transfer\": 506}, null]}}"
 }
