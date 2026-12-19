@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T09:03:17",
+  "generated_at": "2026-12-20T10:02:36",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-20T09:02",
+      "checked_at": "2026-12-20T10:01",
       "status": "ok",
-      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。",
+      "error": null,
       "best": {
         "segments": [
           {
@@ -350,7 +350,7 @@
         },
         {
           "date": "2027-04-27",
-          "price": 478
+          "price": 487
         }
       ],
       "per_day": {
@@ -360,16 +360,16 @@
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 497,
+          "price": 494,
           "airlines": "Scoot",
           "depart": "2027-04-26 08:20"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-20T09:03",
+      "checked_at": "2026-12-20T10:02",
       "status": "ok",
-      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。",
+      "error": null,
       "best": {
         "segments": [
           {
@@ -423,7 +423,7 @@
         "via": "TFU",
         "self_transfer": false,
         "checked_baggage": true,
-        "seats_left": 2,
+        "seats_left": 1,
         "budget": false,
         "complete": true,
         "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -484,7 +484,7 @@
           "via": "TFU",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 2,
+          "seats_left": 1,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -544,7 +544,7 @@
           "via": "TFU",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 2,
+          "seats_left": 1,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -627,8 +627,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-20T09:03:16",
+  "last_cycle": "2026-12-20T10:02:36",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [820, \"2027-03-25\", {\"connecting\": 820, \"full_service\": 820, \"self_transfer\": 772}, \"45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。\"], \"e8e654\": [492, \"2027-04-27\", {\"connecting\": 492, \"direct\": 1483, \"full_service\": 714, \"lcc\": 492, \"self_transfer\": 504}, \"45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。\"]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [820, \"2027-03-25\", {\"connecting\": 820, \"full_service\": 820, \"self_transfer\": 772}, null], \"e8e654\": [492, \"2027-04-27\", {\"connecting\": 492, \"direct\": 1483, \"full_service\": 714, \"lcc\": 492, \"self_transfer\": 504}, null]}}"
 }
