@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-20T02:02",
+      "checked_at": "2026-12-20T03:01",
       "status": "ok",
       "best": {
         "segments": [
@@ -166,7 +166,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 492,
+          "price": 497,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -358,7 +358,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 506,
+          "price": 504,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5057 5J039",
@@ -418,7 +418,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 713,
+          "price": 714,
           "currency": "AUD",
           "airlines": "Xiamen Airlines",
           "flights": "MF816 MF801",
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-20T02:02",
+      "checked_at": "2026-12-20T03:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -669,7 +669,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 836,
+          "price": 832,
           "currency": "AUD",
           "airlines": "Air China",
           "flights": "CA174 CA4736",
@@ -852,7 +852,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 780,
+          "price": 772,
           "currency": "AUD",
           "airlines": "Shenzhen Airlines",
           "flights": "ZH816 ZH9911",
@@ -863,7 +863,7 @@
           "via": "SZX",
           "self_transfer": true,
           "checked_baggage": true,
-          "seats_left": 3,
+          "seats_left": 2,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -877,7 +877,7 @@
       "rt_per_round": 2,
       "rt_checked": {
         "2027-03-25|2027-03-29": 820,
-        "2027-03-26|2027-03-30": 836
+        "2027-03-26|2027-03-30": 832
       },
       "airlines_seen": [
         "Air China",
@@ -897,6 +897,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-20T02:03:01",
+  "last_cycle": "2026-12-20T03:02:50",
   "report_sent": "2026-12-19"
 }
