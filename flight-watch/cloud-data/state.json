@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-20T17:01",
+      "checked_at": "2026-12-20T18:01",
       "status": "ok",
       "best": {
         "segments": [
@@ -358,7 +358,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 504,
+          "price": 507,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5057 5J039",
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-20T17:02",
+      "checked_at": "2026-12-20T18:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -852,7 +852,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 777,
+          "price": 772,
           "currency": "AUD",
           "airlines": "Shenzhen Airlines",
           "flights": "ZH816 ZH9911",
@@ -863,7 +863,7 @@
           "via": "SZX",
           "self_transfer": true,
           "checked_baggage": true,
-          "seats_left": 9,
+          "seats_left": 1,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -897,6 +897,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-20T17:02:36",
+  "last_cycle": "2026-12-20T18:02:53",
   "report_sent": "2026-12-19"
 }
