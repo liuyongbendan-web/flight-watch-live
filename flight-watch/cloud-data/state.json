@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-20T20:01",
+      "checked_at": "2026-12-20T21:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -106,7 +106,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 543,
+          "price": 539,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-20T20:02",
+      "checked_at": "2026-12-20T21:03",
       "status": "ok",
       "best": {
         "segments": [
@@ -863,7 +863,7 @@
           "via": "SZX",
           "self_transfer": true,
           "checked_baggage": true,
-          "seats_left": 1,
+          "seats_left": 2,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -897,6 +897,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-20T20:02:44",
-  "report_sent": "2026-12-19"
+  "last_cycle": "2026-12-20T21:03:09",
+  "report_sent": "2026-12-20"
 }
