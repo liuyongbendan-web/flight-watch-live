@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-20T22:01",
+      "checked_at": "2026-12-20T23:01",
       "status": "ok",
       "best": {
         "segments": [
@@ -327,8 +327,8 @@
               "to": "MNL",
               "to_city": "Manila",
               "to_terminal": "T3",
-              "depart": "2027-04-26 19:15",
-              "arrive": "2027-04-26 23:35"
+              "depart": "2027-04-27 19:15",
+              "arrive": "2027-04-27 23:35"
             },
             {
               "flight_no": "5J039",
@@ -339,8 +339,8 @@
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-27 23:05",
-              "arrive": "2027-04-28 09:45"
+              "depart": "2027-04-28 23:05",
+              "arrive": "2027-04-29 09:45"
             }
           ],
           "layovers": [
@@ -357,22 +357,22 @@
               ]
             }
           ],
-          "date": "2027-04-26",
-          "price": 503,
+          "date": "2027-04-27",
+          "price": 519,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5057 5J039",
-          "depart": "2027-04-26 19:15",
-          "arrive": "2027-04-28 09:45",
+          "depart": "2027-04-27 19:15",
+          "arrive": "2027-04-29 09:45",
           "duration": "37h30m",
           "stops": 1,
           "via": "MNL",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 4,
           "budget": true,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         },
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-20T22:02",
+      "checked_at": "2026-12-20T23:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -897,6 +897,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-20T22:02:48",
+  "last_cycle": "2026-12-20T23:02:50",
   "report_sent": "2026-12-20"
 }
