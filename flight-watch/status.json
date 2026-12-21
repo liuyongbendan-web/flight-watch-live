@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T04:02:45",
+  "generated_at": "2026-12-22T05:02:45",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-22T04:01",
+      "checked_at": "2026-12-22T05:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -346,16 +346,16 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 475
+          "price": 476
         },
         {
           "date": "2027-04-27",
-          "price": 481
+          "price": 480
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 495,
+          "price": 496,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
@@ -367,7 +367,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-22T04:02",
+      "checked_at": "2026-12-22T05:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -593,7 +593,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 779,
+          "price": 778,
           "currency": "AUD",
           "airlines": "Shenzhen Airlines",
           "flights": "ZH816 ZH9911",
@@ -620,15 +620,15 @@
           "depart": "2027-03-25 21:00"
         },
         "2027-03-26": {
-          "price": 835,
+          "price": 836,
           "airlines": "Air China",
           "depart": "2027-03-26 10:30"
         }
       }
     }
   },
-  "last_cycle": "2026-12-22T04:02:45",
+  "last_cycle": "2026-12-22T05:02:44",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [826, \"2027-03-25\", {\"connecting\": 826, \"full_service\": 826, \"self_transfer\": 779}, null], \"e8e654\": [490, \"2027-04-26\", {\"connecting\": 490, \"direct\": 1479, \"full_service\": 713, \"lcc\": 490, \"self_transfer\": 503}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [826, \"2027-03-25\", {\"connecting\": 826, \"full_service\": 826, \"self_transfer\": 778}, null], \"e8e654\": [490, \"2027-04-26\", {\"connecting\": 490, \"direct\": 1479, \"full_service\": 713, \"lcc\": 490, \"self_transfer\": 503}, null]}}"
 }
