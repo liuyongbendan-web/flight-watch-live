@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T13:02:49",
+  "generated_at": "2026-12-21T14:03:02",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-21T13:01",
+      "checked_at": "2026-12-21T14:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -229,7 +229,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 504,
+          "price": 503,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5057 5J039",
@@ -240,7 +240,7 @@
           "via": "MNL",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 7,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -289,7 +289,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 714,
+          "price": 713,
           "currency": "AUD",
           "airlines": "Xiamen Airlines",
           "flights": "MF816 MF801",
@@ -324,7 +324,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1481,
+          "price": 1482,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -346,11 +346,11 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 478
+          "price": 482
         },
         {
           "date": "2027-04-27",
-          "price": 478
+          "price": 482
         }
       ],
       "per_day": {
@@ -367,7 +367,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-21T13:02",
+      "checked_at": "2026-12-21T14:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -627,8 +627,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-21T13:02:49",
+  "last_cycle": "2026-12-21T14:03:02",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [823, \"2027-03-25\", {\"connecting\": 823, \"full_service\": 823, \"self_transfer\": 772}, null], \"e8e654\": [497, \"2027-04-27\", {\"connecting\": 497, \"direct\": 1481, \"full_service\": 714, \"lcc\": 497, \"self_transfer\": 504}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [823, \"2027-03-25\", {\"connecting\": 823, \"full_service\": 823, \"self_transfer\": 772}, null], \"e8e654\": [497, \"2027-04-27\", {\"connecting\": 497, \"direct\": 1482, \"full_service\": 713, \"lcc\": 497, \"self_transfer\": 503}, null]}}"
 }

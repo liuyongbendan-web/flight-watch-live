@@ -1252,3 +1252,10 @@ checked_at,entry_id,route,kind,price,depart_date,airlines,flights,trip
 2026-12-21T13:01,e8e654,TYO-SYD,full_service,714,2027-04-26,Xiamen Airlines,MF816 MF801,oneway
 2026-12-21T13:02,dbdcc6,SYD-TAO,connecting,823,2027-03-25,Sichuan Airlines,3U3892 3U6925,return:2027-03-29~2027-03-30
 2026-12-21T13:02,dbdcc6,SYD-TAO,full_service,823,2027-03-25,Sichuan Airlines,3U3892 3U6925,return:2027-03-29~2027-03-30
+2026-12-21T14:02,e8e654,TYO-SYD,direct,1482,2027-04-26,Japan Airlines,JL051,oneway
+2026-12-21T14:02,e8e654,TYO-SYD,connecting,497,2027-04-27,Scoot,TR895 TR014,oneway
+2026-12-21T14:02,e8e654,TYO-SYD,self_transfer,503,2027-04-26,Cebu Pacific,5J5057 5J039,oneway
+2026-12-21T14:02,e8e654,TYO-SYD,lcc,497,2027-04-27,Scoot,TR895 TR014,oneway
+2026-12-21T14:02,e8e654,TYO-SYD,full_service,713,2027-04-26,Xiamen Airlines,MF816 MF801,oneway
+2026-12-21T14:02,dbdcc6,SYD-TAO,connecting,823,2027-03-25,Sichuan Airlines,3U3892 3U6925,return:2027-03-29~2027-03-30
+2026-12-21T14:02,dbdcc6,SYD-TAO,full_service,823,2027-03-25,Sichuan Airlines,3U3892 3U6925,return:2027-03-29~2027-03-30
