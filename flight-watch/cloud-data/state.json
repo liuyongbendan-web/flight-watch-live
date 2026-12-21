@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-22T00:02",
+      "checked_at": "2026-12-22T01:01",
       "status": "ok",
       "best": {
         "segments": [
@@ -106,7 +106,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 539,
+          "price": 531,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -192,7 +192,7 @@
         },
         {
           "date": "2027-04-27",
-          "price": 483
+          "price": 482
         }
       ],
       "by_type": {
@@ -453,7 +453,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 502,
+          "price": 504,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5057 5J039",
@@ -464,7 +464,7 @@
           "via": "MNL",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 8,
+          "seats_left": 9,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-22T00:02",
+      "checked_at": "2026-12-22T01:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -898,6 +898,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-22T00:02:57",
+  "last_cycle": "2026-12-22T01:02:44",
   "report_sent": "2026-12-21"
 }
