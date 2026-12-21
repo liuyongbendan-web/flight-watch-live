@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-22T08:01",
+      "checked_at": "2026-12-22T09:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -45,7 +45,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 496,
+        "price": 492,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -106,7 +106,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 496,
+          "price": 492,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -188,7 +188,7 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 477
+          "price": 481
         },
         {
           "date": "2027-04-27",
@@ -238,7 +238,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 496,
+          "price": 492,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -298,7 +298,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 496,
+          "price": 492,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-22T08:02",
+      "checked_at": "2026-12-22T09:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -898,6 +898,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-22T08:02:39",
+  "last_cycle": "2026-12-22T09:03:03",
   "report_sent": "2026-12-21"
 }
