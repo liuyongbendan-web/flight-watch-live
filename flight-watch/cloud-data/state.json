@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-21T12:02",
+      "checked_at": "2026-12-21T13:01",
       "status": "ok",
       "best": {
         "segments": [
@@ -45,7 +45,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 493,
+        "price": 497,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -106,7 +106,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 493,
+          "price": 497,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -166,7 +166,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 493,
+          "price": 497,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -238,7 +238,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 493,
+          "price": 497,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -298,7 +298,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 493,
+          "price": 497,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -358,7 +358,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 505,
+          "price": 504,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5057 5J039",
@@ -453,7 +453,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1482,
+          "price": 1481,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-21T12:02",
+      "checked_at": "2026-12-21T13:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -897,6 +897,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-21T12:02:58",
+  "last_cycle": "2026-12-21T13:02:49",
   "report_sent": "2026-12-20"
 }
