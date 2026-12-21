@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-21T11:01",
+      "checked_at": "2026-12-21T12:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -192,7 +192,7 @@
         },
         {
           "date": "2027-04-27",
-          "price": 483
+          "price": 478
         }
       ],
       "by_type": {
@@ -358,7 +358,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 504,
+          "price": 505,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5057 5J039",
@@ -418,7 +418,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 715,
+          "price": 714,
           "currency": "AUD",
           "airlines": "Xiamen Airlines",
           "flights": "MF816 MF801",
@@ -453,7 +453,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1484,
+          "price": 1482,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-21T11:02",
+      "checked_at": "2026-12-21T12:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -548,7 +548,7 @@
           }
         ],
         "date": "2027-03-25",
-        "price": 824,
+        "price": 823,
         "currency": "AUD",
         "airlines": "Sichuan Airlines",
         "flights": "3U3892 3U6925",
@@ -609,7 +609,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 824,
+          "price": 823,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -732,7 +732,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 824,
+          "price": 823,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -792,7 +792,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 824,
+          "price": 823,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -876,7 +876,7 @@
       "rt_total": 2,
       "rt_per_round": 2,
       "rt_checked": {
-        "2027-03-25|2027-03-29": 824,
+        "2027-03-25|2027-03-29": 823,
         "2027-03-26|2027-03-30": 832
       },
       "airlines_seen": [
@@ -897,6 +897,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-21T11:02:53",
+  "last_cycle": "2026-12-21T12:02:58",
   "report_sent": "2026-12-20"
 }
