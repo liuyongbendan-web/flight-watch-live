@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-22T19:02",
+      "checked_at": "2026-12-22T20:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -166,7 +166,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 560,
+          "price": 495,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -192,7 +192,7 @@
         },
         {
           "date": "2027-04-27",
-          "price": 481
+          "price": 480
         }
       ],
       "by_type": {
@@ -319,7 +319,7 @@
         "self_transfer": {
           "segments": [
             {
-              "flight_no": "5J5055",
+              "flight_no": "5J5057",
               "airline": "Cebu Pacific",
               "from": "NRT",
               "from_city": "Tokyo",
@@ -327,8 +327,8 @@
               "to": "MNL",
               "to_city": "Manila",
               "to_terminal": "T3",
-              "depart": "2027-04-27 13:45",
-              "arrive": "2027-04-27 18:10"
+              "depart": "2027-04-26 19:15",
+              "arrive": "2027-04-26 23:35"
             },
             {
               "flight_no": "5J039",
@@ -347,8 +347,8 @@
             {
               "airport": "MNL",
               "city": "Manila",
-              "minutes": 295,
-              "duration": "4h55m",
+              "minutes": 1410,
+              "duration": "23h30m",
               "next_airport": "MNL",
               "change_airport": false,
               "terminals": [
@@ -357,109 +357,109 @@
               ]
             }
           ],
-          "date": "2027-04-27",
-          "price": 532,
+          "date": "2027-04-26",
+          "price": 501,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
-          "flights": "5J5055 5J039",
-          "depart": "2027-04-27 13:45",
+          "flights": "5J5057 5J039",
+          "depart": "2027-04-26 19:15",
           "arrive": "2027-04-28 09:45",
-          "duration": "19h00m",
+          "duration": "37h30m",
           "stops": 1,
           "via": "MNL",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 5,
           "budget": true,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         },
         "full_service": {
           "segments": [
             {
-              "flight_no": "HX609",
-              "airline": "Hong Kong Airlines",
+              "flight_no": "MF816",
+              "airline": "Xiamen Airlines",
               "from": "NRT",
               "from_city": "Tokyo",
               "from_terminal": "T1",
-              "to": "HKG",
-              "to_city": "Hong Kong",
-              "to_terminal": "T1",
-              "depart": "2027-04-27 15:55",
-              "arrive": "2027-04-27 20:00"
+              "to": "XMN",
+              "to_city": "Xiamen",
+              "to_terminal": "T3",
+              "depart": "2027-04-26 14:55",
+              "arrive": "2027-04-26 18:00"
             },
             {
-              "flight_no": "HX017",
-              "airline": "Hong Kong Airlines",
-              "from": "HKG",
-              "from_city": "Hong Kong",
-              "from_terminal": "T2",
+              "flight_no": "MF801",
+              "airline": "Xiamen Airlines",
+              "from": "XMN",
+              "from_city": "Xiamen",
+              "from_terminal": "T3",
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-27 22:05",
-              "arrive": "2027-04-28 09:35"
+              "depart": "2027-04-26 22:00",
+              "arrive": "2027-04-27 09:20"
             }
           ],
           "layovers": [
             {
-              "airport": "HKG",
-              "city": "Hong Kong",
-              "minutes": 125,
-              "duration": "2h05m",
-              "next_airport": "HKG",
+              "airport": "XMN",
+              "city": "Xiamen",
+              "minutes": 240,
+              "duration": "4h00m",
+              "next_airport": "XMN",
               "change_airport": false,
               "terminals": [
-                "T1",
-                "T2"
+                "T3",
+                "T3"
               ]
             }
           ],
-          "date": "2027-04-27",
-          "price": 884,
+          "date": "2027-04-26",
+          "price": 881,
           "currency": "AUD",
-          "airlines": "Hong Kong Airlines",
-          "flights": "HX609 HX017",
-          "depart": "2027-04-27 15:55",
-          "arrive": "2027-04-28 09:35",
-          "duration": "16h40m",
+          "airlines": "Xiamen Airlines",
+          "flights": "MF816 MF801",
+          "depart": "2027-04-26 14:55",
+          "arrive": "2027-04-27 09:20",
+          "duration": "17h25m",
           "stops": 1,
-          "via": "HKG",
+          "via": "XMN",
           "self_transfer": false,
           "checked_baggage": true,
           "seats_left": 9,
           "budget": false,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         },
         "direct": {
           "segments": [
             {
-              "flight_no": "QF060",
-              "airline": "Qantas Airways",
+              "flight_no": "JL051",
+              "airline": "Japan Airlines",
               "from": "HND",
               "from_city": "Tokyo",
               "from_terminal": "T3",
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-27 22:00",
-              "arrive": "2027-04-28 08:55"
+              "depart": "2027-04-26 19:40",
+              "arrive": "2027-04-27 06:20"
             }
           ],
           "layovers": [],
-          "date": "2027-04-27",
-          "price": 1506,
+          "date": "2027-04-26",
+          "price": 1478,
           "currency": "AUD",
-          "airlines": "Qantas Airways",
-          "flights": "QF060",
-          "depart": "2027-04-27 22:00",
-          "arrive": "2027-04-28 08:55",
-          "duration": "9h55m",
+          "airlines": "Japan Airlines",
+          "flights": "JL051",
+          "depart": "2027-04-26 19:40",
+          "arrive": "2027-04-27 06:20",
+          "duration": "9h40m",
           "stops": 0,
           "via": "",
           "self_transfer": false,
@@ -467,7 +467,7 @@
           "seats_left": 9,
           "budget": false,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         }
@@ -499,11 +499,12 @@
         "Trinity Airways",
         "VietJet Air",
         "Vietnam Airlines",
+        "Virgin Australia",
         "Xiamen Airlines"
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-22T19:02",
+      "checked_at": "2026-12-22T20:03",
       "status": "ok",
       "best": {
         "segments": [
@@ -558,7 +559,7 @@
         "via": "SZX",
         "self_transfer": false,
         "checked_baggage": true,
-        "seats_left": 4,
+        "seats_left": 3,
         "budget": false,
         "complete": true,
         "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -619,7 +620,7 @@
           "via": "SZX",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 4,
+          "seats_left": 3,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -742,7 +743,7 @@
           "via": "SZX",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 4,
+          "seats_left": 3,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -802,7 +803,7 @@
           "via": "SZX",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 4,
+          "seats_left": 3,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -812,37 +813,37 @@
         "self_transfer": {
           "segments": [
             {
-              "flight_no": "CX110",
-              "airline": "Cathay Pacific",
+              "flight_no": "MU736",
+              "airline": "China Eastern Airlines",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "HKG",
-              "to_city": "Hong Kong",
+              "to": "PVG",
+              "to_city": "Shanghai",
               "to_terminal": "T1",
-              "depart": "2027-03-26 08:45",
-              "arrive": "2027-03-26 15:00"
+              "depart": "2027-03-26 21:30",
+              "arrive": "2027-03-27 05:00"
             },
             {
-              "flight_no": "CX954",
-              "airline": "Cathay Pacific",
-              "from": "HKG",
-              "from_city": "Hong Kong",
+              "flight_no": "MU5521",
+              "airline": "China Eastern Airlines",
+              "from": "PVG",
+              "from_city": "Shanghai",
               "from_terminal": "T1",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 10:05",
-              "arrive": "2027-03-27 13:15"
+              "depart": "2027-03-27 22:30",
+              "arrive": "2027-03-28 00:10"
             }
           ],
           "layovers": [
             {
-              "airport": "HKG",
-              "city": "Hong Kong",
-              "minutes": 1145,
-              "duration": "19h05m",
-              "next_airport": "HKG",
+              "airport": "PVG",
+              "city": "Shanghai",
+              "minutes": 1050,
+              "duration": "17h30m",
+              "next_airport": "PVG",
               "change_airport": false,
               "terminals": [
                 "T1",
@@ -851,15 +852,15 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 1213,
+          "price": 1157,
           "currency": "AUD",
-          "airlines": "Cathay Pacific",
-          "flights": "CX110 CX954",
-          "depart": "2027-03-26 08:45",
-          "arrive": "2027-03-27 13:15",
-          "duration": "31h30m",
+          "airlines": "China Eastern Airlines",
+          "flights": "MU736 MU5521",
+          "depart": "2027-03-26 21:30",
+          "arrive": "2027-03-28 00:10",
+          "duration": "29h40m",
           "stops": 1,
-          "via": "HKG",
+          "via": "PVG",
           "self_transfer": true,
           "checked_baggage": true,
           "seats_left": 9,
@@ -897,6 +898,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-22T19:02:57",
+  "last_cycle": "2026-12-22T20:03:09",
   "report_sent": "2026-12-21"
 }
