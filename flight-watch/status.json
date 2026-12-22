@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T20:03:09",
+  "generated_at": "2026-12-22T21:02:47",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-22T20:02",
+      "checked_at": "2026-12-22T21:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -229,7 +229,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 501,
+          "price": 500,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5057 5J039",
@@ -324,7 +324,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1478,
+          "price": 1476,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -346,7 +346,7 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 481
+          "price": 480
         },
         {
           "date": "2027-04-27",
@@ -367,7 +367,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-22T20:03",
+      "checked_at": "2026-12-22T21:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -423,7 +423,7 @@
         "via": "SZX",
         "self_transfer": false,
         "checked_baggage": true,
-        "seats_left": 3,
+        "seats_left": 2,
         "budget": false,
         "complete": true,
         "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -484,7 +484,7 @@
           "via": "SZX",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 3,
+          "seats_left": 2,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -544,7 +544,7 @@
           "via": "SZX",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 3,
+          "seats_left": 2,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -593,7 +593,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 1157,
+          "price": 1156,
           "currency": "AUD",
           "airlines": "China Eastern Airlines",
           "flights": "MU736 MU5521",
@@ -627,8 +627,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-22T20:03:09",
+  "last_cycle": "2026-12-22T21:02:46",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [810, \"2027-03-26\", {\"connecting\": 810, \"full_service\": 810, \"self_transfer\": 1157}, null], \"e8e654\": [495, \"2027-04-27\", {\"connecting\": 495, \"direct\": 1478, \"full_service\": 881, \"lcc\": 495, \"self_transfer\": 501}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [810, \"2027-03-26\", {\"connecting\": 810, \"full_service\": 810, \"self_transfer\": 1156}, null], \"e8e654\": [495, \"2027-04-27\", {\"connecting\": 495, \"direct\": 1476, \"full_service\": 881, \"lcc\": 495, \"self_transfer\": 500}, null]}}"
 }
