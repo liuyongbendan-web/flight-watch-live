@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T16:03:04",
+  "generated_at": "2026-12-22T17:02:52",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-22T16:02",
+      "checked_at": "2026-12-22T17:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -17,8 +17,8 @@
             "to": "SIN",
             "to_city": "Singapore",
             "to_terminal": "T1",
-            "depart": "2027-04-26 08:20",
-            "arrive": "2027-04-26 14:35"
+            "depart": "2027-04-27 08:20",
+            "arrive": "2027-04-27 14:35"
           },
           {
             "flight_no": "TR014",
@@ -29,8 +29,8 @@
             "to": "SYD",
             "to_city": "Sydney",
             "to_terminal": "T1",
-            "depart": "2027-04-27 09:35",
-            "arrive": "2027-04-27 19:30"
+            "depart": "2027-04-28 09:35",
+            "arrive": "2027-04-28 19:30"
           }
         ],
         "layovers": [
@@ -47,13 +47,13 @@
             ]
           }
         ],
-        "date": "2027-04-26",
+        "date": "2027-04-27",
         "price": 496,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
-        "depart": "2027-04-26 08:20",
-        "arrive": "2027-04-27 19:30",
+        "depart": "2027-04-27 08:20",
+        "arrive": "2027-04-28 19:30",
         "duration": "34h10m",
         "stops": 1,
         "via": "SIN",
@@ -62,7 +62,7 @@
         "seats_left": 9,
         "budget": true,
         "complete": true,
-        "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+        "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
         "trip_type": "oneway",
         "return_date": ""
       },
@@ -78,8 +78,8 @@
               "to": "SIN",
               "to_city": "Singapore",
               "to_terminal": "T1",
-              "depart": "2027-04-26 08:20",
-              "arrive": "2027-04-26 14:35"
+              "depart": "2027-04-27 08:20",
+              "arrive": "2027-04-27 14:35"
             },
             {
               "flight_no": "TR014",
@@ -90,8 +90,8 @@
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-27 09:35",
-              "arrive": "2027-04-27 19:30"
+              "depart": "2027-04-28 09:35",
+              "arrive": "2027-04-28 19:30"
             }
           ],
           "layovers": [
@@ -108,13 +108,13 @@
               ]
             }
           ],
-          "date": "2027-04-26",
+          "date": "2027-04-27",
           "price": 496,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
-          "depart": "2027-04-26 08:20",
-          "arrive": "2027-04-27 19:30",
+          "depart": "2027-04-27 08:20",
+          "arrive": "2027-04-28 19:30",
           "duration": "34h10m",
           "stops": 1,
           "via": "SIN",
@@ -123,7 +123,7 @@
           "seats_left": 9,
           "budget": true,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         },
@@ -138,8 +138,8 @@
               "to": "SIN",
               "to_city": "Singapore",
               "to_terminal": "T1",
-              "depart": "2027-04-26 08:20",
-              "arrive": "2027-04-26 14:35"
+              "depart": "2027-04-27 08:20",
+              "arrive": "2027-04-27 14:35"
             },
             {
               "flight_no": "TR014",
@@ -150,8 +150,8 @@
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-27 09:35",
-              "arrive": "2027-04-27 19:30"
+              "depart": "2027-04-28 09:35",
+              "arrive": "2027-04-28 19:30"
             }
           ],
           "layovers": [
@@ -168,13 +168,13 @@
               ]
             }
           ],
-          "date": "2027-04-26",
+          "date": "2027-04-27",
           "price": 496,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
-          "depart": "2027-04-26 08:20",
-          "arrive": "2027-04-27 19:30",
+          "depart": "2027-04-27 08:20",
+          "arrive": "2027-04-28 19:30",
           "duration": "34h10m",
           "stops": 1,
           "via": "SIN",
@@ -183,7 +183,7 @@
           "seats_left": 9,
           "budget": true,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         },
@@ -240,7 +240,7 @@
           "via": "MNL",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 5,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -289,7 +289,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 884,
+          "price": 883,
           "currency": "AUD",
           "airlines": "Xiamen Airlines",
           "flights": "MF816 MF801",
@@ -324,7 +324,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1480,
+          "price": 1479,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -346,16 +346,16 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 478
+          "price": 481
         },
         {
           "date": "2027-04-27",
-          "price": 482
+          "price": 481
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 497,
+          "price": 496,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
@@ -367,191 +367,71 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-22T16:02",
+      "checked_at": "2026-12-22T17:02",
       "status": "ok",
       "error": null,
       "best": {
         "segments": [
           {
-            "flight_no": "HU776",
-            "airline": "Hainan Airlines",
+            "flight_no": "ZH816",
+            "airline": "Shenzhen Airlines",
             "from": "SYD",
             "from_city": "Sydney",
             "from_terminal": "T1",
-            "to": "HAK",
-            "to_city": "Haikou",
-            "to_terminal": "T2",
-            "depart": "2027-03-25 21:00",
-            "arrive": "2027-03-26 03:50"
+            "to": "SZX",
+            "to_city": "Shenzhen",
+            "to_terminal": "T3",
+            "depart": "2027-03-26 22:10",
+            "arrive": "2027-03-27 05:05"
           },
           {
-            "flight_no": "HU7687",
-            "airline": "Hainan Airlines",
-            "from": "HAK",
-            "from_city": "Haikou",
-            "from_terminal": "T2",
+            "flight_no": "ZH9911",
+            "airline": "Shenzhen Airlines",
+            "from": "SZX",
+            "from_city": "Shenzhen",
+            "from_terminal": "T3",
             "to": "TAO",
             "to_city": "Qingdao",
             "to_terminal": null,
-            "depart": "2027-03-26 07:35",
-            "arrive": "2027-03-26 13:00"
+            "depart": "2027-03-27 07:15",
+            "arrive": "2027-03-27 10:15"
           }
         ],
         "layovers": [
           {
-            "airport": "HAK",
-            "city": "Haikou",
-            "minutes": 225,
-            "duration": "3h45m",
-            "next_airport": "HAK",
+            "airport": "SZX",
+            "city": "Shenzhen",
+            "minutes": 130,
+            "duration": "2h10m",
+            "next_airport": "SZX",
             "change_airport": false,
             "terminals": [
-              "T2",
-              "T2"
+              "T3",
+              "T3"
             ]
           }
         ],
-        "date": "2027-03-25",
-        "price": 826,
+        "date": "2027-03-26",
+        "price": 810,
         "currency": "AUD",
-        "airlines": "Hainan Airlines",
-        "flights": "HU776 HU7687",
-        "depart": "2027-03-25 21:00",
-        "arrive": "2027-03-26 13:00",
-        "duration": "19h00m",
+        "airlines": "Shenzhen Airlines",
+        "flights": "ZH816 ZH9911",
+        "depart": "2027-03-26 22:10",
+        "arrive": "2027-03-27 10:15",
+        "duration": "15h05m",
         "stops": 1,
-        "via": "HAK",
+        "via": "SZX",
         "self_transfer": false,
         "checked_baggage": true,
-        "seats_left": 9,
+        "seats_left": 4,
         "budget": false,
         "complete": true,
-        "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
+        "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
         "trip_type": "return",
-        "return_date": "2027-03-29"
+        "return_date": "2027-03-30"
       },
       "by_type": {
         "connecting": {
-          "segments": [
-            {
-              "flight_no": "HU776",
-              "airline": "Hainan Airlines",
-              "from": "SYD",
-              "from_city": "Sydney",
-              "from_terminal": "T1",
-              "to": "HAK",
-              "to_city": "Haikou",
-              "to_terminal": "T2",
-              "depart": "2027-03-25 21:00",
-              "arrive": "2027-03-26 03:50"
-            },
-            {
-              "flight_no": "HU7687",
-              "airline": "Hainan Airlines",
-              "from": "HAK",
-              "from_city": "Haikou",
-              "from_terminal": "T2",
-              "to": "TAO",
-              "to_city": "Qingdao",
-              "to_terminal": null,
-              "depart": "2027-03-26 07:35",
-              "arrive": "2027-03-26 13:00"
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "HAK",
-              "city": "Haikou",
-              "minutes": 225,
-              "duration": "3h45m",
-              "next_airport": "HAK",
-              "change_airport": false,
-              "terminals": [
-                "T2",
-                "T2"
-              ]
-            }
-          ],
-          "date": "2027-03-25",
-          "price": 826,
-          "currency": "AUD",
-          "airlines": "Hainan Airlines",
-          "flights": "HU776 HU7687",
-          "depart": "2027-03-25 21:00",
-          "arrive": "2027-03-26 13:00",
-          "duration": "19h00m",
-          "stops": 1,
-          "via": "HAK",
-          "self_transfer": false,
-          "checked_baggage": true,
-          "seats_left": 9,
-          "budget": false,
-          "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
-          "trip_type": "return",
-          "return_date": "2027-03-29"
-        },
-        "full_service": {
-          "segments": [
-            {
-              "flight_no": "HU776",
-              "airline": "Hainan Airlines",
-              "from": "SYD",
-              "from_city": "Sydney",
-              "from_terminal": "T1",
-              "to": "HAK",
-              "to_city": "Haikou",
-              "to_terminal": "T2",
-              "depart": "2027-03-25 21:00",
-              "arrive": "2027-03-26 03:50"
-            },
-            {
-              "flight_no": "HU7687",
-              "airline": "Hainan Airlines",
-              "from": "HAK",
-              "from_city": "Haikou",
-              "from_terminal": "T2",
-              "to": "TAO",
-              "to_city": "Qingdao",
-              "to_terminal": null,
-              "depart": "2027-03-26 07:35",
-              "arrive": "2027-03-26 13:00"
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "HAK",
-              "city": "Haikou",
-              "minutes": 225,
-              "duration": "3h45m",
-              "next_airport": "HAK",
-              "change_airport": false,
-              "terminals": [
-                "T2",
-                "T2"
-              ]
-            }
-          ],
-          "date": "2027-03-25",
-          "price": 826,
-          "currency": "AUD",
-          "airlines": "Hainan Airlines",
-          "flights": "HU776 HU7687",
-          "depart": "2027-03-25 21:00",
-          "arrive": "2027-03-26 13:00",
-          "duration": "19h00m",
-          "stops": 1,
-          "via": "HAK",
-          "self_transfer": false,
-          "checked_baggage": true,
-          "seats_left": 9,
-          "budget": false,
-          "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
-          "trip_type": "return",
-          "return_date": "2027-03-29"
-        },
-        "self_transfer": {
           "segments": [
             {
               "flight_no": "ZH816",
@@ -593,7 +473,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 791,
+          "price": 810,
           "currency": "AUD",
           "airlines": "Shenzhen Airlines",
           "flights": "ZH816 ZH9911",
@@ -602,10 +482,130 @@
           "duration": "15h05m",
           "stops": 1,
           "via": "SZX",
+          "self_transfer": false,
+          "checked_baggage": true,
+          "seats_left": 4,
+          "budget": false,
+          "complete": true,
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
+          "trip_type": "return",
+          "return_date": "2027-03-30"
+        },
+        "full_service": {
+          "segments": [
+            {
+              "flight_no": "ZH816",
+              "airline": "Shenzhen Airlines",
+              "from": "SYD",
+              "from_city": "Sydney",
+              "from_terminal": "T1",
+              "to": "SZX",
+              "to_city": "Shenzhen",
+              "to_terminal": "T3",
+              "depart": "2027-03-26 22:10",
+              "arrive": "2027-03-27 05:05"
+            },
+            {
+              "flight_no": "ZH9911",
+              "airline": "Shenzhen Airlines",
+              "from": "SZX",
+              "from_city": "Shenzhen",
+              "from_terminal": "T3",
+              "to": "TAO",
+              "to_city": "Qingdao",
+              "to_terminal": null,
+              "depart": "2027-03-27 07:15",
+              "arrive": "2027-03-27 10:15"
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "SZX",
+              "city": "Shenzhen",
+              "minutes": 130,
+              "duration": "2h10m",
+              "next_airport": "SZX",
+              "change_airport": false,
+              "terminals": [
+                "T3",
+                "T3"
+              ]
+            }
+          ],
+          "date": "2027-03-26",
+          "price": 810,
+          "currency": "AUD",
+          "airlines": "Shenzhen Airlines",
+          "flights": "ZH816 ZH9911",
+          "depart": "2027-03-26 22:10",
+          "arrive": "2027-03-27 10:15",
+          "duration": "15h05m",
+          "stops": 1,
+          "via": "SZX",
+          "self_transfer": false,
+          "checked_baggage": true,
+          "seats_left": 4,
+          "budget": false,
+          "complete": true,
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
+          "trip_type": "return",
+          "return_date": "2027-03-30"
+        },
+        "self_transfer": {
+          "segments": [
+            {
+              "flight_no": "CX162",
+              "airline": "Cathay Pacific",
+              "from": "SYD",
+              "from_city": "Sydney",
+              "from_terminal": "T1",
+              "to": "HKG",
+              "to_city": "Hong Kong",
+              "to_terminal": "T1",
+              "depart": "2027-03-26 11:05",
+              "arrive": "2027-03-26 17:25"
+            },
+            {
+              "flight_no": "CX954",
+              "airline": "Cathay Pacific",
+              "from": "HKG",
+              "from_city": "Hong Kong",
+              "from_terminal": "T1",
+              "to": "TAO",
+              "to_city": "Qingdao",
+              "to_terminal": null,
+              "depart": "2027-03-27 10:05",
+              "arrive": "2027-03-27 13:15"
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "HKG",
+              "city": "Hong Kong",
+              "minutes": 1000,
+              "duration": "16h40m",
+              "next_airport": "HKG",
+              "change_airport": false,
+              "terminals": [
+                "T1",
+                "T1"
+              ]
+            }
+          ],
+          "date": "2027-03-26",
+          "price": 1214,
+          "currency": "AUD",
+          "airlines": "Cathay Pacific",
+          "flights": "CX162 CX954",
+          "depart": "2027-03-26 11:05",
+          "arrive": "2027-03-27 13:15",
+          "duration": "29h10m",
+          "stops": 1,
+          "via": "HKG",
           "self_transfer": true,
           "checked_baggage": true,
-          "seats_left": 1,
-          "budget": true,
+          "seats_left": 9,
+          "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
           "trip_type": "return",
@@ -620,15 +620,15 @@
           "depart": "2027-03-25 21:00"
         },
         "2027-03-26": {
-          "price": 834,
-          "airlines": "Air China",
-          "depart": "2027-03-26 10:30"
+          "price": 810,
+          "airlines": "Shenzhen Airlines",
+          "depart": "2027-03-26 22:10"
         }
       }
     }
   },
-  "last_cycle": "2026-12-22T16:03:04",
+  "last_cycle": "2026-12-22T17:02:52",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [826, \"2027-03-25\", {\"connecting\": 826, \"full_service\": 826, \"self_transfer\": 791}, null], \"e8e654\": [496, \"2027-04-26\", {\"connecting\": 496, \"direct\": 1480, \"full_service\": 884, \"lcc\": 496, \"self_transfer\": 503}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [810, \"2027-03-26\", {\"connecting\": 810, \"full_service\": 810, \"self_transfer\": 1214}, null], \"e8e654\": [496, \"2027-04-27\", {\"connecting\": 496, \"direct\": 1479, \"full_service\": 883, \"lcc\": 496, \"self_transfer\": 503}, null]}}"
 }
