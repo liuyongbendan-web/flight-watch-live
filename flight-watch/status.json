@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T23:03:54",
+  "generated_at": "2026-12-23T00:03:04",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-22T23:03",
+      "checked_at": "2026-12-23T00:02",
       "status": "ok",
-      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。",
+      "error": null,
       "best": {
         "segments": [
           {
@@ -17,8 +17,8 @@
             "to": "SIN",
             "to_city": "Singapore",
             "to_terminal": "T1",
-            "depart": "2027-04-26 08:20",
-            "arrive": "2027-04-26 14:35"
+            "depart": "2027-04-27 08:20",
+            "arrive": "2027-04-27 14:35"
           },
           {
             "flight_no": "TR014",
@@ -29,8 +29,8 @@
             "to": "SYD",
             "to_city": "Sydney",
             "to_terminal": "T1",
-            "depart": "2027-04-27 09:35",
-            "arrive": "2027-04-27 19:30"
+            "depart": "2027-04-28 09:35",
+            "arrive": "2027-04-28 19:30"
           }
         ],
         "layovers": [
@@ -47,22 +47,22 @@
             ]
           }
         ],
-        "date": "2027-04-26",
-        "price": 489,
+        "date": "2027-04-27",
+        "price": 495,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
-        "depart": "2027-04-26 08:20",
-        "arrive": "2027-04-27 19:30",
+        "depart": "2027-04-27 08:20",
+        "arrive": "2027-04-28 19:30",
         "duration": "34h10m",
         "stops": 1,
         "via": "SIN",
         "self_transfer": false,
         "checked_baggage": false,
-        "seats_left": 3,
+        "seats_left": 9,
         "budget": true,
         "complete": true,
-        "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+        "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
         "trip_type": "oneway",
         "return_date": ""
       },
@@ -78,8 +78,8 @@
               "to": "SIN",
               "to_city": "Singapore",
               "to_terminal": "T1",
-              "depart": "2027-04-26 08:20",
-              "arrive": "2027-04-26 14:35"
+              "depart": "2027-04-27 08:20",
+              "arrive": "2027-04-27 14:35"
             },
             {
               "flight_no": "TR014",
@@ -90,8 +90,8 @@
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-27 09:35",
-              "arrive": "2027-04-27 19:30"
+              "depart": "2027-04-28 09:35",
+              "arrive": "2027-04-28 19:30"
             }
           ],
           "layovers": [
@@ -108,22 +108,22 @@
               ]
             }
           ],
-          "date": "2027-04-26",
-          "price": 489,
+          "date": "2027-04-27",
+          "price": 495,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
-          "depart": "2027-04-26 08:20",
-          "arrive": "2027-04-27 19:30",
+          "depart": "2027-04-27 08:20",
+          "arrive": "2027-04-28 19:30",
           "duration": "34h10m",
           "stops": 1,
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 3,
+          "seats_left": 9,
           "budget": true,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         },
@@ -138,8 +138,8 @@
               "to": "SIN",
               "to_city": "Singapore",
               "to_terminal": "T1",
-              "depart": "2027-04-26 08:20",
-              "arrive": "2027-04-26 14:35"
+              "depart": "2027-04-27 08:20",
+              "arrive": "2027-04-27 14:35"
             },
             {
               "flight_no": "TR014",
@@ -150,8 +150,8 @@
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-27 09:35",
-              "arrive": "2027-04-27 19:30"
+              "depart": "2027-04-28 09:35",
+              "arrive": "2027-04-28 19:30"
             }
           ],
           "layovers": [
@@ -168,22 +168,22 @@
               ]
             }
           ],
-          "date": "2027-04-26",
-          "price": 489,
+          "date": "2027-04-27",
+          "price": 495,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
-          "depart": "2027-04-26 08:20",
-          "arrive": "2027-04-27 19:30",
+          "depart": "2027-04-27 08:20",
+          "arrive": "2027-04-28 19:30",
           "duration": "34h10m",
           "stops": 1,
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 3,
+          "seats_left": 9,
           "budget": true,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         },
@@ -229,7 +229,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 501,
+          "price": 504,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5057 5J039",
@@ -289,7 +289,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 880,
+          "price": 881,
           "currency": "AUD",
           "airlines": "Xiamen Airlines",
           "flights": "MF816 MF801",
@@ -324,7 +324,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1475,
+          "price": 1477,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -346,30 +346,30 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 480
+          "price": 481
         },
         {
           "date": "2027-04-27",
-          "price": 479
+          "price": 480
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 494,
+          "price": 495,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 489,
+          "price": 495,
           "airlines": "Scoot",
           "depart": "2027-04-26 08:20"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-22T23:03",
+      "checked_at": "2026-12-23T00:02",
       "status": "ok",
-      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。",
+      "error": null,
       "best": {
         "segments": [
           {
@@ -412,7 +412,7 @@
           }
         ],
         "date": "2027-03-26",
-        "price": 810,
+        "price": 814,
         "currency": "AUD",
         "airlines": "Shenzhen Airlines",
         "flights": "ZH816 ZH9911",
@@ -423,7 +423,7 @@
         "via": "SZX",
         "self_transfer": false,
         "checked_baggage": true,
-        "seats_left": 2,
+        "seats_left": 3,
         "budget": false,
         "complete": true,
         "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -473,7 +473,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 810,
+          "price": 814,
           "currency": "AUD",
           "airlines": "Shenzhen Airlines",
           "flights": "ZH816 ZH9911",
@@ -484,7 +484,7 @@
           "via": "SZX",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 2,
+          "seats_left": 3,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -533,7 +533,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 810,
+          "price": 814,
           "currency": "AUD",
           "airlines": "Shenzhen Airlines",
           "flights": "ZH816 ZH9911",
@@ -544,7 +544,7 @@
           "via": "SZX",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 2,
+          "seats_left": 3,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -615,20 +615,20 @@
       "calendar": [],
       "per_day": {
         "2027-03-26": {
-          "price": 810,
+          "price": 814,
           "airlines": "Shenzhen Airlines",
           "depart": "2027-03-26 22:10"
         },
         "2027-03-25": {
-          "price": 826,
+          "price": 824,
           "airlines": "Hainan Airlines",
           "depart": "2027-03-25 21:00"
         }
       }
     }
   },
-  "last_cycle": "2026-12-22T23:03:54",
+  "last_cycle": "2026-12-23T00:03:04",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [810, \"2027-03-26\", {\"connecting\": 810, \"full_service\": 810, \"self_transfer\": 1156}, \"45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。\"], \"e8e654\": [489, \"2027-04-26\", {\"connecting\": 489, \"direct\": 1475, \"full_service\": 880, \"lcc\": 489, \"self_transfer\": 501}, \"45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。\"]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [814, \"2027-03-26\", {\"connecting\": 814, \"full_service\": 814, \"self_transfer\": 1156}, null], \"e8e654\": [495, \"2027-04-27\", {\"connecting\": 495, \"direct\": 1477, \"full_service\": 881, \"lcc\": 495, \"self_transfer\": 504}, null]}}"
 }
