@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-22T21:01",
+      "checked_at": "2026-12-22T22:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -14,8 +14,8 @@
             "to": "SIN",
             "to_city": "Singapore",
             "to_terminal": "T1",
-            "depart": "2027-04-27 08:20",
-            "arrive": "2027-04-27 14:35"
+            "depart": "2027-04-26 08:20",
+            "arrive": "2027-04-26 14:35"
           },
           {
             "flight_no": "TR014",
@@ -26,8 +26,8 @@
             "to": "SYD",
             "to_city": "Sydney",
             "to_terminal": "T1",
-            "depart": "2027-04-28 09:35",
-            "arrive": "2027-04-28 19:30"
+            "depart": "2027-04-27 09:35",
+            "arrive": "2027-04-27 19:30"
           }
         ],
         "layovers": [
@@ -44,22 +44,22 @@
             ]
           }
         ],
-        "date": "2027-04-27",
-        "price": 495,
+        "date": "2027-04-26",
+        "price": 489,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
-        "depart": "2027-04-27 08:20",
-        "arrive": "2027-04-28 19:30",
+        "depart": "2027-04-26 08:20",
+        "arrive": "2027-04-27 19:30",
         "duration": "34h10m",
         "stops": 1,
         "via": "SIN",
         "self_transfer": false,
         "checked_baggage": false,
-        "seats_left": 9,
+        "seats_left": 3,
         "budget": true,
         "complete": true,
-        "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+        "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
         "trip_type": "oneway",
         "return_date": ""
       },
@@ -106,7 +106,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 495,
+          "price": 494,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -166,7 +166,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 495,
+          "price": 489,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -177,7 +177,7 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 3,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -192,7 +192,7 @@
         },
         {
           "date": "2027-04-27",
-          "price": 480
+          "price": 479
         }
       ],
       "by_type": {
@@ -207,8 +207,8 @@
               "to": "SIN",
               "to_city": "Singapore",
               "to_terminal": "T1",
-              "depart": "2027-04-27 08:20",
-              "arrive": "2027-04-27 14:35"
+              "depart": "2027-04-26 08:20",
+              "arrive": "2027-04-26 14:35"
             },
             {
               "flight_no": "TR014",
@@ -219,8 +219,8 @@
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-28 09:35",
-              "arrive": "2027-04-28 19:30"
+              "depart": "2027-04-27 09:35",
+              "arrive": "2027-04-27 19:30"
             }
           ],
           "layovers": [
@@ -237,22 +237,22 @@
               ]
             }
           ],
-          "date": "2027-04-27",
-          "price": 495,
+          "date": "2027-04-26",
+          "price": 489,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
-          "depart": "2027-04-27 08:20",
-          "arrive": "2027-04-28 19:30",
+          "depart": "2027-04-26 08:20",
+          "arrive": "2027-04-27 19:30",
           "duration": "34h10m",
           "stops": 1,
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 3,
           "budget": true,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         },
@@ -267,8 +267,8 @@
               "to": "SIN",
               "to_city": "Singapore",
               "to_terminal": "T1",
-              "depart": "2027-04-27 08:20",
-              "arrive": "2027-04-27 14:35"
+              "depart": "2027-04-26 08:20",
+              "arrive": "2027-04-26 14:35"
             },
             {
               "flight_no": "TR014",
@@ -279,8 +279,8 @@
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-28 09:35",
-              "arrive": "2027-04-28 19:30"
+              "depart": "2027-04-27 09:35",
+              "arrive": "2027-04-27 19:30"
             }
           ],
           "layovers": [
@@ -297,22 +297,22 @@
               ]
             }
           ],
-          "date": "2027-04-27",
-          "price": 495,
+          "date": "2027-04-26",
+          "price": 489,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
-          "depart": "2027-04-27 08:20",
-          "arrive": "2027-04-28 19:30",
+          "depart": "2027-04-26 08:20",
+          "arrive": "2027-04-27 19:30",
           "duration": "34h10m",
           "stops": 1,
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 3,
           "budget": true,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         },
@@ -358,7 +358,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 500,
+          "price": 501,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5057 5J039",
@@ -418,7 +418,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 881,
+          "price": 880,
           "currency": "AUD",
           "airlines": "Xiamen Airlines",
           "flights": "MF816 MF801",
@@ -453,7 +453,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1476,
+          "price": 1475,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-22T21:02",
+      "checked_at": "2026-12-22T22:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -898,6 +898,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-22T21:02:46",
+  "last_cycle": "2026-12-22T22:02:58",
   "report_sent": "2026-12-22"
 }
