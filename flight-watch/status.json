@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T07:02:58",
+  "generated_at": "2026-12-23T08:02:45",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-23T07:02",
+      "checked_at": "2026-12-23T08:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -48,7 +48,7 @@
           }
         ],
         "date": "2027-04-26",
-        "price": 490,
+        "price": 483,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -59,7 +59,7 @@
         "via": "SIN",
         "self_transfer": false,
         "checked_baggage": false,
-        "seats_left": 9,
+        "seats_left": 3,
         "budget": true,
         "complete": true,
         "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -109,7 +109,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 490,
+          "price": 483,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -120,7 +120,7 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 3,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -169,7 +169,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 490,
+          "price": 483,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -180,7 +180,7 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 3,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -346,28 +346,28 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 468
+          "price": 475
         },
         {
           "date": "2027-04-27",
-          "price": 474
+          "price": 478
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 492,
+          "price": 484,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 490,
+          "price": 483,
           "airlines": "Scoot",
           "depart": "2027-04-26 08:20"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-23T07:02",
+      "checked_at": "2026-12-23T08:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -627,8 +627,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-23T07:02:58",
+  "last_cycle": "2026-12-23T08:02:45",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [810, \"2027-03-26\", {\"connecting\": 810, \"full_service\": 810, \"self_transfer\": 1153}, null], \"e8e654\": [490, \"2027-04-26\", {\"connecting\": 490, \"direct\": 1474, \"full_service\": 879, \"lcc\": 490, \"self_transfer\": 501}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [810, \"2027-03-26\", {\"connecting\": 810, \"full_service\": 810, \"self_transfer\": 1153}, null], \"e8e654\": [483, \"2027-04-26\", {\"connecting\": 483, \"direct\": 1474, \"full_service\": 879, \"lcc\": 483, \"self_transfer\": 501}, null]}}"
 }
