@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T11:02:58",
+  "generated_at": "2026-12-22T12:02:33",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-22T11:02",
+      "checked_at": "2026-12-22T12:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -187,66 +187,6 @@
           "trip_type": "oneway",
           "return_date": ""
         },
-        "self_transfer": {
-          "segments": [
-            {
-              "flight_no": "5J5057",
-              "airline": "Cebu Pacific",
-              "from": "NRT",
-              "from_city": "Tokyo",
-              "from_terminal": "T2",
-              "to": "MNL",
-              "to_city": "Manila",
-              "to_terminal": "T3",
-              "depart": "2027-04-26 19:15",
-              "arrive": "2027-04-26 23:35"
-            },
-            {
-              "flight_no": "5J039",
-              "airline": "Cebu Pacific",
-              "from": "MNL",
-              "from_city": "Manila",
-              "from_terminal": "T3",
-              "to": "SYD",
-              "to_city": "Sydney",
-              "to_terminal": "T1",
-              "depart": "2027-04-27 23:05",
-              "arrive": "2027-04-28 09:45"
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "MNL",
-              "city": "Manila",
-              "minutes": 1410,
-              "duration": "23h30m",
-              "next_airport": "MNL",
-              "change_airport": false,
-              "terminals": [
-                "T3",
-                "T3"
-              ]
-            }
-          ],
-          "date": "2027-04-26",
-          "price": 503,
-          "currency": "AUD",
-          "airlines": "Cebu Pacific",
-          "flights": "5J5057 5J039",
-          "depart": "2027-04-26 19:15",
-          "arrive": "2027-04-28 09:45",
-          "duration": "37h30m",
-          "stops": 1,
-          "via": "MNL",
-          "self_transfer": true,
-          "checked_baggage": false,
-          "seats_left": 9,
-          "budget": true,
-          "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
-          "trip_type": "oneway",
-          "return_date": ""
-        },
         "full_service": {
           "segments": [
             {
@@ -324,7 +264,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1477,
+          "price": 1478,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -341,21 +281,81 @@
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
+        },
+        "self_transfer": {
+          "segments": [
+            {
+              "flight_no": "5J5057",
+              "airline": "Cebu Pacific",
+              "from": "NRT",
+              "from_city": "Tokyo",
+              "from_terminal": "T2",
+              "to": "MNL",
+              "to_city": "Manila",
+              "to_terminal": "T3",
+              "depart": "2027-04-26 19:15",
+              "arrive": "2027-04-26 23:35"
+            },
+            {
+              "flight_no": "5J039",
+              "airline": "Cebu Pacific",
+              "from": "MNL",
+              "from_city": "Manila",
+              "from_terminal": "T3",
+              "to": "SYD",
+              "to_city": "Sydney",
+              "to_terminal": "T1",
+              "depart": "2027-04-27 23:05",
+              "arrive": "2027-04-28 09:45"
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "MNL",
+              "city": "Manila",
+              "minutes": 1410,
+              "duration": "23h30m",
+              "next_airport": "MNL",
+              "change_airport": false,
+              "terminals": [
+                "T3",
+                "T3"
+              ]
+            }
+          ],
+          "date": "2027-04-26",
+          "price": 503,
+          "currency": "AUD",
+          "airlines": "Cebu Pacific",
+          "flights": "5J5057 5J039",
+          "depart": "2027-04-26 19:15",
+          "arrive": "2027-04-28 09:45",
+          "duration": "37h30m",
+          "stops": 1,
+          "via": "MNL",
+          "self_transfer": true,
+          "checked_baggage": false,
+          "seats_left": 9,
+          "budget": true,
+          "complete": true,
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "trip_type": "oneway",
+          "return_date": ""
         }
       },
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 477
+          "price": 478
         },
         {
           "date": "2027-04-27",
-          "price": 477
+          "price": 481
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 496,
+          "price": 534,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
@@ -367,7 +367,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-22T11:02",
+      "checked_at": "2026-12-22T12:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -627,8 +627,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-22T11:02:58",
+  "last_cycle": "2026-12-22T12:02:33",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [826, \"2027-03-25\", {\"connecting\": 826, \"full_service\": 826, \"self_transfer\": 772}, null], \"e8e654\": [492, \"2027-04-26\", {\"connecting\": 492, \"direct\": 1477, \"full_service\": 713, \"lcc\": 492, \"self_transfer\": 503}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [826, \"2027-03-25\", {\"connecting\": 826, \"full_service\": 826, \"self_transfer\": 772}, null], \"e8e654\": [492, \"2027-04-26\", {\"connecting\": 492, \"direct\": 1478, \"full_service\": 713, \"lcc\": 492, \"self_transfer\": 503}, null]}}"
 }
