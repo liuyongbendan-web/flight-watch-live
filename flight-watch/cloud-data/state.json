@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-23T22:02",
+      "checked_at": "2026-12-23T23:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -45,7 +45,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 495,
+        "price": 496,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -106,7 +106,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 495,
+          "price": 496,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -166,7 +166,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 533,
+          "price": 545,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -192,7 +192,7 @@
         },
         {
           "date": "2027-04-27",
-          "price": 480
+          "price": 481
         }
       ],
       "by_type": {
@@ -238,7 +238,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 495,
+          "price": 496,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -298,7 +298,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 495,
+          "price": 496,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -358,7 +358,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 530,
+          "price": 531,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -418,7 +418,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 883,
+          "price": 884,
           "currency": "AUD",
           "airlines": "Hong Kong Airlines",
           "flights": "HX609 HX017",
@@ -453,7 +453,7 @@
           ],
           "layovers": [],
           "date": "2027-04-27",
-          "price": 1501,
+          "price": 1503,
           "currency": "AUD",
           "airlines": "Qantas Airways",
           "flights": "QF060",
@@ -494,7 +494,6 @@
         "Qantas Airways",
         "STARLUX Airlines",
         "Scoot",
-        "Shanghai Airlines",
         "Singapore Airlines",
         "Thai Airways",
         "Trinity Airways",
@@ -505,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-23T22:02",
+      "checked_at": "2026-12-23T23:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -549,7 +548,7 @@
           }
         ],
         "date": "2027-03-26",
-        "price": 863,
+        "price": 859,
         "currency": "AUD",
         "airlines": "China Southern Airlines",
         "flights": "CZ326 CZ3715",
@@ -610,7 +609,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 863,
+          "price": 859,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
           "flights": "CZ326 CZ3715",
@@ -670,7 +669,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 872,
+          "price": 878,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -733,7 +732,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 863,
+          "price": 859,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
           "flights": "CZ326 CZ3715",
@@ -793,7 +792,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 863,
+          "price": 859,
           "currency": "AUD",
           "airlines": "China Southern Airlines",
           "flights": "CZ326 CZ3715",
@@ -817,8 +816,8 @@
       "rt_total": 2,
       "rt_per_round": 2,
       "rt_checked": {
-        "2027-03-26|2027-03-30": 863,
-        "2027-03-25|2027-03-29": 872
+        "2027-03-26|2027-03-30": 859,
+        "2027-03-25|2027-03-29": 878
       },
       "airlines_seen": [
         "Air China",
@@ -827,16 +826,16 @@
         "China Southern Airlines",
         "Hainan Airlines",
         "Juneyao Airlines",
-        "Korean Air",
+        "Scoot",
         "Shandong Airlines",
+        "Shanghai Airlines",
         "Shenzhen Airlines",
         "Sichuan Airlines",
         "Singapore Airlines",
-        "Tianjin Airlines",
         "Xiamen Airlines"
       ]
     }
   },
-  "last_cycle": "2026-12-23T22:02:44",
+  "last_cycle": "2026-12-23T23:02:59",
   "report_sent": "2026-12-23"
 }
