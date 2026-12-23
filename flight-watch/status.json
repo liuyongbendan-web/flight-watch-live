@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T16:02:46",
+  "generated_at": "2026-12-23T17:02:40",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-23T16:01",
+      "checked_at": "2026-12-23T17:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -48,7 +48,7 @@
           }
         ],
         "date": "2027-04-26",
-        "price": 429,
+        "price": 494,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -109,7 +109,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 429,
+          "price": 494,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -169,7 +169,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 429,
+          "price": 494,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -229,7 +229,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 501,
+          "price": 514,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5057 5J039",
@@ -240,7 +240,7 @@
           "via": "MNL",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 3,
+          "seats_left": 9,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -346,7 +346,7 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 480
+          "price": 414
         },
         {
           "date": "2027-04-27",
@@ -355,201 +355,201 @@
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 496,
+          "price": 495,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 429,
+          "price": 494,
           "airlines": "Scoot",
           "depart": "2027-04-26 08:20"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-23T16:02",
+      "checked_at": "2026-12-23T17:02",
       "status": "ok",
       "error": null,
       "best": {
         "segments": [
           {
-            "flight_no": "HU776",
-            "airline": "Hainan Airlines",
+            "flight_no": "CA174",
+            "airline": "Air China",
             "from": "SYD",
             "from_city": "Sydney",
             "from_terminal": "T1",
-            "to": "HAK",
-            "to_city": "Haikou",
-            "to_terminal": "T2",
-            "depart": "2027-03-25 21:00",
-            "arrive": "2027-03-26 03:50"
+            "to": "PEK",
+            "to_city": "Beijing",
+            "to_terminal": "T3",
+            "depart": "2027-03-26 10:30",
+            "arrive": "2027-03-26 19:00"
           },
           {
-            "flight_no": "HU7687",
-            "airline": "Hainan Airlines",
-            "from": "HAK",
-            "from_city": "Haikou",
-            "from_terminal": "T2",
+            "flight_no": "CA1575",
+            "airline": "Air China",
+            "from": "PEK",
+            "from_city": "Beijing",
+            "from_terminal": "T3",
             "to": "TAO",
             "to_city": "Qingdao",
             "to_terminal": null,
-            "depart": "2027-03-26 07:35",
-            "arrive": "2027-03-26 13:00"
+            "depart": "2027-03-27 08:40",
+            "arrive": "2027-03-27 10:25"
           }
         ],
         "layovers": [
           {
-            "airport": "HAK",
-            "city": "Haikou",
-            "minutes": 225,
-            "duration": "3h45m",
-            "next_airport": "HAK",
+            "airport": "PEK",
+            "city": "Beijing",
+            "minutes": 820,
+            "duration": "13h40m",
+            "next_airport": "PEK",
             "change_airport": false,
             "terminals": [
-              "T2",
-              "T2"
+              "T3",
+              "T3"
             ]
           }
         ],
-        "date": "2027-03-25",
-        "price": 824,
+        "date": "2027-03-26",
+        "price": 830,
         "currency": "AUD",
-        "airlines": "Hainan Airlines",
-        "flights": "HU776 HU7687",
-        "depart": "2027-03-25 21:00",
-        "arrive": "2027-03-26 13:00",
-        "duration": "19h00m",
+        "airlines": "Air China",
+        "flights": "CA174 CA1575",
+        "depart": "2027-03-26 10:30",
+        "arrive": "2027-03-27 10:25",
+        "duration": "26h55m",
         "stops": 1,
-        "via": "HAK",
+        "via": "PEK",
         "self_transfer": false,
         "checked_baggage": true,
         "seats_left": 9,
         "budget": false,
         "complete": true,
-        "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
+        "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
         "trip_type": "return",
-        "return_date": "2027-03-29"
+        "return_date": "2027-03-30"
       },
       "by_type": {
         "connecting": {
           "segments": [
             {
-              "flight_no": "HU776",
-              "airline": "Hainan Airlines",
+              "flight_no": "CA174",
+              "airline": "Air China",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "HAK",
-              "to_city": "Haikou",
-              "to_terminal": "T2",
-              "depart": "2027-03-25 21:00",
-              "arrive": "2027-03-26 03:50"
+              "to": "PEK",
+              "to_city": "Beijing",
+              "to_terminal": "T3",
+              "depart": "2027-03-26 10:30",
+              "arrive": "2027-03-26 19:00"
             },
             {
-              "flight_no": "HU7687",
-              "airline": "Hainan Airlines",
-              "from": "HAK",
-              "from_city": "Haikou",
-              "from_terminal": "T2",
+              "flight_no": "CA1575",
+              "airline": "Air China",
+              "from": "PEK",
+              "from_city": "Beijing",
+              "from_terminal": "T3",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-26 07:35",
-              "arrive": "2027-03-26 13:00"
+              "depart": "2027-03-27 08:40",
+              "arrive": "2027-03-27 10:25"
             }
           ],
           "layovers": [
             {
-              "airport": "HAK",
-              "city": "Haikou",
-              "minutes": 225,
-              "duration": "3h45m",
-              "next_airport": "HAK",
+              "airport": "PEK",
+              "city": "Beijing",
+              "minutes": 820,
+              "duration": "13h40m",
+              "next_airport": "PEK",
               "change_airport": false,
               "terminals": [
-                "T2",
-                "T2"
+                "T3",
+                "T3"
               ]
             }
           ],
-          "date": "2027-03-25",
-          "price": 824,
+          "date": "2027-03-26",
+          "price": 830,
           "currency": "AUD",
-          "airlines": "Hainan Airlines",
-          "flights": "HU776 HU7687",
-          "depart": "2027-03-25 21:00",
-          "arrive": "2027-03-26 13:00",
-          "duration": "19h00m",
+          "airlines": "Air China",
+          "flights": "CA174 CA1575",
+          "depart": "2027-03-26 10:30",
+          "arrive": "2027-03-27 10:25",
+          "duration": "26h55m",
           "stops": 1,
-          "via": "HAK",
+          "via": "PEK",
           "self_transfer": false,
           "checked_baggage": true,
           "seats_left": 9,
           "budget": false,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
           "trip_type": "return",
-          "return_date": "2027-03-29"
+          "return_date": "2027-03-30"
         },
         "full_service": {
           "segments": [
             {
-              "flight_no": "HU776",
-              "airline": "Hainan Airlines",
+              "flight_no": "CA174",
+              "airline": "Air China",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "HAK",
-              "to_city": "Haikou",
-              "to_terminal": "T2",
-              "depart": "2027-03-25 21:00",
-              "arrive": "2027-03-26 03:50"
+              "to": "PEK",
+              "to_city": "Beijing",
+              "to_terminal": "T3",
+              "depart": "2027-03-26 10:30",
+              "arrive": "2027-03-26 19:00"
             },
             {
-              "flight_no": "HU7687",
-              "airline": "Hainan Airlines",
-              "from": "HAK",
-              "from_city": "Haikou",
-              "from_terminal": "T2",
+              "flight_no": "CA1575",
+              "airline": "Air China",
+              "from": "PEK",
+              "from_city": "Beijing",
+              "from_terminal": "T3",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-26 07:35",
-              "arrive": "2027-03-26 13:00"
+              "depart": "2027-03-27 08:40",
+              "arrive": "2027-03-27 10:25"
             }
           ],
           "layovers": [
             {
-              "airport": "HAK",
-              "city": "Haikou",
-              "minutes": 225,
-              "duration": "3h45m",
-              "next_airport": "HAK",
+              "airport": "PEK",
+              "city": "Beijing",
+              "minutes": 820,
+              "duration": "13h40m",
+              "next_airport": "PEK",
               "change_airport": false,
               "terminals": [
-                "T2",
-                "T2"
+                "T3",
+                "T3"
               ]
             }
           ],
-          "date": "2027-03-25",
-          "price": 824,
+          "date": "2027-03-26",
+          "price": 830,
           "currency": "AUD",
-          "airlines": "Hainan Airlines",
-          "flights": "HU776 HU7687",
-          "depart": "2027-03-25 21:00",
-          "arrive": "2027-03-26 13:00",
-          "duration": "19h00m",
+          "airlines": "Air China",
+          "flights": "CA174 CA1575",
+          "depart": "2027-03-26 10:30",
+          "arrive": "2027-03-27 10:25",
+          "duration": "26h55m",
           "stops": 1,
-          "via": "HAK",
+          "via": "PEK",
           "self_transfer": false,
           "checked_baggage": true,
           "seats_left": 9,
           "budget": false,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
           "trip_type": "return",
-          "return_date": "2027-03-29"
+          "return_date": "2027-03-30"
         },
         "self_transfer": {
           "segments": [
@@ -566,7 +566,7 @@
               "arrive": "2027-03-27 05:00"
             },
             {
-              "flight_no": "MU5563",
+              "flight_no": "MU5521",
               "airline": "China Eastern Airlines",
               "from": "PVG",
               "from_city": "Shanghai",
@@ -574,16 +574,16 @@
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 17:05",
-              "arrive": "2027-03-27 18:35"
+              "depart": "2027-03-27 22:30",
+              "arrive": "2027-03-28 00:10"
             }
           ],
           "layovers": [
             {
               "airport": "PVG",
               "city": "Shanghai",
-              "minutes": 725,
-              "duration": "12h05m",
+              "minutes": 1050,
+              "duration": "17h30m",
               "next_airport": "PVG",
               "change_airport": false,
               "terminals": [
@@ -596,10 +596,10 @@
           "price": 1153,
           "currency": "AUD",
           "airlines": "China Eastern Airlines",
-          "flights": "MU736 MU5563",
+          "flights": "MU736 MU5521",
           "depart": "2027-03-26 21:30",
-          "arrive": "2027-03-27 18:35",
-          "duration": "24h05m",
+          "arrive": "2027-03-28 00:10",
+          "duration": "29h40m",
           "stops": 1,
           "via": "PVG",
           "self_transfer": true,
@@ -614,21 +614,21 @@
       },
       "calendar": [],
       "per_day": {
+        "2027-03-25": {
+          "price": 859,
+          "airlines": "Hainan Airlines",
+          "depart": "2027-03-25 21:00"
+        },
         "2027-03-26": {
           "price": 830,
           "airlines": "Air China",
           "depart": "2027-03-26 10:30"
-        },
-        "2027-03-25": {
-          "price": 824,
-          "airlines": "Hainan Airlines",
-          "depart": "2027-03-25 21:00"
         }
       }
     }
   },
-  "last_cycle": "2026-12-23T16:02:45",
+  "last_cycle": "2026-12-23T17:02:40",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [824, \"2027-03-25\", {\"connecting\": 824, \"full_service\": 824, \"self_transfer\": 1153}, null], \"e8e654\": [429, \"2027-04-26\", {\"connecting\": 429, \"direct\": 1478, \"full_service\": 872, \"lcc\": 429, \"self_transfer\": 501}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [830, \"2027-03-26\", {\"connecting\": 830, \"full_service\": 830, \"self_transfer\": 1153}, null], \"e8e654\": [494, \"2027-04-26\", {\"connecting\": 494, \"direct\": 1478, \"full_service\": 872, \"lcc\": 494, \"self_transfer\": 514}, null]}}"
 }
