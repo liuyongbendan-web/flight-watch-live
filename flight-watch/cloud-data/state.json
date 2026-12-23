@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-23T19:02",
+      "checked_at": "2026-12-23T20:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -45,7 +45,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 495,
+        "price": 494,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -106,7 +106,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 495,
+          "price": 494,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -166,7 +166,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 537,
+          "price": 551,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -177,7 +177,7 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 2,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -188,11 +188,11 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 480
+          "price": 479
         },
         {
           "date": "2027-04-27",
-          "price": 481
+          "price": 475
         }
       ],
       "by_type": {
@@ -238,7 +238,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 495,
+          "price": 494,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -298,7 +298,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 495,
+          "price": 494,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -418,7 +418,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 885,
+          "price": 884,
           "currency": "AUD",
           "airlines": "Hong Kong Airlines",
           "flights": "HX609 HX017",
@@ -453,7 +453,7 @@
           ],
           "layovers": [],
           "date": "2027-04-27",
-          "price": 1503,
+          "price": 1502,
           "currency": "AUD",
           "airlines": "Qantas Airways",
           "flights": "QF060",
@@ -494,6 +494,7 @@
         "Qantas Airways",
         "STARLUX Airlines",
         "Scoot",
+        "Shanghai Airlines",
         "Singapore Airlines",
         "Thai Airways",
         "Trinity Airways",
@@ -501,65 +502,64 @@
         "Vietnam Airlines",
         "Virgin Australia",
         "Xiamen Airlines"
-      ],
-      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。"
+      ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-23T19:03",
+      "checked_at": "2026-12-23T20:02",
       "status": "ok",
       "best": {
         "segments": [
           {
-            "flight_no": "CA174",
-            "airline": "Air China",
+            "flight_no": "CZ302",
+            "airline": "China Southern Airlines",
             "from": "SYD",
             "from_city": "Sydney",
             "from_terminal": "T1",
-            "to": "PEK",
-            "to_city": "Beijing",
-            "to_terminal": "T3",
-            "depart": "2027-03-26 10:30",
-            "arrive": "2027-03-26 19:00"
+            "to": "CAN",
+            "to_city": "Guangzhou",
+            "to_terminal": "T2",
+            "depart": "2027-03-26 22:05",
+            "arrive": "2027-03-27 05:05"
           },
           {
-            "flight_no": "CA1575",
-            "airline": "Air China",
-            "from": "PEK",
-            "from_city": "Beijing",
-            "from_terminal": "T3",
+            "flight_no": "CZ3199",
+            "airline": "China Southern Airlines",
+            "from": "CAN",
+            "from_city": "Guangzhou",
+            "from_terminal": "T2",
             "to": "TAO",
             "to_city": "Qingdao",
             "to_terminal": null,
-            "depart": "2027-03-27 08:40",
+            "depart": "2027-03-27 07:20",
             "arrive": "2027-03-27 10:25"
           }
         ],
         "layovers": [
           {
-            "airport": "PEK",
-            "city": "Beijing",
-            "minutes": 820,
-            "duration": "13h40m",
-            "next_airport": "PEK",
+            "airport": "CAN",
+            "city": "Guangzhou",
+            "minutes": 135,
+            "duration": "2h15m",
+            "next_airport": "CAN",
             "change_airport": false,
             "terminals": [
-              "T3",
-              "T3"
+              "T2",
+              "T2"
             ]
           }
         ],
         "date": "2027-03-26",
-        "price": 830,
+        "price": 859,
         "currency": "AUD",
-        "airlines": "Air China",
-        "flights": "CA174 CA1575",
-        "depart": "2027-03-26 10:30",
+        "airlines": "China Southern Airlines",
+        "flights": "CZ302 CZ3199",
+        "depart": "2027-03-26 22:05",
         "arrive": "2027-03-27 10:25",
-        "duration": "26h55m",
+        "duration": "15h20m",
         "stops": 1,
-        "via": "PEK",
+        "via": "CAN",
         "self_transfer": false,
-        "checked_baggage": true,
+        "checked_baggage": false,
         "seats_left": 9,
         "budget": false,
         "complete": true,
@@ -568,40 +568,40 @@
         "return_date": "2027-03-30"
       },
       "per_day": {
-        "2027-03-25": {
+        "2027-03-26": {
           "segments": [
             {
-              "flight_no": "HU776",
-              "airline": "Hainan Airlines",
+              "flight_no": "CZ302",
+              "airline": "China Southern Airlines",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "HAK",
-              "to_city": "Haikou",
+              "to": "CAN",
+              "to_city": "Guangzhou",
               "to_terminal": "T2",
-              "depart": "2027-03-25 21:00",
-              "arrive": "2027-03-26 03:50"
+              "depart": "2027-03-26 22:05",
+              "arrive": "2027-03-27 05:05"
             },
             {
-              "flight_no": "HU7687",
-              "airline": "Hainan Airlines",
-              "from": "HAK",
-              "from_city": "Haikou",
+              "flight_no": "CZ3199",
+              "airline": "China Southern Airlines",
+              "from": "CAN",
+              "from_city": "Guangzhou",
               "from_terminal": "T2",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-26 07:35",
-              "arrive": "2027-03-26 13:00"
+              "depart": "2027-03-27 07:20",
+              "arrive": "2027-03-27 10:25"
             }
           ],
           "layovers": [
             {
-              "airport": "HAK",
-              "city": "Haikou",
-              "minutes": 225,
-              "duration": "3h45m",
-              "next_airport": "HAK",
+              "airport": "CAN",
+              "city": "Guangzhou",
+              "minutes": 135,
+              "duration": "2h15m",
+              "next_airport": "CAN",
               "change_airport": false,
               "terminals": [
                 "T2",
@@ -609,16 +609,76 @@
               ]
             }
           ],
-          "date": "2027-03-25",
+          "date": "2027-03-26",
           "price": 859,
           "currency": "AUD",
-          "airlines": "Hainan Airlines",
-          "flights": "HU776 HU7687",
-          "depart": "2027-03-25 21:00",
-          "arrive": "2027-03-26 13:00",
-          "duration": "19h00m",
+          "airlines": "China Southern Airlines",
+          "flights": "CZ302 CZ3199",
+          "depart": "2027-03-26 22:05",
+          "arrive": "2027-03-27 10:25",
+          "duration": "15h20m",
           "stops": 1,
-          "via": "HAK",
+          "via": "CAN",
+          "self_transfer": false,
+          "checked_baggage": false,
+          "seats_left": 9,
+          "budget": false,
+          "complete": true,
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
+          "trip_type": "return",
+          "return_date": "2027-03-30"
+        },
+        "2027-03-25": {
+          "segments": [
+            {
+              "flight_no": "CA174",
+              "airline": "Air China",
+              "from": "SYD",
+              "from_city": "Sydney",
+              "from_terminal": "T1",
+              "to": "PEK",
+              "to_city": "Beijing",
+              "to_terminal": "T3",
+              "depart": "2027-03-25 10:30",
+              "arrive": "2027-03-25 19:00"
+            },
+            {
+              "flight_no": "CA1575",
+              "airline": "Air China",
+              "from": "PEK",
+              "from_city": "Beijing",
+              "from_terminal": "T3",
+              "to": "TAO",
+              "to_city": "Qingdao",
+              "to_terminal": null,
+              "depart": "2027-03-26 08:40",
+              "arrive": "2027-03-26 10:25"
+            }
+          ],
+          "layovers": [
+            {
+              "airport": "PEK",
+              "city": "Beijing",
+              "minutes": 820,
+              "duration": "13h40m",
+              "next_airport": "PEK",
+              "change_airport": false,
+              "terminals": [
+                "T3",
+                "T3"
+              ]
+            }
+          ],
+          "date": "2027-03-25",
+          "price": 879,
+          "currency": "AUD",
+          "airlines": "Air China",
+          "flights": "CA174 CA1575",
+          "depart": "2027-03-25 10:30",
+          "arrive": "2027-03-26 10:25",
+          "duration": "26h55m",
+          "stops": 1,
+          "via": "PEK",
           "self_transfer": false,
           "checked_baggage": true,
           "seats_left": 9,
@@ -627,66 +687,6 @@
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
           "trip_type": "return",
           "return_date": "2027-03-29"
-        },
-        "2027-03-26": {
-          "segments": [
-            {
-              "flight_no": "CA174",
-              "airline": "Air China",
-              "from": "SYD",
-              "from_city": "Sydney",
-              "from_terminal": "T1",
-              "to": "PEK",
-              "to_city": "Beijing",
-              "to_terminal": "T3",
-              "depart": "2027-03-26 10:30",
-              "arrive": "2027-03-26 19:00"
-            },
-            {
-              "flight_no": "CA1575",
-              "airline": "Air China",
-              "from": "PEK",
-              "from_city": "Beijing",
-              "from_terminal": "T3",
-              "to": "TAO",
-              "to_city": "Qingdao",
-              "to_terminal": null,
-              "depart": "2027-03-27 08:40",
-              "arrive": "2027-03-27 10:25"
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "PEK",
-              "city": "Beijing",
-              "minutes": 820,
-              "duration": "13h40m",
-              "next_airport": "PEK",
-              "change_airport": false,
-              "terminals": [
-                "T3",
-                "T3"
-              ]
-            }
-          ],
-          "date": "2027-03-26",
-          "price": 830,
-          "currency": "AUD",
-          "airlines": "Air China",
-          "flights": "CA174 CA1575",
-          "depart": "2027-03-26 10:30",
-          "arrive": "2027-03-27 10:25",
-          "duration": "26h55m",
-          "stops": 1,
-          "via": "PEK",
-          "self_transfer": false,
-          "checked_baggage": true,
-          "seats_left": 9,
-          "budget": false,
-          "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
-          "trip_type": "return",
-          "return_date": "2027-03-30"
         }
       },
       "calendar": [],
@@ -694,56 +694,56 @@
         "connecting": {
           "segments": [
             {
-              "flight_no": "CA174",
-              "airline": "Air China",
+              "flight_no": "CZ302",
+              "airline": "China Southern Airlines",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "PEK",
-              "to_city": "Beijing",
-              "to_terminal": "T3",
-              "depart": "2027-03-26 10:30",
-              "arrive": "2027-03-26 19:00"
+              "to": "CAN",
+              "to_city": "Guangzhou",
+              "to_terminal": "T2",
+              "depart": "2027-03-26 22:05",
+              "arrive": "2027-03-27 05:05"
             },
             {
-              "flight_no": "CA1575",
-              "airline": "Air China",
-              "from": "PEK",
-              "from_city": "Beijing",
-              "from_terminal": "T3",
+              "flight_no": "CZ3199",
+              "airline": "China Southern Airlines",
+              "from": "CAN",
+              "from_city": "Guangzhou",
+              "from_terminal": "T2",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 08:40",
+              "depart": "2027-03-27 07:20",
               "arrive": "2027-03-27 10:25"
             }
           ],
           "layovers": [
             {
-              "airport": "PEK",
-              "city": "Beijing",
-              "minutes": 820,
-              "duration": "13h40m",
-              "next_airport": "PEK",
+              "airport": "CAN",
+              "city": "Guangzhou",
+              "minutes": 135,
+              "duration": "2h15m",
+              "next_airport": "CAN",
               "change_airport": false,
               "terminals": [
-                "T3",
-                "T3"
+                "T2",
+                "T2"
               ]
             }
           ],
           "date": "2027-03-26",
-          "price": 830,
+          "price": 859,
           "currency": "AUD",
-          "airlines": "Air China",
-          "flights": "CA174 CA1575",
-          "depart": "2027-03-26 10:30",
+          "airlines": "China Southern Airlines",
+          "flights": "CZ302 CZ3199",
+          "depart": "2027-03-26 22:05",
           "arrive": "2027-03-27 10:25",
-          "duration": "26h55m",
+          "duration": "15h20m",
           "stops": 1,
-          "via": "PEK",
+          "via": "CAN",
           "self_transfer": false,
-          "checked_baggage": true,
+          "checked_baggage": false,
           "seats_left": 9,
           "budget": false,
           "complete": true,
@@ -754,116 +754,56 @@
         "full_service": {
           "segments": [
             {
-              "flight_no": "CA174",
-              "airline": "Air China",
+              "flight_no": "CZ302",
+              "airline": "China Southern Airlines",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "PEK",
-              "to_city": "Beijing",
-              "to_terminal": "T3",
-              "depart": "2027-03-26 10:30",
-              "arrive": "2027-03-26 19:00"
+              "to": "CAN",
+              "to_city": "Guangzhou",
+              "to_terminal": "T2",
+              "depart": "2027-03-26 22:05",
+              "arrive": "2027-03-27 05:05"
             },
             {
-              "flight_no": "CA1575",
-              "airline": "Air China",
-              "from": "PEK",
-              "from_city": "Beijing",
-              "from_terminal": "T3",
+              "flight_no": "CZ3199",
+              "airline": "China Southern Airlines",
+              "from": "CAN",
+              "from_city": "Guangzhou",
+              "from_terminal": "T2",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 08:40",
+              "depart": "2027-03-27 07:20",
               "arrive": "2027-03-27 10:25"
             }
           ],
           "layovers": [
             {
-              "airport": "PEK",
-              "city": "Beijing",
-              "minutes": 820,
-              "duration": "13h40m",
-              "next_airport": "PEK",
+              "airport": "CAN",
+              "city": "Guangzhou",
+              "minutes": 135,
+              "duration": "2h15m",
+              "next_airport": "CAN",
               "change_airport": false,
               "terminals": [
-                "T3",
-                "T3"
+                "T2",
+                "T2"
               ]
             }
           ],
           "date": "2027-03-26",
-          "price": 830,
+          "price": 859,
           "currency": "AUD",
-          "airlines": "Air China",
-          "flights": "CA174 CA1575",
-          "depart": "2027-03-26 10:30",
+          "airlines": "China Southern Airlines",
+          "flights": "CZ302 CZ3199",
+          "depart": "2027-03-26 22:05",
           "arrive": "2027-03-27 10:25",
-          "duration": "26h55m",
+          "duration": "15h20m",
           "stops": 1,
-          "via": "PEK",
+          "via": "CAN",
           "self_transfer": false,
-          "checked_baggage": true,
-          "seats_left": 9,
-          "budget": false,
-          "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
-          "trip_type": "return",
-          "return_date": "2027-03-30"
-        },
-        "self_transfer": {
-          "segments": [
-            {
-              "flight_no": "MU736",
-              "airline": "China Eastern Airlines",
-              "from": "SYD",
-              "from_city": "Sydney",
-              "from_terminal": "T1",
-              "to": "PVG",
-              "to_city": "Shanghai",
-              "to_terminal": "T1",
-              "depart": "2027-03-26 21:30",
-              "arrive": "2027-03-27 05:00"
-            },
-            {
-              "flight_no": "MU5521",
-              "airline": "China Eastern Airlines",
-              "from": "PVG",
-              "from_city": "Shanghai",
-              "from_terminal": "T1",
-              "to": "TAO",
-              "to_city": "Qingdao",
-              "to_terminal": null,
-              "depart": "2027-03-27 22:30",
-              "arrive": "2027-03-28 00:10"
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "PVG",
-              "city": "Shanghai",
-              "minutes": 1050,
-              "duration": "17h30m",
-              "next_airport": "PVG",
-              "change_airport": false,
-              "terminals": [
-                "T1",
-                "T1"
-              ]
-            }
-          ],
-          "date": "2027-03-26",
-          "price": 1153,
-          "currency": "AUD",
-          "airlines": "China Eastern Airlines",
-          "flights": "MU736 MU5521",
-          "depart": "2027-03-26 21:30",
-          "arrive": "2027-03-28 00:10",
-          "duration": "29h40m",
-          "stops": 1,
-          "via": "PVG",
-          "self_transfer": true,
-          "checked_baggage": true,
+          "checked_baggage": false,
           "seats_left": 9,
           "budget": false,
           "complete": true,
@@ -873,12 +813,12 @@
         }
       },
       "trip": "return:2027-03-29~2027-03-30",
-      "rt_cursor": 0,
+      "rt_cursor": 1,
       "rt_total": 2,
       "rt_per_round": 2,
       "rt_checked": {
-        "2027-03-25|2027-03-29": 859,
-        "2027-03-26|2027-03-30": 830
+        "2027-03-26|2027-03-30": 859,
+        "2027-03-25|2027-03-29": 879
       },
       "airlines_seen": [
         "Air China",
@@ -889,15 +829,15 @@
         "Juneyao Airlines",
         "Korean Air",
         "Shandong Airlines",
+        "Shanghai Airlines",
         "Shenzhen Airlines",
         "Sichuan Airlines",
         "Singapore Airlines",
-        "Trinity Airways",
+        "Tianjin Airlines",
         "Xiamen Airlines"
-      ],
-      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。"
+      ]
     }
   },
-  "last_cycle": "2026-12-23T19:03:33",
+  "last_cycle": "2026-12-23T20:02:49",
   "report_sent": "2026-12-22"
 }
