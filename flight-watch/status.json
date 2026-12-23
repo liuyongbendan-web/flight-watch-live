@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T07:02:42",
+  "generated_at": "2026-12-24T08:03:40",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-24T07:02",
+      "checked_at": "2026-12-24T08:02",
       "status": "ok",
-      "error": null,
+      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。",
       "best": {
         "segments": [
           {
@@ -367,9 +367,9 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-24T07:02",
+      "checked_at": "2026-12-24T08:03",
       "status": "ok",
-      "error": null,
+      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。",
       "best": {
         "segments": [
           {
@@ -567,8 +567,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-24T07:02:42",
+  "last_cycle": "2026-12-24T08:03:40",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [859, \"2027-03-26\", {\"connecting\": 859, \"full_service\": 859}, null], \"e8e654\": [488, \"2027-04-27\", {\"connecting\": 488, \"direct\": 1498, \"full_service\": 881, \"lcc\": 488, \"self_transfer\": 530}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [859, \"2027-03-26\", {\"connecting\": 859, \"full_service\": 859}, \"45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。\"], \"e8e654\": [488, \"2027-04-27\", {\"connecting\": 488, \"direct\": 1498, \"full_service\": 881, \"lcc\": 488, \"self_transfer\": 530}, \"45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。\"]}}"
 }
