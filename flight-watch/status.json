@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T21:02:54",
+  "generated_at": "2026-12-23T22:02:44",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-23T21:02",
+      "checked_at": "2026-12-23T22:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -289,7 +289,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 884,
+          "price": 883,
           "currency": "AUD",
           "airlines": "Hong Kong Airlines",
           "flights": "HX609 HX017",
@@ -350,7 +350,7 @@
         },
         {
           "date": "2027-04-27",
-          "price": 479
+          "price": 480
         }
       ],
       "per_day": {
@@ -367,60 +367,60 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-23T21:02",
+      "checked_at": "2026-12-23T22:02",
       "status": "ok",
       "error": null,
       "best": {
         "segments": [
           {
-            "flight_no": "MU736",
-            "airline": "China Eastern Airlines",
+            "flight_no": "CZ326",
+            "airline": "China Southern Airlines",
             "from": "SYD",
             "from_city": "Sydney",
             "from_terminal": "T1",
-            "to": "PVG",
-            "to_city": "Shanghai",
-            "to_terminal": "T1",
-            "depart": "2027-03-26 21:30",
-            "arrive": "2027-03-27 05:00"
+            "to": "CAN",
+            "to_city": "Guangzhou",
+            "to_terminal": "T2",
+            "depart": "2027-03-26 11:25",
+            "arrive": "2027-03-26 18:00"
           },
           {
-            "flight_no": "MU5511",
-            "airline": "China Eastern Airlines",
-            "from": "PVG",
-            "from_city": "Shanghai",
-            "from_terminal": "T1",
+            "flight_no": "CZ3715",
+            "airline": "China Southern Airlines",
+            "from": "CAN",
+            "from_city": "Guangzhou",
+            "from_terminal": "T2",
             "to": "TAO",
             "to_city": "Qingdao",
             "to_terminal": null,
-            "depart": "2027-03-27 10:55",
-            "arrive": "2027-03-27 12:40"
+            "depart": "2027-03-26 21:10",
+            "arrive": "2027-03-27 00:10"
           }
         ],
         "layovers": [
           {
-            "airport": "PVG",
-            "city": "Shanghai",
-            "minutes": 355,
-            "duration": "5h55m",
-            "next_airport": "PVG",
+            "airport": "CAN",
+            "city": "Guangzhou",
+            "minutes": 190,
+            "duration": "3h10m",
+            "next_airport": "CAN",
             "change_airport": false,
             "terminals": [
-              "T1",
-              "T1"
+              "T2",
+              "T2"
             ]
           }
         ],
         "date": "2027-03-26",
-        "price": 856,
+        "price": 863,
         "currency": "AUD",
-        "airlines": "China Eastern Airlines",
-        "flights": "MU736 MU5511",
-        "depart": "2027-03-26 21:30",
-        "arrive": "2027-03-27 12:40",
-        "duration": "18h10m",
+        "airlines": "China Southern Airlines",
+        "flights": "CZ326 CZ3715",
+        "depart": "2027-03-26 11:25",
+        "arrive": "2027-03-27 00:10",
+        "duration": "15h45m",
         "stops": 1,
-        "via": "PVG",
+        "via": "CAN",
         "self_transfer": false,
         "checked_baggage": false,
         "seats_left": 9,
@@ -434,54 +434,54 @@
         "connecting": {
           "segments": [
             {
-              "flight_no": "MU736",
-              "airline": "China Eastern Airlines",
+              "flight_no": "CZ326",
+              "airline": "China Southern Airlines",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "PVG",
-              "to_city": "Shanghai",
-              "to_terminal": "T1",
-              "depart": "2027-03-26 21:30",
-              "arrive": "2027-03-27 05:00"
+              "to": "CAN",
+              "to_city": "Guangzhou",
+              "to_terminal": "T2",
+              "depart": "2027-03-26 11:25",
+              "arrive": "2027-03-26 18:00"
             },
             {
-              "flight_no": "MU5511",
-              "airline": "China Eastern Airlines",
-              "from": "PVG",
-              "from_city": "Shanghai",
-              "from_terminal": "T1",
+              "flight_no": "CZ3715",
+              "airline": "China Southern Airlines",
+              "from": "CAN",
+              "from_city": "Guangzhou",
+              "from_terminal": "T2",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 10:55",
-              "arrive": "2027-03-27 12:40"
+              "depart": "2027-03-26 21:10",
+              "arrive": "2027-03-27 00:10"
             }
           ],
           "layovers": [
             {
-              "airport": "PVG",
-              "city": "Shanghai",
-              "minutes": 355,
-              "duration": "5h55m",
-              "next_airport": "PVG",
+              "airport": "CAN",
+              "city": "Guangzhou",
+              "minutes": 190,
+              "duration": "3h10m",
+              "next_airport": "CAN",
               "change_airport": false,
               "terminals": [
-                "T1",
-                "T1"
+                "T2",
+                "T2"
               ]
             }
           ],
           "date": "2027-03-26",
-          "price": 856,
+          "price": 863,
           "currency": "AUD",
-          "airlines": "China Eastern Airlines",
-          "flights": "MU736 MU5511",
-          "depart": "2027-03-26 21:30",
-          "arrive": "2027-03-27 12:40",
-          "duration": "18h10m",
+          "airlines": "China Southern Airlines",
+          "flights": "CZ326 CZ3715",
+          "depart": "2027-03-26 11:25",
+          "arrive": "2027-03-27 00:10",
+          "duration": "15h45m",
           "stops": 1,
-          "via": "PVG",
+          "via": "CAN",
           "self_transfer": false,
           "checked_baggage": false,
           "seats_left": 9,
@@ -494,54 +494,54 @@
         "full_service": {
           "segments": [
             {
-              "flight_no": "MU736",
-              "airline": "China Eastern Airlines",
+              "flight_no": "CZ326",
+              "airline": "China Southern Airlines",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "PVG",
-              "to_city": "Shanghai",
-              "to_terminal": "T1",
-              "depart": "2027-03-26 21:30",
-              "arrive": "2027-03-27 05:00"
+              "to": "CAN",
+              "to_city": "Guangzhou",
+              "to_terminal": "T2",
+              "depart": "2027-03-26 11:25",
+              "arrive": "2027-03-26 18:00"
             },
             {
-              "flight_no": "MU5511",
-              "airline": "China Eastern Airlines",
-              "from": "PVG",
-              "from_city": "Shanghai",
-              "from_terminal": "T1",
+              "flight_no": "CZ3715",
+              "airline": "China Southern Airlines",
+              "from": "CAN",
+              "from_city": "Guangzhou",
+              "from_terminal": "T2",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 10:55",
-              "arrive": "2027-03-27 12:40"
+              "depart": "2027-03-26 21:10",
+              "arrive": "2027-03-27 00:10"
             }
           ],
           "layovers": [
             {
-              "airport": "PVG",
-              "city": "Shanghai",
-              "minutes": 355,
-              "duration": "5h55m",
-              "next_airport": "PVG",
+              "airport": "CAN",
+              "city": "Guangzhou",
+              "minutes": 190,
+              "duration": "3h10m",
+              "next_airport": "CAN",
               "change_airport": false,
               "terminals": [
-                "T1",
-                "T1"
+                "T2",
+                "T2"
               ]
             }
           ],
           "date": "2027-03-26",
-          "price": 856,
+          "price": 863,
           "currency": "AUD",
-          "airlines": "China Eastern Airlines",
-          "flights": "MU736 MU5511",
-          "depart": "2027-03-26 21:30",
-          "arrive": "2027-03-27 12:40",
-          "duration": "18h10m",
+          "airlines": "China Southern Airlines",
+          "flights": "CZ326 CZ3715",
+          "depart": "2027-03-26 11:25",
+          "arrive": "2027-03-27 00:10",
+          "duration": "15h45m",
           "stops": 1,
-          "via": "PVG",
+          "via": "CAN",
           "self_transfer": false,
           "checked_baggage": false,
           "seats_left": 9,
@@ -555,20 +555,20 @@
       "calendar": [],
       "per_day": {
         "2027-03-26": {
-          "price": 856,
-          "airlines": "China Eastern Airlines",
-          "depart": "2027-03-26 21:30"
+          "price": 863,
+          "airlines": "China Southern Airlines",
+          "depart": "2027-03-26 11:25"
         },
         "2027-03-25": {
-          "price": 875,
+          "price": 872,
           "airlines": "Hainan Airlines",
           "depart": "2027-03-25 21:00"
         }
       }
     }
   },
-  "last_cycle": "2026-12-23T21:02:52",
+  "last_cycle": "2026-12-23T22:02:44",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [856, \"2027-03-26\", {\"connecting\": 856, \"full_service\": 856}, null], \"e8e654\": [495, \"2027-04-27\", {\"connecting\": 495, \"direct\": 1501, \"full_service\": 884, \"lcc\": 495, \"self_transfer\": 530}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [863, \"2027-03-26\", {\"connecting\": 863, \"full_service\": 863}, null], \"e8e654\": [495, \"2027-04-27\", {\"connecting\": 495, \"direct\": 1501, \"full_service\": 883, \"lcc\": 495, \"self_transfer\": 530}, null]}}"
 }
