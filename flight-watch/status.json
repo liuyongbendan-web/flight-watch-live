@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T23:03:00",
+  "generated_at": "2026-12-24T00:02:43",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-23T23:02",
+      "checked_at": "2026-12-24T00:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -48,7 +48,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 496,
+        "price": 549,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -109,7 +109,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 496,
+          "price": 549,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -169,7 +169,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 496,
+          "price": 549,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -187,70 +187,10 @@
           "trip_type": "oneway",
           "return_date": ""
         },
-        "self_transfer": {
-          "segments": [
-            {
-              "flight_no": "5J5055",
-              "airline": "Cebu Pacific",
-              "from": "NRT",
-              "from_city": "Tokyo",
-              "from_terminal": "T2",
-              "to": "MNL",
-              "to_city": "Manila",
-              "to_terminal": "T3",
-              "depart": "2027-04-27 13:45",
-              "arrive": "2027-04-27 18:10"
-            },
-            {
-              "flight_no": "5J039",
-              "airline": "Cebu Pacific",
-              "from": "MNL",
-              "from_city": "Manila",
-              "from_terminal": "T3",
-              "to": "SYD",
-              "to_city": "Sydney",
-              "to_terminal": "T1",
-              "depart": "2027-04-27 23:05",
-              "arrive": "2027-04-28 09:45"
-            }
-          ],
-          "layovers": [
-            {
-              "airport": "MNL",
-              "city": "Manila",
-              "minutes": 295,
-              "duration": "4h55m",
-              "next_airport": "MNL",
-              "change_airport": false,
-              "terminals": [
-                "T3",
-                "T3"
-              ]
-            }
-          ],
-          "date": "2027-04-27",
-          "price": 531,
-          "currency": "AUD",
-          "airlines": "Cebu Pacific",
-          "flights": "5J5055 5J039",
-          "depart": "2027-04-27 13:45",
-          "arrive": "2027-04-28 09:45",
-          "duration": "19h00m",
-          "stops": 1,
-          "via": "MNL",
-          "self_transfer": true,
-          "checked_baggage": false,
-          "seats_left": 9,
-          "budget": true,
-          "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
-          "trip_type": "oneway",
-          "return_date": ""
-        },
         "full_service": {
           "segments": [
             {
-              "flight_no": "HX609",
+              "flight_no": "HX631",
               "airline": "Hong Kong Airlines",
               "from": "NRT",
               "from_city": "Tokyo",
@@ -258,8 +198,8 @@
               "to": "HKG",
               "to_city": "Hong Kong",
               "to_terminal": "T1",
-              "depart": "2027-04-27 15:55",
-              "arrive": "2027-04-27 20:00"
+              "depart": "2027-04-26 21:05",
+              "arrive": "2027-04-27 00:55"
             },
             {
               "flight_no": "HX017",
@@ -278,8 +218,8 @@
             {
               "airport": "HKG",
               "city": "Hong Kong",
-              "minutes": 125,
-              "duration": "2h05m",
+              "minutes": 1270,
+              "duration": "21h10m",
               "next_airport": "HKG",
               "change_airport": false,
               "terminals": [
@@ -288,14 +228,14 @@
               ]
             }
           ],
-          "date": "2027-04-27",
-          "price": 884,
+          "date": "2027-04-26",
+          "price": 915,
           "currency": "AUD",
           "airlines": "Hong Kong Airlines",
-          "flights": "HX609 HX017",
-          "depart": "2027-04-27 15:55",
+          "flights": "HX631 HX017",
+          "depart": "2027-04-26 21:05",
           "arrive": "2027-04-28 09:35",
-          "duration": "16h40m",
+          "duration": "35h30m",
           "stops": 1,
           "via": "HKG",
           "self_transfer": false,
@@ -303,34 +243,34 @@
           "seats_left": 9,
           "budget": false,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         },
         "direct": {
           "segments": [
             {
-              "flight_no": "QF060",
-              "airline": "Qantas Airways",
+              "flight_no": "JL051",
+              "airline": "Japan Airlines",
               "from": "HND",
               "from_city": "Tokyo",
               "from_terminal": "T3",
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-27 22:00",
-              "arrive": "2027-04-28 08:55"
+              "depart": "2027-04-26 19:40",
+              "arrive": "2027-04-27 06:20"
             }
           ],
           "layovers": [],
-          "date": "2027-04-27",
-          "price": 1503,
+          "date": "2027-04-26",
+          "price": 1591,
           "currency": "AUD",
-          "airlines": "Qantas Airways",
-          "flights": "QF060",
-          "depart": "2027-04-27 22:00",
-          "arrive": "2027-04-28 08:55",
-          "duration": "9h55m",
+          "airlines": "Japan Airlines",
+          "flights": "JL051",
+          "depart": "2027-04-26 19:40",
+          "arrive": "2027-04-27 06:20",
+          "duration": "9h40m",
           "stops": 0,
           "via": "",
           "self_transfer": false,
@@ -338,7 +278,7 @@
           "seats_left": 9,
           "budget": false,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         }
@@ -355,72 +295,72 @@
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 496,
+          "price": 549,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 545,
+          "price": 562,
           "airlines": "Scoot",
           "depart": "2027-04-26 08:20"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-23T23:02",
+      "checked_at": "2026-12-24T00:02",
       "status": "ok",
       "error": null,
       "best": {
         "segments": [
           {
-            "flight_no": "CZ326",
-            "airline": "China Southern Airlines",
+            "flight_no": "MU736",
+            "airline": "China Eastern Airlines",
             "from": "SYD",
             "from_city": "Sydney",
             "from_terminal": "T1",
-            "to": "CAN",
-            "to_city": "Guangzhou",
-            "to_terminal": "T2",
-            "depart": "2027-03-26 11:25",
-            "arrive": "2027-03-26 18:00"
+            "to": "PVG",
+            "to_city": "Shanghai",
+            "to_terminal": "T1",
+            "depart": "2027-03-26 21:30",
+            "arrive": "2027-03-27 05:00"
           },
           {
-            "flight_no": "CZ3715",
-            "airline": "China Southern Airlines",
-            "from": "CAN",
-            "from_city": "Guangzhou",
-            "from_terminal": "T2",
+            "flight_no": "MU5511",
+            "airline": "China Eastern Airlines",
+            "from": "PVG",
+            "from_city": "Shanghai",
+            "from_terminal": "T1",
             "to": "TAO",
             "to_city": "Qingdao",
             "to_terminal": null,
-            "depart": "2027-03-26 21:10",
-            "arrive": "2027-03-27 00:10"
+            "depart": "2027-03-27 10:55",
+            "arrive": "2027-03-27 12:40"
           }
         ],
         "layovers": [
           {
-            "airport": "CAN",
-            "city": "Guangzhou",
-            "minutes": 190,
-            "duration": "3h10m",
-            "next_airport": "CAN",
+            "airport": "PVG",
+            "city": "Shanghai",
+            "minutes": 355,
+            "duration": "5h55m",
+            "next_airport": "PVG",
             "change_airport": false,
             "terminals": [
-              "T2",
-              "T2"
+              "T1",
+              "T1"
             ]
           }
         ],
         "date": "2027-03-26",
-        "price": 859,
+        "price": 854,
         "currency": "AUD",
-        "airlines": "China Southern Airlines",
-        "flights": "CZ326 CZ3715",
-        "depart": "2027-03-26 11:25",
-        "arrive": "2027-03-27 00:10",
-        "duration": "15h45m",
+        "airlines": "China Eastern Airlines",
+        "flights": "MU736 MU5511",
+        "depart": "2027-03-26 21:30",
+        "arrive": "2027-03-27 12:40",
+        "duration": "18h10m",
         "stops": 1,
-        "via": "CAN",
+        "via": "PVG",
         "self_transfer": false,
         "checked_baggage": false,
         "seats_left": 9,
@@ -434,54 +374,54 @@
         "connecting": {
           "segments": [
             {
-              "flight_no": "CZ326",
-              "airline": "China Southern Airlines",
+              "flight_no": "MU736",
+              "airline": "China Eastern Airlines",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "CAN",
-              "to_city": "Guangzhou",
-              "to_terminal": "T2",
-              "depart": "2027-03-26 11:25",
-              "arrive": "2027-03-26 18:00"
+              "to": "PVG",
+              "to_city": "Shanghai",
+              "to_terminal": "T1",
+              "depart": "2027-03-26 21:30",
+              "arrive": "2027-03-27 05:00"
             },
             {
-              "flight_no": "CZ3715",
-              "airline": "China Southern Airlines",
-              "from": "CAN",
-              "from_city": "Guangzhou",
-              "from_terminal": "T2",
+              "flight_no": "MU5511",
+              "airline": "China Eastern Airlines",
+              "from": "PVG",
+              "from_city": "Shanghai",
+              "from_terminal": "T1",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-26 21:10",
-              "arrive": "2027-03-27 00:10"
+              "depart": "2027-03-27 10:55",
+              "arrive": "2027-03-27 12:40"
             }
           ],
           "layovers": [
             {
-              "airport": "CAN",
-              "city": "Guangzhou",
-              "minutes": 190,
-              "duration": "3h10m",
-              "next_airport": "CAN",
+              "airport": "PVG",
+              "city": "Shanghai",
+              "minutes": 355,
+              "duration": "5h55m",
+              "next_airport": "PVG",
               "change_airport": false,
               "terminals": [
-                "T2",
-                "T2"
+                "T1",
+                "T1"
               ]
             }
           ],
           "date": "2027-03-26",
-          "price": 859,
+          "price": 854,
           "currency": "AUD",
-          "airlines": "China Southern Airlines",
-          "flights": "CZ326 CZ3715",
-          "depart": "2027-03-26 11:25",
-          "arrive": "2027-03-27 00:10",
-          "duration": "15h45m",
+          "airlines": "China Eastern Airlines",
+          "flights": "MU736 MU5511",
+          "depart": "2027-03-26 21:30",
+          "arrive": "2027-03-27 12:40",
+          "duration": "18h10m",
           "stops": 1,
-          "via": "CAN",
+          "via": "PVG",
           "self_transfer": false,
           "checked_baggage": false,
           "seats_left": 9,
@@ -494,54 +434,54 @@
         "full_service": {
           "segments": [
             {
-              "flight_no": "CZ326",
-              "airline": "China Southern Airlines",
+              "flight_no": "MU736",
+              "airline": "China Eastern Airlines",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "CAN",
-              "to_city": "Guangzhou",
-              "to_terminal": "T2",
-              "depart": "2027-03-26 11:25",
-              "arrive": "2027-03-26 18:00"
+              "to": "PVG",
+              "to_city": "Shanghai",
+              "to_terminal": "T1",
+              "depart": "2027-03-26 21:30",
+              "arrive": "2027-03-27 05:00"
             },
             {
-              "flight_no": "CZ3715",
-              "airline": "China Southern Airlines",
-              "from": "CAN",
-              "from_city": "Guangzhou",
-              "from_terminal": "T2",
+              "flight_no": "MU5511",
+              "airline": "China Eastern Airlines",
+              "from": "PVG",
+              "from_city": "Shanghai",
+              "from_terminal": "T1",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-26 21:10",
-              "arrive": "2027-03-27 00:10"
+              "depart": "2027-03-27 10:55",
+              "arrive": "2027-03-27 12:40"
             }
           ],
           "layovers": [
             {
-              "airport": "CAN",
-              "city": "Guangzhou",
-              "minutes": 190,
-              "duration": "3h10m",
-              "next_airport": "CAN",
+              "airport": "PVG",
+              "city": "Shanghai",
+              "minutes": 355,
+              "duration": "5h55m",
+              "next_airport": "PVG",
               "change_airport": false,
               "terminals": [
-                "T2",
-                "T2"
+                "T1",
+                "T1"
               ]
             }
           ],
           "date": "2027-03-26",
-          "price": 859,
+          "price": 854,
           "currency": "AUD",
-          "airlines": "China Southern Airlines",
-          "flights": "CZ326 CZ3715",
-          "depart": "2027-03-26 11:25",
-          "arrive": "2027-03-27 00:10",
-          "duration": "15h45m",
+          "airlines": "China Eastern Airlines",
+          "flights": "MU736 MU5511",
+          "depart": "2027-03-26 21:30",
+          "arrive": "2027-03-27 12:40",
+          "duration": "18h10m",
           "stops": 1,
-          "via": "CAN",
+          "via": "PVG",
           "self_transfer": false,
           "checked_baggage": false,
           "seats_left": 9,
@@ -555,20 +495,20 @@
       "calendar": [],
       "per_day": {
         "2027-03-26": {
-          "price": 859,
-          "airlines": "China Southern Airlines",
-          "depart": "2027-03-26 11:25"
+          "price": 854,
+          "airlines": "China Eastern Airlines",
+          "depart": "2027-03-26 21:30"
         },
         "2027-03-25": {
-          "price": 878,
+          "price": 868,
           "airlines": "Hainan Airlines",
           "depart": "2027-03-25 21:00"
         }
       }
     }
   },
-  "last_cycle": "2026-12-23T23:02:59",
+  "last_cycle": "2026-12-24T00:02:43",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [859, \"2027-03-26\", {\"connecting\": 859, \"full_service\": 859}, null], \"e8e654\": [496, \"2027-04-27\", {\"connecting\": 496, \"direct\": 1503, \"full_service\": 884, \"lcc\": 496, \"self_transfer\": 531}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [854, \"2027-03-26\", {\"connecting\": 854, \"full_service\": 854}, null], \"e8e654\": [549, \"2027-04-27\", {\"connecting\": 549, \"direct\": 1591, \"full_service\": 915, \"lcc\": 549}, null]}}"
 }
