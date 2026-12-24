@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T18:02:31",
+  "generated_at": "2026-12-24T19:03:01",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-24T18:01",
+      "checked_at": "2026-12-24T19:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -48,7 +48,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 488,
+        "price": 491,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -109,7 +109,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 488,
+          "price": 491,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -169,7 +169,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 488,
+          "price": 491,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -350,26 +350,26 @@
         },
         {
           "date": "2027-04-27",
-          "price": 473
+          "price": 474
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 488,
+          "price": 491,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 560,
+          "price": 534,
           "airlines": "Scoot",
           "depart": "2027-04-26 08:20"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-24T18:02",
+      "checked_at": "2026-12-24T19:03",
       "status": "ok",
-      "error": null,
+      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。",
       "best": {
         "segments": [
           {
@@ -567,8 +567,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-24T18:02:31",
+  "last_cycle": "2026-12-24T19:03:01",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [837, \"2027-03-25\", {\"connecting\": 837, \"full_service\": 837}, null], \"e8e654\": [488, \"2027-04-27\", {\"connecting\": 488, \"direct\": 1494, \"full_service\": 880, \"lcc\": 488, \"self_transfer\": 531}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [837, \"2027-03-25\", {\"connecting\": 837, \"full_service\": 837}, \"45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。\"], \"e8e654\": [491, \"2027-04-27\", {\"connecting\": 491, \"direct\": 1494, \"full_service\": 880, \"lcc\": 491, \"self_transfer\": 531}, null]}}"
 }
