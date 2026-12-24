@@ -5480,3 +5480,7 @@ checked_at,route,depart_date,price,airlines,flights,stops,self_transfer,checked_
 2026-12-24T13:02,TYO-SYD,2027-04-27,483,Scoot,TR895 TR014,1,False,False,actual,e8e654,oneway
 2026-12-24T13:02,SYD-TAO,2027-03-25,888,Hainan Airlines,HU776 HU7687,1,False,True,actual,dbdcc6,return:2027-03-29~2027-03-30
 2026-12-24T13:02,SYD-TAO,2027-03-26,856,China Eastern Airlines,MU736 MU5511,1,False,False,actual,dbdcc6,return:2027-03-29~2027-03-30
+2026-12-24T14:01,TYO-SYD,2027-04-26,533,Scoot,TR895 TR014,1,False,False,actual,e8e654,oneway
+2026-12-24T14:01,TYO-SYD,2027-04-27,487,Scoot,TR895 TR014,1,False,False,actual,e8e654,oneway
+2026-12-24T14:02,SYD-TAO,2027-03-25,840,Sichuan Airlines,3U3892 3U8327,1,False,True,actual,dbdcc6,return:2027-03-29~2027-03-30
+2026-12-24T14:02,SYD-TAO,2027-03-26,859,China Eastern Airlines,MU736 MU5511,1,False,False,actual,dbdcc6,return:2027-03-29~2027-03-30

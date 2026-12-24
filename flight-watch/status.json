@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T13:02:54",
+  "generated_at": "2026-12-24T14:02:28",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-24T13:02",
+      "checked_at": "2026-12-24T14:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -48,7 +48,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 483,
+        "price": 487,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -59,7 +59,7 @@
         "via": "SIN",
         "self_transfer": false,
         "checked_baggage": false,
-        "seats_left": 3,
+        "seats_left": 9,
         "budget": true,
         "complete": true,
         "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -109,7 +109,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 483,
+          "price": 487,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -120,7 +120,7 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 3,
+          "seats_left": 9,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -169,7 +169,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 483,
+          "price": 487,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -180,7 +180,7 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 3,
+          "seats_left": 9,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -229,7 +229,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 532,
+          "price": 531,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -289,7 +289,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 881,
+          "price": 882,
           "currency": "AUD",
           "airlines": "Hong Kong Airlines",
           "flights": "HX609 HX017",
@@ -355,220 +355,220 @@
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 483,
+          "price": 487,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 539,
+          "price": 533,
           "airlines": "Scoot",
           "depart": "2027-04-26 08:20"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-24T13:02",
+      "checked_at": "2026-12-24T14:02",
       "status": "ok",
       "error": null,
       "best": {
         "segments": [
           {
-            "flight_no": "MU736",
-            "airline": "China Eastern Airlines",
+            "flight_no": "3U3892",
+            "airline": "Sichuan Airlines",
             "from": "SYD",
             "from_city": "Sydney",
             "from_terminal": "T1",
-            "to": "PVG",
-            "to_city": "Shanghai",
+            "to": "TFU",
+            "to_city": "Chengdu",
             "to_terminal": "T1",
-            "depart": "2027-03-26 21:30",
-            "arrive": "2027-03-27 05:00"
+            "depart": "2027-03-25 21:25",
+            "arrive": "2027-03-26 05:00"
           },
           {
-            "flight_no": "MU5511",
-            "airline": "China Eastern Airlines",
-            "from": "PVG",
-            "from_city": "Shanghai",
+            "flight_no": "3U8327",
+            "airline": "Sichuan Airlines",
+            "from": "CTU",
+            "from_city": "Chengdu",
             "from_terminal": "T1",
             "to": "TAO",
             "to_city": "Qingdao",
             "to_terminal": null,
-            "depart": "2027-03-27 10:55",
-            "arrive": "2027-03-27 12:40"
+            "depart": "2027-03-26 14:55",
+            "arrive": "2027-03-26 17:35"
           }
         ],
         "layovers": [
           {
-            "airport": "PVG",
-            "city": "Shanghai",
-            "minutes": 355,
-            "duration": "5h55m",
-            "next_airport": "PVG",
-            "change_airport": false,
+            "airport": "TFU",
+            "city": "Chengdu",
+            "minutes": 595,
+            "duration": "9h55m",
+            "next_airport": "CTU",
+            "change_airport": true,
             "terminals": [
               "T1",
               "T1"
             ]
           }
         ],
-        "date": "2027-03-26",
-        "price": 856,
+        "date": "2027-03-25",
+        "price": 840,
         "currency": "AUD",
-        "airlines": "China Eastern Airlines",
-        "flights": "MU736 MU5511",
-        "depart": "2027-03-26 21:30",
-        "arrive": "2027-03-27 12:40",
-        "duration": "18h10m",
+        "airlines": "Sichuan Airlines",
+        "flights": "3U3892 3U8327",
+        "depart": "2027-03-25 21:25",
+        "arrive": "2027-03-26 17:35",
+        "duration": "23h10m",
         "stops": 1,
-        "via": "PVG",
+        "via": "TFU",
         "self_transfer": false,
-        "checked_baggage": false,
-        "seats_left": 9,
+        "checked_baggage": true,
+        "seats_left": 2,
         "budget": false,
         "complete": true,
-        "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
+        "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
         "trip_type": "return",
-        "return_date": "2027-03-30"
+        "return_date": "2027-03-29"
       },
       "by_type": {
         "connecting": {
           "segments": [
             {
-              "flight_no": "MU736",
-              "airline": "China Eastern Airlines",
+              "flight_no": "3U3892",
+              "airline": "Sichuan Airlines",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "PVG",
-              "to_city": "Shanghai",
+              "to": "TFU",
+              "to_city": "Chengdu",
               "to_terminal": "T1",
-              "depart": "2027-03-26 21:30",
-              "arrive": "2027-03-27 05:00"
+              "depart": "2027-03-25 21:25",
+              "arrive": "2027-03-26 05:00"
             },
             {
-              "flight_no": "MU5511",
-              "airline": "China Eastern Airlines",
-              "from": "PVG",
-              "from_city": "Shanghai",
+              "flight_no": "3U8327",
+              "airline": "Sichuan Airlines",
+              "from": "CTU",
+              "from_city": "Chengdu",
               "from_terminal": "T1",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 10:55",
-              "arrive": "2027-03-27 12:40"
+              "depart": "2027-03-26 14:55",
+              "arrive": "2027-03-26 17:35"
             }
           ],
           "layovers": [
             {
-              "airport": "PVG",
-              "city": "Shanghai",
-              "minutes": 355,
-              "duration": "5h55m",
-              "next_airport": "PVG",
-              "change_airport": false,
+              "airport": "TFU",
+              "city": "Chengdu",
+              "minutes": 595,
+              "duration": "9h55m",
+              "next_airport": "CTU",
+              "change_airport": true,
               "terminals": [
                 "T1",
                 "T1"
               ]
             }
           ],
-          "date": "2027-03-26",
-          "price": 856,
+          "date": "2027-03-25",
+          "price": 840,
           "currency": "AUD",
-          "airlines": "China Eastern Airlines",
-          "flights": "MU736 MU5511",
-          "depart": "2027-03-26 21:30",
-          "arrive": "2027-03-27 12:40",
-          "duration": "18h10m",
+          "airlines": "Sichuan Airlines",
+          "flights": "3U3892 3U8327",
+          "depart": "2027-03-25 21:25",
+          "arrive": "2027-03-26 17:35",
+          "duration": "23h10m",
           "stops": 1,
-          "via": "PVG",
+          "via": "TFU",
           "self_transfer": false,
-          "checked_baggage": false,
-          "seats_left": 9,
+          "checked_baggage": true,
+          "seats_left": 2,
           "budget": false,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
           "trip_type": "return",
-          "return_date": "2027-03-30"
+          "return_date": "2027-03-29"
         },
         "full_service": {
           "segments": [
             {
-              "flight_no": "MU736",
-              "airline": "China Eastern Airlines",
+              "flight_no": "3U3892",
+              "airline": "Sichuan Airlines",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "PVG",
-              "to_city": "Shanghai",
+              "to": "TFU",
+              "to_city": "Chengdu",
               "to_terminal": "T1",
-              "depart": "2027-03-26 21:30",
-              "arrive": "2027-03-27 05:00"
+              "depart": "2027-03-25 21:25",
+              "arrive": "2027-03-26 05:00"
             },
             {
-              "flight_no": "MU5511",
-              "airline": "China Eastern Airlines",
-              "from": "PVG",
-              "from_city": "Shanghai",
+              "flight_no": "3U8327",
+              "airline": "Sichuan Airlines",
+              "from": "CTU",
+              "from_city": "Chengdu",
               "from_terminal": "T1",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 10:55",
-              "arrive": "2027-03-27 12:40"
+              "depart": "2027-03-26 14:55",
+              "arrive": "2027-03-26 17:35"
             }
           ],
           "layovers": [
             {
-              "airport": "PVG",
-              "city": "Shanghai",
-              "minutes": 355,
-              "duration": "5h55m",
-              "next_airport": "PVG",
-              "change_airport": false,
+              "airport": "TFU",
+              "city": "Chengdu",
+              "minutes": 595,
+              "duration": "9h55m",
+              "next_airport": "CTU",
+              "change_airport": true,
               "terminals": [
                 "T1",
                 "T1"
               ]
             }
           ],
-          "date": "2027-03-26",
-          "price": 856,
+          "date": "2027-03-25",
+          "price": 840,
           "currency": "AUD",
-          "airlines": "China Eastern Airlines",
-          "flights": "MU736 MU5511",
-          "depart": "2027-03-26 21:30",
-          "arrive": "2027-03-27 12:40",
-          "duration": "18h10m",
+          "airlines": "Sichuan Airlines",
+          "flights": "3U3892 3U8327",
+          "depart": "2027-03-25 21:25",
+          "arrive": "2027-03-26 17:35",
+          "duration": "23h10m",
           "stops": 1,
-          "via": "PVG",
+          "via": "TFU",
           "self_transfer": false,
-          "checked_baggage": false,
-          "seats_left": 9,
+          "checked_baggage": true,
+          "seats_left": 2,
           "budget": false,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
           "trip_type": "return",
-          "return_date": "2027-03-30"
+          "return_date": "2027-03-29"
         }
       },
       "calendar": [],
       "per_day": {
         "2027-03-26": {
-          "price": 856,
+          "price": 859,
           "airlines": "China Eastern Airlines",
           "depart": "2027-03-26 21:30"
         },
         "2027-03-25": {
-          "price": 888,
-          "airlines": "Hainan Airlines",
-          "depart": "2027-03-25 21:00"
+          "price": 840,
+          "airlines": "Sichuan Airlines",
+          "depart": "2027-03-25 21:25"
         }
       }
     }
   },
-  "last_cycle": "2026-12-24T13:02:54",
+  "last_cycle": "2026-12-24T14:02:27",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [856, \"2027-03-26\", {\"connecting\": 856, \"full_service\": 856}, null], \"e8e654\": [483, \"2027-04-27\", {\"connecting\": 483, \"direct\": 1497, \"full_service\": 881, \"lcc\": 483, \"self_transfer\": 532}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [840, \"2027-03-25\", {\"connecting\": 840, \"full_service\": 840}, null], \"e8e654\": [487, \"2027-04-27\", {\"connecting\": 487, \"direct\": 1497, \"full_service\": 882, \"lcc\": 487, \"self_transfer\": 531}, null]}}"
 }
