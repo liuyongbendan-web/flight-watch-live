@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-25T04:01",
+      "checked_at": "2026-12-25T05:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -45,7 +45,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 491,
+        "price": 481,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -56,7 +56,7 @@
         "via": "SIN",
         "self_transfer": false,
         "checked_baggage": false,
-        "seats_left": 9,
+        "seats_left": 3,
         "budget": true,
         "complete": true,
         "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -106,7 +106,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 491,
+          "price": 481,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -117,7 +117,7 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 3,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -127,57 +127,57 @@
         "2027-04-26": {
           "segments": [
             {
-              "flight_no": "5J5055",
-              "airline": "Cebu Pacific",
+              "flight_no": "TR895",
+              "airline": "Scoot",
               "from": "NRT",
               "from_city": "Tokyo",
-              "from_terminal": "T2",
-              "to": "MNL",
-              "to_city": "Manila",
-              "to_terminal": "T3",
-              "depart": "2027-04-26 13:45",
-              "arrive": "2027-04-26 18:10"
+              "from_terminal": "T1",
+              "to": "SIN",
+              "to_city": "Singapore",
+              "to_terminal": "T1",
+              "depart": "2027-04-26 08:20",
+              "arrive": "2027-04-26 14:35"
             },
             {
-              "flight_no": "5J039",
-              "airline": "Cebu Pacific",
-              "from": "MNL",
-              "from_city": "Manila",
-              "from_terminal": "T3",
+              "flight_no": "TR014",
+              "airline": "Scoot",
+              "from": "SIN",
+              "from_city": "Singapore",
+              "from_terminal": "T1",
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-26 23:05",
-              "arrive": "2027-04-27 09:45"
+              "depart": "2027-04-27 09:35",
+              "arrive": "2027-04-27 19:30"
             }
           ],
           "layovers": [
             {
-              "airport": "MNL",
-              "city": "Manila",
-              "minutes": 295,
-              "duration": "4h55m",
-              "next_airport": "MNL",
+              "airport": "SIN",
+              "city": "Singapore",
+              "minutes": 1140,
+              "duration": "19h00m",
+              "next_airport": "SIN",
               "change_airport": false,
               "terminals": [
-                "T3",
-                "T3"
+                "T1",
+                "T1"
               ]
             }
           ],
           "date": "2027-04-26",
-          "price": 515,
+          "price": 491,
           "currency": "AUD",
-          "airlines": "Cebu Pacific",
-          "flights": "5J5055 5J039",
-          "depart": "2027-04-26 13:45",
-          "arrive": "2027-04-27 09:45",
-          "duration": "19h00m",
+          "airlines": "Scoot",
+          "flights": "TR895 TR014",
+          "depart": "2027-04-26 08:20",
+          "arrive": "2027-04-27 19:30",
+          "duration": "34h10m",
           "stops": 1,
-          "via": "MNL",
-          "self_transfer": true,
+          "via": "SIN",
+          "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 5,
+          "seats_left": 9,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -188,11 +188,11 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 476
+          "price": 500
         },
         {
           "date": "2027-04-27",
-          "price": 467
+          "price": 476
         }
       ],
       "by_type": {
@@ -238,7 +238,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 491,
+          "price": 481,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -249,7 +249,7 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 3,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -298,7 +298,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 491,
+          "price": 481,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -309,7 +309,7 @@
           "via": "SIN",
           "self_transfer": false,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 3,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -418,7 +418,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 857,
+          "price": 871,
           "currency": "AUD",
           "airlines": "Air China",
           "flights": "CA134 CA173",
@@ -505,7 +505,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-25T04:02",
+      "checked_at": "2026-12-25T05:03",
       "status": "ok",
       "best": {
         "segments": [
@@ -899,6 +899,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-25T04:02:44",
+  "last_cycle": "2026-12-25T05:03:19",
   "report_sent": "2026-12-24"
 }
