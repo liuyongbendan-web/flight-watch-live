@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-25T22:01",
+      "checked_at": "2026-12-25T23:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -439,7 +439,7 @@
         "direct": {
           "segments": [
             {
-              "flight_no": "QF060",
+              "flight_no": "QF026",
               "airline": "Qantas Airways",
               "from": "HND",
               "from_city": "Tokyo",
@@ -447,8 +447,8 @@
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-27 22:00",
-              "arrive": "2027-04-28 08:55"
+              "depart": "2027-04-27 06:55",
+              "arrive": "2027-04-27 17:40"
             }
           ],
           "layovers": [],
@@ -456,10 +456,10 @@
           "price": 1493,
           "currency": "AUD",
           "airlines": "Qantas Airways",
-          "flights": "QF060",
-          "depart": "2027-04-27 22:00",
-          "arrive": "2027-04-28 08:55",
-          "duration": "9h55m",
+          "flights": "QF026",
+          "depart": "2027-04-27 06:55",
+          "arrive": "2027-04-27 17:40",
+          "duration": "9h45m",
           "stops": 0,
           "via": "",
           "self_transfer": false,
@@ -503,7 +503,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-25T22:02",
+      "checked_at": "2026-12-25T23:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -547,7 +547,7 @@
           }
         ],
         "date": "2027-03-25",
-        "price": 870,
+        "price": 879,
         "currency": "AUD",
         "airlines": "Hainan Airlines",
         "flights": "HU776 HU7687",
@@ -608,7 +608,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 870,
+          "price": 879,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -629,37 +629,37 @@
         "2027-03-26": {
           "segments": [
             {
-              "flight_no": "CA174",
-              "airline": "Air China",
+              "flight_no": "ZH816",
+              "airline": "Shenzhen Airlines",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "PEK",
-              "to_city": "Beijing",
+              "to": "SZX",
+              "to_city": "Shenzhen",
               "to_terminal": "T3",
-              "depart": "2027-03-26 10:30",
-              "arrive": "2027-03-26 19:00"
+              "depart": "2027-03-26 22:10",
+              "arrive": "2027-03-27 05:05"
             },
             {
-              "flight_no": "SC5075",
-              "airline": "Shandong Airlines",
-              "from": "PEK",
-              "from_city": "Beijing",
+              "flight_no": "ZH9911",
+              "airline": "Shenzhen Airlines",
+              "from": "SZX",
+              "from_city": "Shenzhen",
               "from_terminal": "T3",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 08:40",
-              "arrive": "2027-03-27 10:25"
+              "depart": "2027-03-27 07:15",
+              "arrive": "2027-03-27 10:15"
             }
           ],
           "layovers": [
             {
-              "airport": "PEK",
-              "city": "Beijing",
-              "minutes": 820,
-              "duration": "13h40m",
-              "next_airport": "PEK",
+              "airport": "SZX",
+              "city": "Shenzhen",
+              "minutes": 130,
+              "duration": "2h10m",
+              "next_airport": "SZX",
               "change_airport": false,
               "terminals": [
                 "T3",
@@ -670,16 +670,16 @@
           "date": "2027-03-26",
           "price": 888,
           "currency": "AUD",
-          "airlines": "Air China/Shandong Airlines",
-          "flights": "CA174 SC5075",
-          "depart": "2027-03-26 10:30",
-          "arrive": "2027-03-27 10:25",
-          "duration": "26h55m",
+          "airlines": "Shenzhen Airlines",
+          "flights": "ZH816 ZH9911",
+          "depart": "2027-03-26 22:10",
+          "arrive": "2027-03-27 10:15",
+          "duration": "15h05m",
           "stops": 1,
-          "via": "PEK",
+          "via": "SZX",
           "self_transfer": false,
-          "checked_baggage": true,
-          "seats_left": 3,
+          "checked_baggage": false,
+          "seats_left": 1,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -731,7 +731,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 870,
+          "price": 879,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -791,7 +791,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 870,
+          "price": 879,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -815,7 +815,7 @@
       "rt_total": 2,
       "rt_per_round": 2,
       "rt_checked": {
-        "2027-03-25|2027-03-29": 870,
+        "2027-03-25|2027-03-29": 879,
         "2027-03-26|2027-03-30": 888
       },
       "airlines_seen": [
@@ -828,11 +828,10 @@
         "Shandong Airlines",
         "Shenzhen Airlines",
         "Sichuan Airlines",
-        "Tianjin Airlines",
         "Xiamen Airlines"
       ]
     }
   },
-  "last_cycle": "2026-12-25T22:02:30",
+  "last_cycle": "2026-12-25T23:02:53",
   "report_sent": "2026-12-25"
 }
