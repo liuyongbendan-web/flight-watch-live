@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T18:02:28",
+  "generated_at": "2026-12-25T19:02:32",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-25T18:01",
+      "checked_at": "2026-12-25T19:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -229,7 +229,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 530,
+          "price": 531,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -360,14 +360,14 @@
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 634,
+          "price": 643,
           "airlines": "Scoot",
-          "depart": "2027-04-26 08:20"
+          "depart": "2027-04-26 21:15"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-25T18:02",
+      "checked_at": "2026-12-25T19:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -412,7 +412,7 @@
           }
         ],
         "date": "2027-03-25",
-        "price": 874,
+        "price": 853,
         "currency": "AUD",
         "airlines": "Hainan Airlines",
         "flights": "HU776 HU7687",
@@ -473,7 +473,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 874,
+          "price": 853,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -533,7 +533,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 874,
+          "price": 853,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -555,20 +555,20 @@
       "calendar": [],
       "per_day": {
         "2027-03-25": {
-          "price": 874,
+          "price": 853,
           "airlines": "Hainan Airlines",
           "depart": "2027-03-25 21:00"
         },
         "2027-03-26": {
-          "price": 888,
-          "airlines": "Air China/Shandong Airlines",
-          "depart": "2027-03-26 10:30"
+          "price": 876,
+          "airlines": "Shenzhen Airlines",
+          "depart": "2027-03-26 22:10"
         }
       }
     }
   },
-  "last_cycle": "2026-12-25T18:02:28",
+  "last_cycle": "2026-12-25T19:02:32",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [874, \"2027-03-25\", {\"connecting\": 874, \"full_service\": 874}, null], \"e8e654\": [488, \"2027-04-27\", {\"connecting\": 488, \"direct\": 1495, \"full_service\": 878, \"lcc\": 488, \"self_transfer\": 530}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [853, \"2027-03-25\", {\"connecting\": 853, \"full_service\": 853}, null], \"e8e654\": [488, \"2027-04-27\", {\"connecting\": 488, \"direct\": 1495, \"full_service\": 878, \"lcc\": 488, \"self_transfer\": 531}, null]}}"
 }
