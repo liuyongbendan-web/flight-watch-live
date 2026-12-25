@@ -1844,3 +1844,10 @@ checked_at,entry_id,route,kind,price,depart_date,airlines,flights,trip
 2026-12-25T16:02,e8e654,TYO-SYD,full_service,879,2027-04-27,Hong Kong Airlines,HX609 HX017,oneway
 2026-12-25T16:02,dbdcc6,SYD-TAO,connecting,868,2027-03-25,Hainan Airlines,HU776 HU7687,return:2027-03-29~2027-03-30
 2026-12-25T16:02,dbdcc6,SYD-TAO,full_service,868,2027-03-25,Hainan Airlines,HU776 HU7687,return:2027-03-29~2027-03-30
+2026-12-25T17:01,e8e654,TYO-SYD,direct,1494,2027-04-27,Qantas Airways,QF060,oneway
+2026-12-25T17:01,e8e654,TYO-SYD,connecting,488,2027-04-27,Scoot,TR895 TR014,oneway
+2026-12-25T17:01,e8e654,TYO-SYD,self_transfer,531,2027-04-27,Cebu Pacific,5J5055 5J039,oneway
+2026-12-25T17:01,e8e654,TYO-SYD,lcc,488,2027-04-27,Scoot,TR895 TR014,oneway
+2026-12-25T17:01,e8e654,TYO-SYD,full_service,878,2027-04-27,Hong Kong Airlines,HX609 HX017,oneway
+2026-12-25T17:02,dbdcc6,SYD-TAO,connecting,856,2027-03-25,Hainan Airlines,HU776 HU7687,return:2027-03-29~2027-03-30
+2026-12-25T17:02,dbdcc6,SYD-TAO,full_service,856,2027-03-25,Hainan Airlines,HU776 HU7687,return:2027-03-29~2027-03-30
