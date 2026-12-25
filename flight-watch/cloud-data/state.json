@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-25T20:02",
+      "checked_at": "2026-12-25T21:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -166,7 +166,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 642,
+          "price": 633,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -439,7 +439,7 @@
         "direct": {
           "segments": [
             {
-              "flight_no": "QF060",
+              "flight_no": "QF026",
               "airline": "Qantas Airways",
               "from": "HND",
               "from_city": "Tokyo",
@@ -447,8 +447,8 @@
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-27 22:00",
-              "arrive": "2027-04-28 08:55"
+              "depart": "2027-04-27 06:55",
+              "arrive": "2027-04-27 17:40"
             }
           ],
           "layovers": [],
@@ -456,10 +456,10 @@
           "price": 1493,
           "currency": "AUD",
           "airlines": "Qantas Airways",
-          "flights": "QF060",
-          "depart": "2027-04-27 22:00",
-          "arrive": "2027-04-28 08:55",
-          "duration": "9h55m",
+          "flights": "QF026",
+          "depart": "2027-04-27 06:55",
+          "arrive": "2027-04-27 17:40",
+          "duration": "9h45m",
           "stops": 0,
           "via": "",
           "self_transfer": false,
@@ -504,7 +504,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-25T20:02",
+      "checked_at": "2026-12-25T21:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -548,7 +548,7 @@
           }
         ],
         "date": "2027-03-25",
-        "price": 865,
+        "price": 849,
         "currency": "AUD",
         "airlines": "Hainan Airlines",
         "flights": "HU776 HU7687",
@@ -609,7 +609,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 865,
+          "price": 849,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -642,7 +642,7 @@
               "arrive": "2027-03-27 05:05"
             },
             {
-              "flight_no": "ZH9915",
+              "flight_no": "ZH9911",
               "airline": "Shenzhen Airlines",
               "from": "SZX",
               "from_city": "Shenzhen",
@@ -650,16 +650,16 @@
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 08:35",
-              "arrive": "2027-03-27 11:35"
+              "depart": "2027-03-27 07:15",
+              "arrive": "2027-03-27 10:15"
             }
           ],
           "layovers": [
             {
               "airport": "SZX",
               "city": "Shenzhen",
-              "minutes": 210,
-              "duration": "3h30m",
+              "minutes": 130,
+              "duration": "2h10m",
               "next_airport": "SZX",
               "change_airport": false,
               "terminals": [
@@ -669,13 +669,13 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 880,
+          "price": 888,
           "currency": "AUD",
           "airlines": "Shenzhen Airlines",
-          "flights": "ZH816 ZH9915",
+          "flights": "ZH816 ZH9911",
           "depart": "2027-03-26 22:10",
-          "arrive": "2027-03-27 11:35",
-          "duration": "16h25m",
+          "arrive": "2027-03-27 10:15",
+          "duration": "15h05m",
           "stops": 1,
           "via": "SZX",
           "self_transfer": false,
@@ -732,7 +732,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 865,
+          "price": 849,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -792,7 +792,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 865,
+          "price": 849,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -816,8 +816,8 @@
       "rt_total": 2,
       "rt_per_round": 2,
       "rt_checked": {
-        "2027-03-25|2027-03-29": 865,
-        "2027-03-26|2027-03-30": 880
+        "2027-03-25|2027-03-29": 849,
+        "2027-03-26|2027-03-30": 888
       },
       "airlines_seen": [
         "Air China",
@@ -833,6 +833,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-25T20:02:58",
-  "report_sent": "2026-12-24"
+  "last_cycle": "2026-12-25T21:02:41",
+  "report_sent": "2026-12-25"
 }
