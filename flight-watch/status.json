@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-26T22:02:49",
+  "generated_at": "2026-12-26T23:02:36",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-26T22:02",
+      "checked_at": "2026-12-26T23:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -48,7 +48,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 492,
+        "price": 493,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -109,7 +109,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 492,
+          "price": 493,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -169,7 +169,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 492,
+          "price": 493,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -324,7 +324,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1471,
+          "price": 1484,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -350,24 +350,24 @@
         },
         {
           "date": "2027-04-27",
-          "price": 478
+          "price": 477
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 492,
+          "price": 493,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 619,
+          "price": 647,
           "airlines": "Scoot",
           "depart": "2027-04-26 08:20"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-26T22:02",
+      "checked_at": "2026-12-26T23:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -412,7 +412,7 @@
           }
         ],
         "date": "2027-03-25",
-        "price": 837,
+        "price": 842,
         "currency": "AUD",
         "airlines": "Sichuan Airlines",
         "flights": "3U3892 3U6925",
@@ -473,7 +473,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 837,
+          "price": 842,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -533,7 +533,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 837,
+          "price": 842,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -555,20 +555,20 @@
       "calendar": [],
       "per_day": {
         "2027-03-25": {
-          "price": 837,
+          "price": 842,
           "airlines": "Sichuan Airlines",
           "depart": "2027-03-25 21:25"
         },
         "2027-03-26": {
-          "price": 876,
+          "price": 880,
           "airlines": "Shenzhen Airlines",
           "depart": "2027-03-26 22:10"
         }
       }
     }
   },
-  "last_cycle": "2026-12-26T22:02:49",
+  "last_cycle": "2026-12-26T23:02:36",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [837, \"2027-03-25\", {\"connecting\": 837, \"full_service\": 837}, null], \"e8e654\": [492, \"2027-04-27\", {\"connecting\": 492, \"direct\": 1471, \"full_service\": 877, \"lcc\": 492, \"self_transfer\": 529}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [842, \"2027-03-25\", {\"connecting\": 842, \"full_service\": 842}, null], \"e8e654\": [493, \"2027-04-27\", {\"connecting\": 493, \"direct\": 1484, \"full_service\": 877, \"lcc\": 493, \"self_transfer\": 529}, null]}}"
 }

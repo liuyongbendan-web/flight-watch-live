@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-26T22:02",
+      "checked_at": "2026-12-26T23:01",
       "status": "ok",
       "best": {
         "segments": [
@@ -45,7 +45,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 492,
+        "price": 493,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -106,7 +106,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 492,
+          "price": 493,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -166,7 +166,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 619,
+          "price": 647,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -192,7 +192,7 @@
         },
         {
           "date": "2027-04-27",
-          "price": 478
+          "price": 477
         }
       ],
       "by_type": {
@@ -238,7 +238,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 492,
+          "price": 493,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -298,7 +298,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 492,
+          "price": 493,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -453,7 +453,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1471,
+          "price": 1484,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -505,7 +505,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-26T22:02",
+      "checked_at": "2026-12-26T23:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -549,7 +549,7 @@
           }
         ],
         "date": "2027-03-25",
-        "price": 837,
+        "price": 842,
         "currency": "AUD",
         "airlines": "Sichuan Airlines",
         "flights": "3U3892 3U6925",
@@ -610,7 +610,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 837,
+          "price": 842,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -670,7 +670,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 876,
+          "price": 880,
           "currency": "AUD",
           "airlines": "Shenzhen Airlines",
           "flights": "ZH816 ZH9911",
@@ -733,7 +733,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 837,
+          "price": 842,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -793,7 +793,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 837,
+          "price": 842,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -817,8 +817,8 @@
       "rt_total": 2,
       "rt_per_round": 2,
       "rt_checked": {
-        "2027-03-25|2027-03-29": 837,
-        "2027-03-26|2027-03-30": 876
+        "2027-03-25|2027-03-29": 842,
+        "2027-03-26|2027-03-30": 880
       },
       "airlines_seen": [
         "Air China",
@@ -834,6 +834,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-26T22:02:49",
+  "last_cycle": "2026-12-26T23:02:36",
   "report_sent": "2026-12-26"
 }
