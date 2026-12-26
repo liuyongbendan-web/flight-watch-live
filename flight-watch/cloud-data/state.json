@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-26T15:01",
+      "checked_at": "2026-12-26T16:01",
       "status": "ok",
       "best": {
         "segments": [
@@ -166,7 +166,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 625,
+          "price": 628,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -500,11 +500,12 @@
         "Trinity Airways",
         "VietJet Air",
         "Vietnam Airlines",
+        "Virgin Australia",
         "Xiamen Airlines"
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-26T15:02",
+      "checked_at": "2026-12-26T16:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -521,40 +522,40 @@
             "arrive": "2027-03-26 05:00"
           },
           {
-            "flight_no": "3U8327",
+            "flight_no": "3U6925",
             "airline": "Sichuan Airlines",
-            "from": "CTU",
+            "from": "TFU",
             "from_city": "Chengdu",
-            "from_terminal": "T1",
+            "from_terminal": "T2",
             "to": "TAO",
             "to_city": "Qingdao",
             "to_terminal": null,
-            "depart": "2027-03-26 14:55",
-            "arrive": "2027-03-26 17:35"
+            "depart": "2027-03-26 07:35",
+            "arrive": "2027-03-26 09:55"
           }
         ],
         "layovers": [
           {
             "airport": "TFU",
             "city": "Chengdu",
-            "minutes": 595,
-            "duration": "9h55m",
-            "next_airport": "CTU",
-            "change_airport": true,
+            "minutes": 155,
+            "duration": "2h35m",
+            "next_airport": "TFU",
+            "change_airport": false,
             "terminals": [
               "T1",
-              "T1"
+              "T2"
             ]
           }
         ],
         "date": "2027-03-25",
-        "price": 836,
+        "price": 838,
         "currency": "AUD",
         "airlines": "Sichuan Airlines",
-        "flights": "3U3892 3U8327",
+        "flights": "3U3892 3U6925",
         "depart": "2027-03-25 21:25",
-        "arrive": "2027-03-26 17:35",
-        "duration": "23h10m",
+        "arrive": "2027-03-26 09:55",
+        "duration": "15h30m",
         "stops": 1,
         "via": "TFU",
         "self_transfer": false,
@@ -582,40 +583,40 @@
               "arrive": "2027-03-26 05:00"
             },
             {
-              "flight_no": "3U8327",
+              "flight_no": "3U6925",
               "airline": "Sichuan Airlines",
-              "from": "CTU",
+              "from": "TFU",
               "from_city": "Chengdu",
-              "from_terminal": "T1",
+              "from_terminal": "T2",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-26 14:55",
-              "arrive": "2027-03-26 17:35"
+              "depart": "2027-03-26 07:35",
+              "arrive": "2027-03-26 09:55"
             }
           ],
           "layovers": [
             {
               "airport": "TFU",
               "city": "Chengdu",
-              "minutes": 595,
-              "duration": "9h55m",
-              "next_airport": "CTU",
-              "change_airport": true,
+              "minutes": 155,
+              "duration": "2h35m",
+              "next_airport": "TFU",
+              "change_airport": false,
               "terminals": [
                 "T1",
-                "T1"
+                "T2"
               ]
             }
           ],
           "date": "2027-03-25",
-          "price": 836,
+          "price": 838,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
-          "flights": "3U3892 3U8327",
+          "flights": "3U3892 3U6925",
           "depart": "2027-03-25 21:25",
-          "arrive": "2027-03-26 17:35",
-          "duration": "23h10m",
+          "arrive": "2027-03-26 09:55",
+          "duration": "15h30m",
           "stops": 1,
           "via": "TFU",
           "self_transfer": false,
@@ -630,37 +631,37 @@
         "2027-03-26": {
           "segments": [
             {
-              "flight_no": "ZH816",
-              "airline": "Shenzhen Airlines",
+              "flight_no": "CA174",
+              "airline": "Air China",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "SZX",
-              "to_city": "Shenzhen",
+              "to": "PEK",
+              "to_city": "Beijing",
               "to_terminal": "T3",
-              "depart": "2027-03-26 22:10",
-              "arrive": "2027-03-27 05:05"
+              "depart": "2027-03-26 10:30",
+              "arrive": "2027-03-26 19:00"
             },
             {
-              "flight_no": "ZH9915",
-              "airline": "Shenzhen Airlines",
-              "from": "SZX",
-              "from_city": "Shenzhen",
+              "flight_no": "CA1575",
+              "airline": "Air China",
+              "from": "PEK",
+              "from_city": "Beijing",
               "from_terminal": "T3",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 08:35",
-              "arrive": "2027-03-27 11:35"
+              "depart": "2027-03-27 08:40",
+              "arrive": "2027-03-27 10:25"
             }
           ],
           "layovers": [
             {
-              "airport": "SZX",
-              "city": "Shenzhen",
-              "minutes": 210,
-              "duration": "3h30m",
-              "next_airport": "SZX",
+              "airport": "PEK",
+              "city": "Beijing",
+              "minutes": 820,
+              "duration": "13h40m",
+              "next_airport": "PEK",
               "change_airport": false,
               "terminals": [
                 "T3",
@@ -669,18 +670,18 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 876,
+          "price": 882,
           "currency": "AUD",
-          "airlines": "Shenzhen Airlines",
-          "flights": "ZH816 ZH9915",
-          "depart": "2027-03-26 22:10",
-          "arrive": "2027-03-27 11:35",
-          "duration": "16h25m",
+          "airlines": "Air China",
+          "flights": "CA174 CA1575",
+          "depart": "2027-03-26 10:30",
+          "arrive": "2027-03-27 10:25",
+          "duration": "26h55m",
           "stops": 1,
-          "via": "SZX",
+          "via": "PEK",
           "self_transfer": false,
-          "checked_baggage": true,
-          "seats_left": 1,
+          "checked_baggage": false,
+          "seats_left": 9,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
@@ -705,40 +706,40 @@
               "arrive": "2027-03-26 05:00"
             },
             {
-              "flight_no": "3U8327",
+              "flight_no": "3U6925",
               "airline": "Sichuan Airlines",
-              "from": "CTU",
+              "from": "TFU",
               "from_city": "Chengdu",
-              "from_terminal": "T1",
+              "from_terminal": "T2",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-26 14:55",
-              "arrive": "2027-03-26 17:35"
+              "depart": "2027-03-26 07:35",
+              "arrive": "2027-03-26 09:55"
             }
           ],
           "layovers": [
             {
               "airport": "TFU",
               "city": "Chengdu",
-              "minutes": 595,
-              "duration": "9h55m",
-              "next_airport": "CTU",
-              "change_airport": true,
+              "minutes": 155,
+              "duration": "2h35m",
+              "next_airport": "TFU",
+              "change_airport": false,
               "terminals": [
                 "T1",
-                "T1"
+                "T2"
               ]
             }
           ],
           "date": "2027-03-25",
-          "price": 836,
+          "price": 838,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
-          "flights": "3U3892 3U8327",
+          "flights": "3U3892 3U6925",
           "depart": "2027-03-25 21:25",
-          "arrive": "2027-03-26 17:35",
-          "duration": "23h10m",
+          "arrive": "2027-03-26 09:55",
+          "duration": "15h30m",
           "stops": 1,
           "via": "TFU",
           "self_transfer": false,
@@ -765,40 +766,40 @@
               "arrive": "2027-03-26 05:00"
             },
             {
-              "flight_no": "3U8327",
+              "flight_no": "3U6925",
               "airline": "Sichuan Airlines",
-              "from": "CTU",
+              "from": "TFU",
               "from_city": "Chengdu",
-              "from_terminal": "T1",
+              "from_terminal": "T2",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-26 14:55",
-              "arrive": "2027-03-26 17:35"
+              "depart": "2027-03-26 07:35",
+              "arrive": "2027-03-26 09:55"
             }
           ],
           "layovers": [
             {
               "airport": "TFU",
               "city": "Chengdu",
-              "minutes": 595,
-              "duration": "9h55m",
-              "next_airport": "CTU",
-              "change_airport": true,
+              "minutes": 155,
+              "duration": "2h35m",
+              "next_airport": "TFU",
+              "change_airport": false,
               "terminals": [
                 "T1",
-                "T1"
+                "T2"
               ]
             }
           ],
           "date": "2027-03-25",
-          "price": 836,
+          "price": 838,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
-          "flights": "3U3892 3U8327",
+          "flights": "3U3892 3U6925",
           "depart": "2027-03-25 21:25",
-          "arrive": "2027-03-26 17:35",
-          "duration": "23h10m",
+          "arrive": "2027-03-26 09:55",
+          "duration": "15h30m",
           "stops": 1,
           "via": "TFU",
           "self_transfer": false,
@@ -816,8 +817,8 @@
       "rt_total": 2,
       "rt_per_round": 2,
       "rt_checked": {
-        "2027-03-25|2027-03-29": 836,
-        "2027-03-26|2027-03-30": 876
+        "2027-03-25|2027-03-29": 838,
+        "2027-03-26|2027-03-30": 882
       },
       "airlines_seen": [
         "Air China",
@@ -833,6 +834,6 @@
       ]
     }
   },
-  "last_cycle": "2026-12-26T15:02:40",
+  "last_cycle": "2026-12-26T16:02:34",
   "report_sent": "2026-12-25"
 }
