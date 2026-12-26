@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-27T03:02",
+      "checked_at": "2026-12-27T04:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -45,7 +45,7 @@
           }
         ],
         "date": "2027-04-26",
-        "price": 514,
+        "price": 515,
         "currency": "AUD",
         "airlines": "Cebu Pacific",
         "flights": "5J5055 5J039",
@@ -106,7 +106,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 571,
+          "price": 556,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -166,7 +166,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 514,
+          "price": 515,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -238,7 +238,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 571,
+          "price": 556,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -298,7 +298,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 514,
+          "price": 515,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -453,7 +453,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 514,
+          "price": 515,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -505,7 +505,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2026-12-27T03:02",
+      "checked_at": "2026-12-27T04:03",
       "status": "ok",
       "best": {
         "segments": [
@@ -896,9 +896,10 @@
         "Tianjin Airlines",
         "Trinity Airways",
         "Xiamen Airlines"
-      ]
+      ],
+      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。"
     }
   },
-  "last_cycle": "2026-12-27T03:02:56",
+  "last_cycle": "2026-12-27T04:03:24",
   "report_sent": "2026-12-26"
 }
