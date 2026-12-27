@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T22:03:09",
+  "generated_at": "2026-12-27T23:02:45",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-27T22:02",
+      "checked_at": "2026-12-27T23:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -48,7 +48,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 488,
+        "price": 493,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -109,7 +109,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 488,
+          "price": 493,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -169,7 +169,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 488,
+          "price": 493,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -289,7 +289,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 869,
+          "price": 877,
           "currency": "AUD",
           "airlines": "Vietnam Airlines",
           "flights": "VN307 VN773",
@@ -300,7 +300,7 @@
           "via": "SGN",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 4,
+          "seats_left": 3,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -310,35 +310,35 @@
         "direct": {
           "segments": [
             {
-              "flight_no": "JL051",
-              "airline": "Japan Airlines",
+              "flight_no": "QF060",
+              "airline": "Qantas Airways",
               "from": "HND",
               "from_city": "Tokyo",
               "from_terminal": "T3",
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-26 19:40",
-              "arrive": "2027-04-27 06:20"
+              "depart": "2027-04-27 22:00",
+              "arrive": "2027-04-28 08:55"
             }
           ],
           "layovers": [],
-          "date": "2027-04-26",
-          "price": 1478,
+          "date": "2027-04-27",
+          "price": 1494,
           "currency": "AUD",
-          "airlines": "Japan Airlines",
-          "flights": "JL051",
-          "depart": "2027-04-26 19:40",
-          "arrive": "2027-04-27 06:20",
-          "duration": "9h40m",
+          "airlines": "Qantas Airways",
+          "flights": "QF060",
+          "depart": "2027-04-27 22:00",
+          "arrive": "2027-04-28 08:55",
+          "duration": "9h55m",
           "stops": 0,
           "via": "",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 9,
+          "seats_left": 8,
           "budget": false,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         }
@@ -350,24 +350,24 @@
         },
         {
           "date": "2027-04-27",
-          "price": 472
+          "price": 474
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 488,
+          "price": 493,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 619,
+          "price": 614,
           "airlines": "Scoot",
           "depart": "2027-04-26 08:20"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-27T22:03",
+      "checked_at": "2026-12-27T23:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -412,7 +412,7 @@
           }
         ],
         "date": "2027-03-25",
-        "price": 839,
+        "price": 836,
         "currency": "AUD",
         "airlines": "Sichuan Airlines",
         "flights": "3U3892 3U6925",
@@ -473,7 +473,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 839,
+          "price": 836,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -533,7 +533,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 839,
+          "price": 836,
           "currency": "AUD",
           "airlines": "Sichuan Airlines",
           "flights": "3U3892 3U6925",
@@ -555,7 +555,7 @@
       "calendar": [],
       "per_day": {
         "2027-03-25": {
-          "price": 839,
+          "price": 836,
           "airlines": "Sichuan Airlines",
           "depart": "2027-03-25 21:25"
         },
@@ -567,8 +567,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-27T22:03:09",
+  "last_cycle": "2026-12-27T23:02:45",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [839, \"2027-03-25\", {\"connecting\": 839, \"full_service\": 839}, null], \"e8e654\": [488, \"2027-04-27\", {\"connecting\": 488, \"direct\": 1478, \"full_service\": 869, \"lcc\": 488, \"self_transfer\": 529}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [836, \"2027-03-25\", {\"connecting\": 836, \"full_service\": 836}, null], \"e8e654\": [493, \"2027-04-27\", {\"connecting\": 493, \"direct\": 1494, \"full_service\": 877, \"lcc\": 493, \"self_transfer\": 529}, null]}}"
 }
