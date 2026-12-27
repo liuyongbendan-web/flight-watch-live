@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T03:02:56",
+  "generated_at": "2026-12-28T04:02:35",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-28T03:02",
+      "checked_at": "2026-12-28T04:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -48,7 +48,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 493,
+        "price": 492,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -109,7 +109,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 493,
+          "price": 492,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -169,7 +169,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 493,
+          "price": 492,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -346,16 +346,16 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 496
+          "price": 500
         },
         {
           "date": "2027-04-27",
-          "price": 474
+          "price": 478
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 493,
+          "price": 492,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
@@ -367,7 +367,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-28T03:02",
+      "checked_at": "2026-12-28T04:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -562,11 +562,11 @@
               "to": "PVG",
               "to_city": "Shanghai",
               "to_terminal": "T1",
-              "depart": "2027-03-25 21:30",
-              "arrive": "2027-03-26 05:00"
+              "depart": "2027-03-26 21:30",
+              "arrive": "2027-03-27 05:00"
             },
             {
-              "flight_no": "MU5589",
+              "flight_no": "MU5521",
               "airline": "China Eastern Airlines",
               "from": "PVG",
               "from_city": "Shanghai",
@@ -574,16 +574,16 @@
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-26 11:00",
-              "arrive": "2027-03-26 12:40"
+              "depart": "2027-03-27 22:30",
+              "arrive": "2027-03-28 00:10"
             }
           ],
           "layovers": [
             {
               "airport": "PVG",
               "city": "Shanghai",
-              "minutes": 360,
-              "duration": "6h00m",
+              "minutes": 1050,
+              "duration": "17h30m",
               "next_airport": "PVG",
               "change_airport": false,
               "terminals": [
@@ -592,43 +592,43 @@
               ]
             }
           ],
-          "date": "2027-03-25",
-          "price": 1197,
+          "date": "2027-03-26",
+          "price": 1153,
           "currency": "AUD",
           "airlines": "China Eastern Airlines",
-          "flights": "MU736 MU5589",
-          "depart": "2027-03-25 21:30",
-          "arrive": "2027-03-26 12:40",
-          "duration": "18h10m",
+          "flights": "MU736 MU5521",
+          "depart": "2027-03-26 21:30",
+          "arrive": "2027-03-28 00:10",
+          "duration": "29h40m",
           "stops": 1,
           "via": "PVG",
           "self_transfer": true,
           "checked_baggage": true,
-          "seats_left": 3,
+          "seats_left": 9,
           "budget": false,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-26&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-30",
           "trip_type": "return",
-          "return_date": "2027-03-29"
+          "return_date": "2027-03-30"
         }
       },
       "calendar": [],
       "per_day": {
-        "2027-03-25": {
-          "price": 823,
-          "airlines": "Hainan Airlines",
-          "depart": "2027-03-25 21:00"
-        },
         "2027-03-26": {
           "price": 809,
           "airlines": "Shenzhen Airlines",
           "depart": "2027-03-26 22:10"
+        },
+        "2027-03-25": {
+          "price": 823,
+          "airlines": "Hainan Airlines",
+          "depart": "2027-03-25 21:00"
         }
       }
     }
   },
-  "last_cycle": "2026-12-28T03:02:56",
+  "last_cycle": "2026-12-28T04:02:35",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [809, \"2027-03-26\", {\"connecting\": 809, \"full_service\": 809, \"self_transfer\": 1197}, null], \"e8e654\": [493, \"2027-04-27\", {\"connecting\": 493, \"direct\": 1397, \"full_service\": 870, \"lcc\": 493, \"self_transfer\": 514}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [809, \"2027-03-26\", {\"connecting\": 809, \"full_service\": 809, \"self_transfer\": 1153}, null], \"e8e654\": [492, \"2027-04-27\", {\"connecting\": 492, \"direct\": 1397, \"full_service\": 870, \"lcc\": 492, \"self_transfer\": 514}, null]}}"
 }
