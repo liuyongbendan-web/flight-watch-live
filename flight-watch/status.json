@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T04:02:35",
+  "generated_at": "2026-12-28T05:02:47",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-28T04:01",
+      "checked_at": "2026-12-28T05:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -48,7 +48,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 492,
+        "price": 493,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -109,7 +109,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 492,
+          "price": 493,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -169,7 +169,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 492,
+          "price": 493,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -350,12 +350,12 @@
         },
         {
           "date": "2027-04-27",
-          "price": 478
+          "price": 477
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 492,
+          "price": 493,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
@@ -367,7 +367,7 @@
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-28T04:02",
+      "checked_at": "2026-12-28T05:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -627,8 +627,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-28T04:02:35",
+  "last_cycle": "2026-12-28T05:02:47",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [809, \"2027-03-26\", {\"connecting\": 809, \"full_service\": 809, \"self_transfer\": 1153}, null], \"e8e654\": [492, \"2027-04-27\", {\"connecting\": 492, \"direct\": 1397, \"full_service\": 870, \"lcc\": 492, \"self_transfer\": 514}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [809, \"2027-03-26\", {\"connecting\": 809, \"full_service\": 809, \"self_transfer\": 1153}, null], \"e8e654\": [493, \"2027-04-27\", {\"connecting\": 493, \"direct\": 1397, \"full_service\": 870, \"lcc\": 493, \"self_transfer\": 514}, null]}}"
 }
