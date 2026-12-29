@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T14:03:12",
+  "generated_at": "2026-12-29T15:02:47",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-29T14:02",
+      "checked_at": "2026-12-29T15:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -48,7 +48,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 488,
+        "price": 492,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -109,7 +109,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 488,
+          "price": 492,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -169,7 +169,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 488,
+          "price": 492,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -229,7 +229,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 527,
+          "price": 528,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -250,16 +250,16 @@
         "full_service": {
           "segments": [
             {
-              "flight_no": "HO1380",
+              "flight_no": "HO1386",
               "airline": "Juneyao Airlines",
-              "from": "NRT",
+              "from": "HND",
               "from_city": "Tokyo",
-              "from_terminal": "T2",
+              "from_terminal": "T3",
               "to": "PVG",
               "to_city": "Shanghai",
               "to_terminal": "T2",
-              "depart": "2027-04-26 13:20",
-              "arrive": "2027-04-26 15:25"
+              "depart": "2027-04-26 00:05",
+              "arrive": "2027-04-26 02:15"
             },
             {
               "flight_no": "HO1669",
@@ -278,8 +278,8 @@
             {
               "airport": "PVG",
               "city": "Shanghai",
-              "minutes": 160,
-              "duration": "2h40m",
+              "minutes": 950,
+              "duration": "15h50m",
               "next_airport": "PVG",
               "change_airport": false,
               "terminals": [
@@ -289,13 +289,13 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 863,
+          "price": 853,
           "currency": "AUD",
           "airlines": "Juneyao Airlines",
-          "flights": "HO1380 HO1669",
-          "depart": "2027-04-26 13:20",
+          "flights": "HO1386 HO1669",
+          "depart": "2027-04-26 00:05",
           "arrive": "2027-04-27 06:15",
-          "duration": "15h55m",
+          "duration": "29h10m",
           "stops": 1,
           "via": "PVG",
           "self_transfer": false,
@@ -324,7 +324,7 @@
           ],
           "layovers": [],
           "date": "2027-04-27",
-          "price": 1489,
+          "price": 1491,
           "currency": "AUD",
           "airlines": "Qantas Airways",
           "flights": "QF060",
@@ -350,26 +350,26 @@
         },
         {
           "date": "2027-04-27",
-          "price": 473
+          "price": 474
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 488,
+          "price": 492,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 556,
+          "price": 563,
           "airlines": "Scoot",
           "depart": "2027-04-26 21:15"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-29T14:03",
+      "checked_at": "2026-12-29T15:02",
       "status": "ok",
-      "error": "45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。",
+      "error": null,
       "best": {
         "segments": [
           {
@@ -412,7 +412,7 @@
           }
         ],
         "date": "2027-03-25",
-        "price": 873,
+        "price": 878,
         "currency": "AUD",
         "airlines": "Hainan Airlines",
         "flights": "HU776 HU7687",
@@ -473,7 +473,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 873,
+          "price": 878,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -533,7 +533,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 873,
+          "price": 878,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -555,7 +555,7 @@
       "calendar": [],
       "per_day": {
         "2027-03-25": {
-          "price": 873,
+          "price": 878,
           "airlines": "Hainan Airlines",
           "depart": "2027-03-25 21:00"
         },
@@ -567,8 +567,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-29T14:03:12",
+  "last_cycle": "2026-12-29T15:02:47",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [873, \"2027-03-25\", {\"connecting\": 873, \"full_service\": 873}, \"45s 内没等到航班数据（收到 0 个 SSE 响应，页面标题: ''）。可能是被风控拦了、该日期无航班，或页面结构变了。\"], \"e8e654\": [488, \"2027-04-27\", {\"connecting\": 488, \"direct\": 1489, \"full_service\": 863, \"lcc\": 488, \"self_transfer\": 527}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [878, \"2027-03-25\", {\"connecting\": 878, \"full_service\": 878}, null], \"e8e654\": [492, \"2027-04-27\", {\"connecting\": 492, \"direct\": 1491, \"full_service\": 853, \"lcc\": 492, \"self_transfer\": 528}, null]}}"
 }
