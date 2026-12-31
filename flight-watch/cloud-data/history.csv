@@ -6122,3 +6122,7 @@ checked_at,route,depart_date,price,airlines,flights,stops,self_transfer,checked_
 2027-01-01T01:02,TYO-SYD,2027-04-27,494,Scoot,TR895 TR014,1,False,False,actual,e8e654,oneway
 2027-01-01T01:02,SYD-TAO,2027-03-25,885,Hainan Airlines,HU776 HU7687,1,False,True,actual,dbdcc6,return:2027-03-29~2027-03-30
 2027-01-01T01:02,SYD-TAO,2027-03-26,888,Shenzhen Airlines,ZH816 ZH9915,1,False,False,actual,dbdcc6,return:2027-03-29~2027-03-30
+2027-01-01T02:02,TYO-SYD,2027-04-26,538,Cebu Pacific,5J5055 5J039,1,False,False,actual,e8e654,oneway
+2027-01-01T02:02,TYO-SYD,2027-04-27,572,Scoot,TR895 TR014,1,False,False,actual,e8e654,oneway
+2027-01-01T02:02,SYD-TAO,2027-03-25,884,Hainan Airlines,HU776 HU7687,1,False,True,actual,dbdcc6,return:2027-03-29~2027-03-30
+2027-01-01T02:02,SYD-TAO,2027-03-26,881,Shenzhen Airlines,ZH816 ZH9911,1,False,True,actual,dbdcc6,return:2027-03-29~2027-03-30
