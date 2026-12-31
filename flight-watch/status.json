@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T21:03:02",
+  "generated_at": "2026-12-31T22:03:10",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-31T21:02",
+      "checked_at": "2026-12-31T22:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -289,7 +289,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 871,
+          "price": 861,
           "currency": "AUD",
           "airlines": "Juneyao Airlines",
           "flights": "HO1386 HO1669",
@@ -310,35 +310,35 @@
         "direct": {
           "segments": [
             {
-              "flight_no": "QF060",
-              "airline": "Qantas Airways",
+              "flight_no": "JL051",
+              "airline": "Japan Airlines",
               "from": "HND",
               "from_city": "Tokyo",
               "from_terminal": "T3",
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-27 22:00",
-              "arrive": "2027-04-28 08:55"
+              "depart": "2027-04-26 19:40",
+              "arrive": "2027-04-27 06:20"
             }
           ],
           "layovers": [],
-          "date": "2027-04-27",
-          "price": 1497,
+          "date": "2027-04-26",
+          "price": 1487,
           "currency": "AUD",
-          "airlines": "Qantas Airways",
-          "flights": "QF060",
-          "depart": "2027-04-27 22:00",
-          "arrive": "2027-04-28 08:55",
-          "duration": "9h55m",
+          "airlines": "Japan Airlines",
+          "flights": "JL051",
+          "depart": "2027-04-26 19:40",
+          "arrive": "2027-04-27 06:20",
+          "duration": "9h40m",
           "stops": 0,
           "via": "",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 1,
+          "seats_left": 9,
           "budget": false,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         }
@@ -360,14 +360,14 @@
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 576,
+          "price": 550,
           "airlines": "Scoot",
           "depart": "2027-04-26 21:15"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-31T21:02",
+      "checked_at": "2026-12-31T22:03",
       "status": "ok",
       "error": null,
       "best": {
@@ -412,7 +412,7 @@
           }
         ],
         "date": "2027-03-25",
-        "price": 860,
+        "price": 857,
         "currency": "AUD",
         "airlines": "Hainan Airlines",
         "flights": "HU776 HU7687",
@@ -473,7 +473,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 860,
+          "price": 857,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -533,7 +533,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 860,
+          "price": 857,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -555,7 +555,7 @@
       "calendar": [],
       "per_day": {
         "2027-03-25": {
-          "price": 860,
+          "price": 857,
           "airlines": "Hainan Airlines",
           "depart": "2027-03-25 21:00"
         },
@@ -567,8 +567,8 @@
       }
     }
   },
-  "last_cycle": "2026-12-31T21:03:01",
+  "last_cycle": "2026-12-31T22:03:09",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [860, \"2027-03-25\", {\"connecting\": 860, \"full_service\": 860}, null], \"e8e654\": [494, \"2027-04-27\", {\"connecting\": 494, \"direct\": 1497, \"full_service\": 871, \"lcc\": 494, \"self_transfer\": 530}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [857, \"2027-03-25\", {\"connecting\": 857, \"full_service\": 857}, null], \"e8e654\": [494, \"2027-04-27\", {\"connecting\": 494, \"direct\": 1487, \"full_service\": 861, \"lcc\": 494, \"self_transfer\": 530}, null]}}"
 }
