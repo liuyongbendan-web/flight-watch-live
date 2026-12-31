@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T14:02:34",
+  "generated_at": "2026-12-31T15:02:42",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2026-12-31T14:01",
+      "checked_at": "2026-12-31T15:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -48,7 +48,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 495,
+        "price": 491,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -109,7 +109,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 495,
+          "price": 491,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -169,7 +169,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 495,
+          "price": 491,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -229,7 +229,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 531,
+          "price": 530,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -250,16 +250,16 @@
         "full_service": {
           "segments": [
             {
-              "flight_no": "HO1380",
+              "flight_no": "HO1386",
               "airline": "Juneyao Airlines",
-              "from": "NRT",
+              "from": "HND",
               "from_city": "Tokyo",
-              "from_terminal": "T2",
+              "from_terminal": "T3",
               "to": "PVG",
               "to_city": "Shanghai",
               "to_terminal": "T2",
-              "depart": "2027-04-26 13:20",
-              "arrive": "2027-04-26 15:25"
+              "depart": "2027-04-26 00:05",
+              "arrive": "2027-04-26 02:15"
             },
             {
               "flight_no": "HO1669",
@@ -278,8 +278,8 @@
             {
               "airport": "PVG",
               "city": "Shanghai",
-              "minutes": 160,
-              "duration": "2h40m",
+              "minutes": 950,
+              "duration": "15h50m",
               "next_airport": "PVG",
               "change_airport": false,
               "terminals": [
@@ -292,10 +292,10 @@
           "price": 860,
           "currency": "AUD",
           "airlines": "Juneyao Airlines",
-          "flights": "HO1380 HO1669",
-          "depart": "2027-04-26 13:20",
+          "flights": "HO1386 HO1669",
+          "depart": "2027-04-26 00:05",
           "arrive": "2027-04-27 06:15",
-          "duration": "15h55m",
+          "duration": "29h10m",
           "stops": 1,
           "via": "PVG",
           "self_transfer": false,
@@ -310,35 +310,35 @@
         "direct": {
           "segments": [
             {
-              "flight_no": "QF060",
-              "airline": "Qantas Airways",
+              "flight_no": "JL051",
+              "airline": "Japan Airlines",
               "from": "HND",
               "from_city": "Tokyo",
               "from_terminal": "T3",
               "to": "SYD",
               "to_city": "Sydney",
               "to_terminal": "T1",
-              "depart": "2027-04-27 22:00",
-              "arrive": "2027-04-28 08:55"
+              "depart": "2027-04-26 19:40",
+              "arrive": "2027-04-27 06:20"
             }
           ],
           "layovers": [],
-          "date": "2027-04-27",
-          "price": 1500,
+          "date": "2027-04-26",
+          "price": 1492,
           "currency": "AUD",
-          "airlines": "Qantas Airways",
-          "flights": "QF060",
-          "depart": "2027-04-27 22:00",
-          "arrive": "2027-04-28 08:55",
-          "duration": "9h55m",
+          "airlines": "Japan Airlines",
+          "flights": "JL051",
+          "depart": "2027-04-26 19:40",
+          "arrive": "2027-04-27 06:20",
+          "duration": "9h40m",
           "stops": 0,
           "via": "",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 1,
+          "seats_left": 9,
           "budget": false,
           "complete": true,
-          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
+          "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-26&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
           "trip_type": "oneway",
           "return_date": ""
         }
@@ -346,28 +346,28 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 502
+          "price": 501
         },
         {
           "date": "2027-04-27",
-          "price": 477
+          "price": 476
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 495,
+          "price": 491,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 569,
+          "price": 564,
           "airlines": "Scoot",
           "depart": "2027-04-26 21:15"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2026-12-31T14:02",
+      "checked_at": "2026-12-31T15:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -412,7 +412,7 @@
           }
         ],
         "date": "2027-03-25",
-        "price": 861,
+        "price": 870,
         "currency": "AUD",
         "airlines": "Hainan Airlines",
         "flights": "HU776 HU7687",
@@ -473,7 +473,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 861,
+          "price": 870,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -533,7 +533,7 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 861,
+          "price": 870,
           "currency": "AUD",
           "airlines": "Hainan Airlines",
           "flights": "HU776 HU7687",
@@ -555,20 +555,20 @@
       "calendar": [],
       "per_day": {
         "2027-03-25": {
-          "price": 861,
+          "price": 870,
           "airlines": "Hainan Airlines",
           "depart": "2027-03-25 21:00"
         },
         "2027-03-26": {
-          "price": 876,
+          "price": 880,
           "airlines": "Shenzhen Airlines",
           "depart": "2027-03-26 22:10"
         }
       }
     }
   },
-  "last_cycle": "2026-12-31T14:02:34",
+  "last_cycle": "2026-12-31T15:02:41",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [861, \"2027-03-25\", {\"connecting\": 861, \"full_service\": 861}, null], \"e8e654\": [495, \"2027-04-27\", {\"connecting\": 495, \"direct\": 1500, \"full_service\": 860, \"lcc\": 495, \"self_transfer\": 531}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [870, \"2027-03-25\", {\"connecting\": 870, \"full_service\": 870}, null], \"e8e654\": [491, \"2027-04-27\", {\"connecting\": 491, \"direct\": 1492, \"full_service\": 860, \"lcc\": 491, \"self_transfer\": 530}, null]}}"
 }
