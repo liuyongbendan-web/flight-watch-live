@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2027-01-01T22:02",
+      "checked_at": "2027-01-01T23:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -166,7 +166,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 556,
+          "price": 553,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR875 TR014",
@@ -379,16 +379,16 @@
         "full_service": {
           "segments": [
             {
-              "flight_no": "HO1386",
+              "flight_no": "HO1380",
               "airline": "Juneyao Airlines",
-              "from": "HND",
+              "from": "NRT",
               "from_city": "Tokyo",
-              "from_terminal": "T3",
+              "from_terminal": "T2",
               "to": "PVG",
               "to_city": "Shanghai",
               "to_terminal": "T2",
-              "depart": "2027-04-26 00:05",
-              "arrive": "2027-04-26 02:15"
+              "depart": "2027-04-26 13:20",
+              "arrive": "2027-04-26 15:25"
             },
             {
               "flight_no": "HO1669",
@@ -407,8 +407,8 @@
             {
               "airport": "PVG",
               "city": "Shanghai",
-              "minutes": 950,
-              "duration": "15h50m",
+              "minutes": 160,
+              "duration": "2h40m",
               "next_airport": "PVG",
               "change_airport": false,
               "terminals": [
@@ -418,13 +418,13 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 790,
+          "price": 788,
           "currency": "AUD",
           "airlines": "Juneyao Airlines",
-          "flights": "HO1386 HO1669",
-          "depart": "2027-04-26 00:05",
+          "flights": "HO1380 HO1669",
+          "depart": "2027-04-26 13:20",
           "arrive": "2027-04-27 06:15",
-          "duration": "29h10m",
+          "duration": "15h55m",
           "stops": 1,
           "via": "PVG",
           "self_transfer": false,
@@ -453,7 +453,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1555,
+          "price": 1537,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -482,7 +482,6 @@
         "China Eastern Airlines",
         "China Southern Airlines",
         "Fiji Airways",
-        "Garuda Indonesia",
         "Hong Kong Airlines",
         "Japan Airlines",
         "Jetstar Airways",
@@ -504,7 +503,7 @@
       ]
     },
     "dbdcc6": {
-      "checked_at": "2027-01-01T22:02",
+      "checked_at": "2027-01-01T23:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -548,7 +547,7 @@
           }
         ],
         "date": "2027-03-26",
-        "price": 879,
+        "price": 882,
         "currency": "AUD",
         "airlines": "Air China/Shandong Airlines",
         "flights": "CA174 SC5075",
@@ -558,7 +557,7 @@
         "stops": 1,
         "via": "PEK",
         "self_transfer": false,
-        "checked_baggage": false,
+        "checked_baggage": true,
         "seats_left": 3,
         "budget": false,
         "complete": true,
@@ -609,7 +608,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 879,
+          "price": 882,
           "currency": "AUD",
           "airlines": "Air China/Shandong Airlines",
           "flights": "CA174 SC5075",
@@ -619,7 +618,7 @@
           "stops": 1,
           "via": "PEK",
           "self_transfer": false,
-          "checked_baggage": false,
+          "checked_baggage": true,
           "seats_left": 3,
           "budget": false,
           "complete": true,
@@ -642,24 +641,24 @@
               "arrive": "2027-03-25 19:00"
             },
             {
-              "flight_no": "SC4658",
-              "airline": "Shandong Airlines",
+              "flight_no": "CA1571",
+              "airline": "Air China",
               "from": "PEK",
               "from_city": "Beijing",
               "from_terminal": "T3",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-26 10:25",
-              "arrive": "2027-03-26 12:00"
+              "depart": "2027-03-26 18:15",
+              "arrive": "2027-03-26 19:40"
             }
           ],
           "layovers": [
             {
               "airport": "PEK",
               "city": "Beijing",
-              "minutes": 925,
-              "duration": "15h25m",
+              "minutes": 1395,
+              "duration": "23h15m",
               "next_airport": "PEK",
               "change_airport": false,
               "terminals": [
@@ -669,18 +668,18 @@
             }
           ],
           "date": "2027-03-25",
-          "price": 879,
+          "price": 882,
           "currency": "AUD",
-          "airlines": "Air China/Shandong Airlines",
-          "flights": "CA174 SC4658",
+          "airlines": "Air China",
+          "flights": "CA174 CA1571",
           "depart": "2027-03-25 10:30",
-          "arrive": "2027-03-26 12:00",
-          "duration": "28h30m",
+          "arrive": "2027-03-26 19:40",
+          "duration": "36h10m",
           "stops": 1,
           "via": "PEK",
           "self_transfer": false,
           "checked_baggage": true,
-          "seats_left": 3,
+          "seats_left": 9,
           "budget": false,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=syd&acity=tao&ddate=2027-03-25&triptype=rt&class=y&quantity=1&locale=en-AU&curr=AUD&rdate=2027-03-29",
@@ -732,7 +731,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 879,
+          "price": 882,
           "currency": "AUD",
           "airlines": "Air China/Shandong Airlines",
           "flights": "CA174 SC5075",
@@ -742,7 +741,7 @@
           "stops": 1,
           "via": "PEK",
           "self_transfer": false,
-          "checked_baggage": false,
+          "checked_baggage": true,
           "seats_left": 3,
           "budget": false,
           "complete": true,
@@ -792,7 +791,7 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 879,
+          "price": 882,
           "currency": "AUD",
           "airlines": "Air China/Shandong Airlines",
           "flights": "CA174 SC5075",
@@ -802,7 +801,7 @@
           "stops": 1,
           "via": "PEK",
           "self_transfer": false,
-          "checked_baggage": false,
+          "checked_baggage": true,
           "seats_left": 3,
           "budget": false,
           "complete": true,
@@ -816,8 +815,8 @@
       "rt_total": 2,
       "rt_per_round": 2,
       "rt_checked": {
-        "2027-03-26|2027-03-30": 879,
-        "2027-03-25|2027-03-29": 879
+        "2027-03-26|2027-03-30": 882,
+        "2027-03-25|2027-03-29": 882
       },
       "airlines_seen": [
         "Air China",
@@ -834,6 +833,6 @@
       ]
     }
   },
-  "last_cycle": "2027-01-01T22:02:57",
+  "last_cycle": "2027-01-01T23:02:54",
   "report_sent": "2027-01-01"
 }
