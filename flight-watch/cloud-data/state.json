@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2027-01-02T04:01",
+      "checked_at": "2027-01-02T05:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -106,7 +106,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 548,
+          "price": 562,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -188,7 +188,7 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 511
+          "price": 508
         },
         {
           "date": "2027-04-27",
@@ -453,7 +453,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 530,
+          "price": 531,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -489,22 +489,21 @@
         "Jetstar Japan",
         "Juneyao Airlines",
         "Korean Air",
-        "Malaysia Airlines",
         "Philippine Airlines",
         "Qantas Airways",
         "STARLUX Airlines",
         "Scoot",
+        "Shanghai Airlines",
         "Singapore Airlines",
         "Thai Airways",
         "Trinity Airways",
         "VietJet Air",
         "Vietnam Airlines",
-        "Virgin Australia",
         "Xiamen Airlines"
       ]
     },
     "dbdcc6": {
-      "checked_at": "2027-01-02T04:02",
+      "checked_at": "2027-01-02T05:03",
       "status": "ok",
       "best": {
         "segments": [
@@ -898,6 +897,6 @@
       ]
     }
   },
-  "last_cycle": "2027-01-02T04:02:51",
+  "last_cycle": "2027-01-02T05:03:10",
   "report_sent": "2027-01-01"
 }
