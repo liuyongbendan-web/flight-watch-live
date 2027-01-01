@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T18:02:48",
+  "generated_at": "2027-01-01T19:02:44",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2027-01-01T18:02",
+      "checked_at": "2027-01-01T19:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -229,7 +229,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 528,
+          "price": 529,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -289,7 +289,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 787,
+          "price": 786,
           "currency": "AUD",
           "airlines": "Juneyao Airlines",
           "flights": "HO1386 HO1669",
@@ -350,7 +350,7 @@
         },
         {
           "date": "2027-04-27",
-          "price": 413
+          "price": 476
         }
       ],
       "per_day": {
@@ -360,14 +360,14 @@
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 571,
+          "price": 568,
           "airlines": "Scoot",
           "depart": "2027-04-26 21:15"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2027-01-01T18:02",
+      "checked_at": "2027-01-01T19:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -554,21 +554,21 @@
       },
       "calendar": [],
       "per_day": {
-        "2027-03-26": {
-          "price": 882,
-          "airlines": "Air China",
-          "depart": "2027-03-26 10:30"
-        },
         "2027-03-25": {
           "price": 872,
           "airlines": "Air China",
           "depart": "2027-03-25 10:30"
+        },
+        "2027-03-26": {
+          "price": 877,
+          "airlines": "Shenzhen Airlines",
+          "depart": "2027-03-26 22:10"
         }
       }
     }
   },
-  "last_cycle": "2027-01-01T18:02:48",
+  "last_cycle": "2027-01-01T19:02:43",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [872, \"2027-03-25\", {\"connecting\": 872, \"full_service\": 872}, null], \"e8e654\": [491, \"2027-04-27\", {\"connecting\": 491, \"direct\": 1475, \"full_service\": 787, \"lcc\": 491, \"self_transfer\": 528}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [872, \"2027-03-25\", {\"connecting\": 872, \"full_service\": 872}, null], \"e8e654\": [491, \"2027-04-27\", {\"connecting\": 491, \"direct\": 1475, \"full_service\": 786, \"lcc\": 491, \"self_transfer\": 529}, null]}}"
 }
