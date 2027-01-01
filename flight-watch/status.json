@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T09:02:39",
+  "generated_at": "2027-01-02T10:02:30",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2027-01-02T09:01",
+      "checked_at": "2027-01-02T10:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -229,7 +229,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 545,
+          "price": 528,
           "currency": "AUD",
           "airlines": "Cebu Pacific",
           "flights": "5J5055 5J039",
@@ -240,7 +240,7 @@
           "via": "MNL",
           "self_transfer": true,
           "checked_baggage": false,
-          "seats_left": 9,
+          "seats_left": 4,
           "budget": true,
           "complete": true,
           "url": "https://au.trip.com/flights/showfarefirst?dcity=tyo&acity=syd&ddate=2027-04-27&triptype=ow&class=y&quantity=1&locale=en-AU&curr=AUD",
@@ -250,16 +250,16 @@
         "full_service": {
           "segments": [
             {
-              "flight_no": "HO1386",
+              "flight_no": "HO1380",
               "airline": "Juneyao Airlines",
-              "from": "HND",
+              "from": "NRT",
               "from_city": "Tokyo",
-              "from_terminal": "T3",
+              "from_terminal": "T2",
               "to": "PVG",
               "to_city": "Shanghai",
               "to_terminal": "T2",
-              "depart": "2027-04-26 00:05",
-              "arrive": "2027-04-26 02:15"
+              "depart": "2027-04-26 13:20",
+              "arrive": "2027-04-26 15:25"
             },
             {
               "flight_no": "HO1669",
@@ -278,8 +278,8 @@
             {
               "airport": "PVG",
               "city": "Shanghai",
-              "minutes": 950,
-              "duration": "15h50m",
+              "minutes": 160,
+              "duration": "2h40m",
               "next_airport": "PVG",
               "change_airport": false,
               "terminals": [
@@ -292,10 +292,10 @@
           "price": 792,
           "currency": "AUD",
           "airlines": "Juneyao Airlines",
-          "flights": "HO1386 HO1669",
-          "depart": "2027-04-26 00:05",
+          "flights": "HO1380 HO1669",
+          "depart": "2027-04-26 13:20",
           "arrive": "2027-04-27 06:15",
-          "duration": "29h10m",
+          "duration": "15h55m",
           "stops": 1,
           "via": "PVG",
           "self_transfer": false,
@@ -324,7 +324,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1503,
+          "price": 1561,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -350,7 +350,7 @@
         },
         {
           "date": "2027-04-27",
-          "price": 406
+          "price": 441
         }
       ],
       "per_day": {
@@ -360,50 +360,50 @@
           "depart": "2027-04-27 12:30"
         },
         "2027-04-26": {
-          "price": 563,
+          "price": 546,
           "airlines": "Scoot",
           "depart": "2027-04-26 21:15"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2027-01-02T09:02",
+      "checked_at": "2027-01-02T10:02",
       "status": "ok",
       "error": null,
       "best": {
         "segments": [
           {
-            "flight_no": "ZH816",
-            "airline": "Shenzhen Airlines",
+            "flight_no": "CA174",
+            "airline": "Air China",
             "from": "SYD",
             "from_city": "Sydney",
             "from_terminal": "T1",
-            "to": "SZX",
-            "to_city": "Shenzhen",
+            "to": "PEK",
+            "to_city": "Beijing",
             "to_terminal": "T3",
-            "depart": "2027-03-26 22:10",
-            "arrive": "2027-03-27 05:05"
+            "depart": "2027-03-26 10:30",
+            "arrive": "2027-03-26 19:00"
           },
           {
-            "flight_no": "ZH9915",
-            "airline": "Shenzhen Airlines",
-            "from": "SZX",
-            "from_city": "Shenzhen",
+            "flight_no": "CA1575",
+            "airline": "Air China",
+            "from": "PEK",
+            "from_city": "Beijing",
             "from_terminal": "T3",
             "to": "TAO",
             "to_city": "Qingdao",
             "to_terminal": null,
-            "depart": "2027-03-27 08:35",
-            "arrive": "2027-03-27 11:35"
+            "depart": "2027-03-27 08:40",
+            "arrive": "2027-03-27 10:25"
           }
         ],
         "layovers": [
           {
-            "airport": "SZX",
-            "city": "Shenzhen",
-            "minutes": 210,
-            "duration": "3h30m",
-            "next_airport": "SZX",
+            "airport": "PEK",
+            "city": "Beijing",
+            "minutes": 820,
+            "duration": "13h40m",
+            "next_airport": "PEK",
             "change_airport": false,
             "terminals": [
               "T3",
@@ -412,17 +412,17 @@
           }
         ],
         "date": "2027-03-26",
-        "price": 877,
+        "price": 869,
         "currency": "AUD",
-        "airlines": "Shenzhen Airlines",
-        "flights": "ZH816 ZH9915",
-        "depart": "2027-03-26 22:10",
-        "arrive": "2027-03-27 11:35",
-        "duration": "16h25m",
+        "airlines": "Air China",
+        "flights": "CA174 CA1575",
+        "depart": "2027-03-26 10:30",
+        "arrive": "2027-03-27 10:25",
+        "duration": "26h55m",
         "stops": 1,
-        "via": "SZX",
+        "via": "PEK",
         "self_transfer": false,
-        "checked_baggage": false,
+        "checked_baggage": true,
         "seats_left": 9,
         "budget": false,
         "complete": true,
@@ -434,37 +434,37 @@
         "connecting": {
           "segments": [
             {
-              "flight_no": "ZH816",
-              "airline": "Shenzhen Airlines",
+              "flight_no": "CA174",
+              "airline": "Air China",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "SZX",
-              "to_city": "Shenzhen",
+              "to": "PEK",
+              "to_city": "Beijing",
               "to_terminal": "T3",
-              "depart": "2027-03-26 22:10",
-              "arrive": "2027-03-27 05:05"
+              "depart": "2027-03-26 10:30",
+              "arrive": "2027-03-26 19:00"
             },
             {
-              "flight_no": "ZH9915",
-              "airline": "Shenzhen Airlines",
-              "from": "SZX",
-              "from_city": "Shenzhen",
+              "flight_no": "CA1575",
+              "airline": "Air China",
+              "from": "PEK",
+              "from_city": "Beijing",
               "from_terminal": "T3",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 08:35",
-              "arrive": "2027-03-27 11:35"
+              "depart": "2027-03-27 08:40",
+              "arrive": "2027-03-27 10:25"
             }
           ],
           "layovers": [
             {
-              "airport": "SZX",
-              "city": "Shenzhen",
-              "minutes": 210,
-              "duration": "3h30m",
-              "next_airport": "SZX",
+              "airport": "PEK",
+              "city": "Beijing",
+              "minutes": 820,
+              "duration": "13h40m",
+              "next_airport": "PEK",
               "change_airport": false,
               "terminals": [
                 "T3",
@@ -473,17 +473,17 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 877,
+          "price": 869,
           "currency": "AUD",
-          "airlines": "Shenzhen Airlines",
-          "flights": "ZH816 ZH9915",
-          "depart": "2027-03-26 22:10",
-          "arrive": "2027-03-27 11:35",
-          "duration": "16h25m",
+          "airlines": "Air China",
+          "flights": "CA174 CA1575",
+          "depart": "2027-03-26 10:30",
+          "arrive": "2027-03-27 10:25",
+          "duration": "26h55m",
           "stops": 1,
-          "via": "SZX",
+          "via": "PEK",
           "self_transfer": false,
-          "checked_baggage": false,
+          "checked_baggage": true,
           "seats_left": 9,
           "budget": false,
           "complete": true,
@@ -494,37 +494,37 @@
         "full_service": {
           "segments": [
             {
-              "flight_no": "ZH816",
-              "airline": "Shenzhen Airlines",
+              "flight_no": "CA174",
+              "airline": "Air China",
               "from": "SYD",
               "from_city": "Sydney",
               "from_terminal": "T1",
-              "to": "SZX",
-              "to_city": "Shenzhen",
+              "to": "PEK",
+              "to_city": "Beijing",
               "to_terminal": "T3",
-              "depart": "2027-03-26 22:10",
-              "arrive": "2027-03-27 05:05"
+              "depart": "2027-03-26 10:30",
+              "arrive": "2027-03-26 19:00"
             },
             {
-              "flight_no": "ZH9915",
-              "airline": "Shenzhen Airlines",
-              "from": "SZX",
-              "from_city": "Shenzhen",
+              "flight_no": "CA1575",
+              "airline": "Air China",
+              "from": "PEK",
+              "from_city": "Beijing",
               "from_terminal": "T3",
               "to": "TAO",
               "to_city": "Qingdao",
               "to_terminal": null,
-              "depart": "2027-03-27 08:35",
-              "arrive": "2027-03-27 11:35"
+              "depart": "2027-03-27 08:40",
+              "arrive": "2027-03-27 10:25"
             }
           ],
           "layovers": [
             {
-              "airport": "SZX",
-              "city": "Shenzhen",
-              "minutes": 210,
-              "duration": "3h30m",
-              "next_airport": "SZX",
+              "airport": "PEK",
+              "city": "Beijing",
+              "minutes": 820,
+              "duration": "13h40m",
+              "next_airport": "PEK",
               "change_airport": false,
               "terminals": [
                 "T3",
@@ -533,17 +533,17 @@
             }
           ],
           "date": "2027-03-26",
-          "price": 877,
+          "price": 869,
           "currency": "AUD",
-          "airlines": "Shenzhen Airlines",
-          "flights": "ZH816 ZH9915",
-          "depart": "2027-03-26 22:10",
-          "arrive": "2027-03-27 11:35",
-          "duration": "16h25m",
+          "airlines": "Air China",
+          "flights": "CA174 CA1575",
+          "depart": "2027-03-26 10:30",
+          "arrive": "2027-03-27 10:25",
+          "duration": "26h55m",
           "stops": 1,
-          "via": "SZX",
+          "via": "PEK",
           "self_transfer": false,
-          "checked_baggage": false,
+          "checked_baggage": true,
           "seats_left": 9,
           "budget": false,
           "complete": true,
@@ -555,20 +555,20 @@
       "calendar": [],
       "per_day": {
         "2027-03-26": {
-          "price": 877,
-          "airlines": "Shenzhen Airlines",
-          "depart": "2027-03-26 22:10"
+          "price": 869,
+          "airlines": "Air China",
+          "depart": "2027-03-26 10:30"
         },
         "2027-03-25": {
-          "price": 879,
-          "airlines": "Air China",
-          "depart": "2027-03-25 10:30"
+          "price": 876,
+          "airlines": "Hainan Airlines",
+          "depart": "2027-03-25 21:00"
         }
       }
     }
   },
-  "last_cycle": "2027-01-02T09:02:39",
+  "last_cycle": "2027-01-02T10:02:30",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [877, \"2027-03-26\", {\"connecting\": 877, \"full_service\": 877}, null], \"e8e654\": [456, \"2027-04-27\", {\"connecting\": 456, \"direct\": 1503, \"full_service\": 792, \"lcc\": 456, \"self_transfer\": 545}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [869, \"2027-03-26\", {\"connecting\": 869, \"full_service\": 869}, null], \"e8e654\": [456, \"2027-04-27\", {\"connecting\": 456, \"direct\": 1561, \"full_service\": 792, \"lcc\": 456, \"self_transfer\": 528}, null]}}"
 }
