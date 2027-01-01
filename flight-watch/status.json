@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T12:02:33",
+  "generated_at": "2027-01-01T13:02:33",
   "source": "cloud",
   "entries": {
     "e8e654": {
-      "checked_at": "2027-01-01T12:01",
+      "checked_at": "2027-01-01T13:01",
       "status": "ok",
       "error": null,
       "best": {
@@ -48,7 +48,7 @@
           }
         ],
         "date": "2027-04-27",
-        "price": 484,
+        "price": 488,
         "currency": "AUD",
         "airlines": "Scoot",
         "flights": "TR895 TR014",
@@ -109,7 +109,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 484,
+          "price": 488,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -169,7 +169,7 @@
             }
           ],
           "date": "2027-04-27",
-          "price": 484,
+          "price": 488,
           "currency": "AUD",
           "airlines": "Scoot",
           "flights": "TR895 TR014",
@@ -289,7 +289,7 @@
             }
           ],
           "date": "2027-04-26",
-          "price": 858,
+          "price": 854,
           "currency": "AUD",
           "airlines": "Juneyao Airlines",
           "flights": "HO1386 HO1669",
@@ -324,7 +324,7 @@
           ],
           "layovers": [],
           "date": "2027-04-26",
-          "price": 1518,
+          "price": 1488,
           "currency": "AUD",
           "airlines": "Japan Airlines",
           "flights": "JL051",
@@ -346,28 +346,28 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 502
+          "price": 501
         },
         {
           "date": "2027-04-27",
-          "price": 469
+          "price": 471
         }
       ],
       "per_day": {
         "2027-04-27": {
-          "price": 484,
+          "price": 488,
           "airlines": "Scoot",
           "depart": "2027-04-27 08:20"
         },
         "2027-04-26": {
-          "price": 580,
+          "price": 571,
           "airlines": "Scoot",
           "depart": "2027-04-26 21:15"
         }
       }
     },
     "dbdcc6": {
-      "checked_at": "2027-01-01T12:02",
+      "checked_at": "2027-01-01T13:02",
       "status": "ok",
       "error": null,
       "best": {
@@ -560,15 +560,15 @@
           "depart": "2027-03-25 10:30"
         },
         "2027-03-26": {
-          "price": 883,
-          "airlines": "Shenzhen Airlines",
-          "depart": "2027-03-26 22:10"
+          "price": 879,
+          "airlines": "Air China/Shandong Airlines",
+          "depart": "2027-03-26 10:30"
         }
       }
     }
   },
-  "last_cycle": "2027-01-01T12:02:33",
+  "last_cycle": "2027-01-01T13:02:33",
   "last_error": null,
   "trip_ok": true,
-  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [872, \"2027-03-25\", {\"connecting\": 872, \"full_service\": 872}, null], \"e8e654\": [484, \"2027-04-27\", {\"connecting\": 484, \"direct\": 1518, \"full_service\": 858, \"lcc\": 484, \"self_transfer\": 529}, null]}}"
+  "fp": "{\"err\": null, \"extra\": {\"trip_ok\": true}, \"prices\": {\"dbdcc6\": [872, \"2027-03-25\", {\"connecting\": 872, \"full_service\": 872}, null], \"e8e654\": [488, \"2027-04-27\", {\"connecting\": 488, \"direct\": 1488, \"full_service\": 854, \"lcc\": 488, \"self_transfer\": 529}, null]}}"
 }
