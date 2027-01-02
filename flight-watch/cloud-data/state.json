@@ -1,7 +1,7 @@
 {
   "entries": {
     "e8e654": {
-      "checked_at": "2027-01-03T03:02",
+      "checked_at": "2027-01-03T04:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -188,7 +188,7 @@
       "calendar": [
         {
           "date": "2027-04-26",
-          "price": 502
+          "price": 508
         },
         {
           "date": "2027-04-27",
@@ -474,7 +474,6 @@
       },
       "airlines_seen": [
         "Air China",
-        "Air Premia",
         "All Nippon Airways",
         "Batik Air Malaysia",
         "Cathay Pacific",
@@ -500,12 +499,11 @@
         "Trinity Airways",
         "VietJet Air",
         "Vietnam Airlines",
-        "Virgin Australia",
         "Xiamen Airlines"
       ]
     },
     "dbdcc6": {
-      "checked_at": "2027-01-03T03:03",
+      "checked_at": "2027-01-03T04:02",
       "status": "ok",
       "best": {
         "segments": [
@@ -899,6 +897,6 @@
       ]
     }
   },
-  "last_cycle": "2027-01-03T03:03:06",
+  "last_cycle": "2027-01-03T04:03:04",
   "report_sent": "2027-01-02"
 }
